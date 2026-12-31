@@ -1,6 +1,6 @@
 [
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -41,7 +41,7 @@
   "file": "Core/Src/main.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -82,7 +82,7 @@
   "file": "Core/Src/gpio.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -123,7 +123,7 @@
   "file": "Core/Src/app_threadx.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -164,7 +164,7 @@
   "file": "Core/Src/dma.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -205,7 +205,7 @@
   "file": "Core/Src/usart.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -246,7 +246,7 @@
   "file": "Core/Src/stm32h7xx_it.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -287,7 +287,7 @@
   "file": "Core/Src/stm32h7xx_hal_msp.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -328,7 +328,7 @@
   "file": "Core/Src/stm32h7xx_hal_timebase_tim.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -369,7 +369,7 @@
   "file": "AZURE_RTOS/App/app_azure_rtos.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -410,7 +410,7 @@
   "file": "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -451,7 +451,7 @@
   "file": "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim_ex.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -492,7 +492,7 @@
   "file": "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_cortex.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -533,7 +533,7 @@
   "file": "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -574,7 +574,7 @@
   "file": "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc_ex.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -615,7 +615,7 @@
   "file": "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -656,7 +656,7 @@
   "file": "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash_ex.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -697,7 +697,7 @@
   "file": "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_gpio.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -738,7 +738,7 @@
   "file": "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -779,7 +779,7 @@
   "file": "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -820,7 +820,7 @@
   "file": "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma_ex.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -861,7 +861,7 @@
   "file": "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_mdma.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -902,7 +902,7 @@
   "file": "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -943,7 +943,7 @@
   "file": "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr_ex.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -984,7 +984,7 @@
   "file": "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1025,7 +1025,7 @@
   "file": "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1066,7 +1066,7 @@
   "file": "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c_ex.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1107,7 +1107,7 @@
   "file": "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_exti.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1148,7 +1148,7 @@
   "file": "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1189,7 +1189,7 @@
   "file": "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1230,7 +1230,7 @@
   "file": "Core/Src/system_stm32h7xx.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1271,7 +1271,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_initialize_high_level.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1312,7 +1312,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_initialize_kernel_enter.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1353,7 +1353,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_initialize_kernel_setup.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1394,7 +1394,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_block_allocate.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1435,7 +1435,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_block_pool_cleanup.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1476,7 +1476,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_block_pool_create.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1517,7 +1517,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_block_pool_delete.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1558,7 +1558,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_block_pool_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1599,7 +1599,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_block_pool_initialize.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1640,7 +1640,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_block_pool_prioritize.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1681,7 +1681,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_block_release.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1722,7 +1722,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_byte_allocate.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1763,7 +1763,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_byte_pool_cleanup.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1804,7 +1804,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_byte_pool_create.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1845,7 +1845,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_byte_pool_delete.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1886,7 +1886,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_byte_pool_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1927,7 +1927,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_byte_pool_initialize.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -1968,7 +1968,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_byte_pool_prioritize.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2009,7 +2009,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_byte_pool_search.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2050,7 +2050,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_byte_release.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2091,7 +2091,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_event_flags_cleanup.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2132,7 +2132,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_event_flags_create.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2173,7 +2173,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_event_flags_delete.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2214,7 +2214,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_event_flags_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2255,7 +2255,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_event_flags_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2296,7 +2296,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_event_flags_initialize.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2337,7 +2337,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_event_flags_set.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2378,7 +2378,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_event_flags_set_notify.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2419,7 +2419,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_mutex_cleanup.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2460,7 +2460,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_mutex_create.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2501,7 +2501,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_mutex_delete.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2542,7 +2542,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_mutex_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2583,7 +2583,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_mutex_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2624,7 +2624,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_mutex_initialize.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2665,7 +2665,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_mutex_prioritize.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2706,7 +2706,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_mutex_priority_change.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2747,7 +2747,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_mutex_put.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2788,7 +2788,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_queue_cleanup.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2829,7 +2829,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_queue_create.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2870,7 +2870,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_queue_delete.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2911,7 +2911,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_queue_flush.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2952,7 +2952,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_queue_front_send.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -2993,7 +2993,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_queue_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3034,7 +3034,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_queue_initialize.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3075,7 +3075,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_queue_prioritize.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3116,7 +3116,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_queue_receive.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3157,7 +3157,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_queue_send.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3198,7 +3198,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_queue_send_notify.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3239,7 +3239,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_semaphore_ceiling_put.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3280,7 +3280,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_semaphore_cleanup.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3321,7 +3321,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_semaphore_create.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3362,7 +3362,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_semaphore_delete.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3403,7 +3403,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_semaphore_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3444,7 +3444,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_semaphore_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3485,7 +3485,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_semaphore_initialize.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3526,7 +3526,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_semaphore_prioritize.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3567,7 +3567,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_semaphore_put.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3608,7 +3608,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_semaphore_put_notify.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3649,7 +3649,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_create.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3690,7 +3690,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_delete.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3731,7 +3731,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_entry_exit_notify.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3772,7 +3772,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_identify.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3813,7 +3813,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3854,7 +3854,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_initialize.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3895,7 +3895,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_preemption_change.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3936,7 +3936,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_priority_change.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -3977,7 +3977,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_relinquish.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4018,7 +4018,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_reset.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4059,7 +4059,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_resume.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4100,7 +4100,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_shell_entry.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4141,7 +4141,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_sleep.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4182,7 +4182,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_stack_analyze.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4223,7 +4223,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_stack_error_handler.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4264,7 +4264,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_stack_error_notify.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4305,7 +4305,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_suspend.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4346,7 +4346,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_system_preempt_check.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4387,7 +4387,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_system_resume.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4428,7 +4428,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_system_suspend.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4469,7 +4469,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_terminate.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4510,7 +4510,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_time_slice.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4551,7 +4551,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_time_slice_change.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4592,7 +4592,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_timeout.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4633,7 +4633,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_wait_abort.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4674,7 +4674,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_time_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4715,7 +4715,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_time_set.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4756,7 +4756,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_block_allocate.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4797,7 +4797,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_block_pool_create.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4838,7 +4838,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_block_pool_delete.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4879,7 +4879,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_block_pool_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4920,7 +4920,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_block_pool_prioritize.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -4961,7 +4961,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_block_release.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5002,7 +5002,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_byte_allocate.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5043,7 +5043,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_byte_pool_create.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5084,7 +5084,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_byte_pool_delete.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5125,7 +5125,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_byte_pool_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5166,7 +5166,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_byte_pool_prioritize.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5207,7 +5207,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_byte_release.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5248,7 +5248,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_event_flags_create.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5289,7 +5289,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_event_flags_delete.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5330,7 +5330,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_event_flags_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5371,7 +5371,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_event_flags_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5412,7 +5412,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_event_flags_set.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5453,7 +5453,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_event_flags_set_notify.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5494,7 +5494,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_mutex_create.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5535,7 +5535,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_mutex_delete.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5576,7 +5576,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_mutex_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5617,7 +5617,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_mutex_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5658,7 +5658,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_mutex_prioritize.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5699,7 +5699,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_mutex_put.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5740,7 +5740,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_queue_create.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5781,7 +5781,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_queue_delete.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5822,7 +5822,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_queue_flush.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5863,7 +5863,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_queue_front_send.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5904,7 +5904,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_queue_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5945,7 +5945,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_queue_prioritize.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -5986,7 +5986,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_queue_receive.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6027,7 +6027,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_queue_send.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6068,7 +6068,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_queue_send_notify.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6109,7 +6109,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_semaphore_ceiling_put.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6150,7 +6150,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_semaphore_create.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6191,7 +6191,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_semaphore_delete.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6232,7 +6232,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_semaphore_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6273,7 +6273,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_semaphore_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6314,7 +6314,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_semaphore_prioritize.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6355,7 +6355,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_semaphore_put.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6396,7 +6396,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_semaphore_put_notify.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6437,7 +6437,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_thread_create.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6478,7 +6478,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_thread_delete.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6519,7 +6519,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_thread_entry_exit_notify.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6560,7 +6560,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_thread_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6601,7 +6601,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_thread_preemption_change.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6642,7 +6642,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_thread_priority_change.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6683,7 +6683,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_thread_relinquish.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6724,7 +6724,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_thread_reset.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6765,7 +6765,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_thread_resume.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6806,7 +6806,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_thread_suspend.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6847,7 +6847,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_thread_terminate.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6888,7 +6888,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_thread_time_slice_change.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6929,7 +6929,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_thread_wait_abort.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -6970,7 +6970,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_timer_activate.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7011,7 +7011,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_timer_change.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7052,7 +7052,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_timer_create.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7093,7 +7093,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_timer_deactivate.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7134,7 +7134,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_timer_delete.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7175,7 +7175,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_timer_expiration_process.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7216,7 +7216,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_timer_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7257,7 +7257,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_timer_initialize.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7298,7 +7298,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_timer_system_activate.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7339,7 +7339,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_timer_system_deactivate.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7380,7 +7380,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_timer_thread_entry.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7421,7 +7421,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_timer_activate.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7462,7 +7462,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_timer_change.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7503,7 +7503,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_timer_create.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7544,7 +7544,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_timer_deactivate.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7585,7 +7585,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_timer_delete.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7626,7 +7626,7 @@
   "file": "Middlewares/ST/threadx/common/src/txe_timer_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7667,7 +7667,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_trace_buffer_full_notify.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7708,7 +7708,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_trace_disable.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7749,7 +7749,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_trace_enable.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7790,7 +7790,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_trace_event_filter.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7831,7 +7831,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_trace_event_unfilter.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7872,7 +7872,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_trace_initialize.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7913,7 +7913,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_trace_interrupt_control.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7954,7 +7954,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_trace_isr_enter_insert.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -7995,7 +7995,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_trace_isr_exit_insert.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8036,7 +8036,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_trace_object_register.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8077,7 +8077,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_trace_object_unregister.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8118,7 +8118,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_trace_user_event_insert.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8159,7 +8159,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_performance_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8200,7 +8200,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_thread_performance_system_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8241,7 +8241,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_block_pool_performance_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8282,7 +8282,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_block_pool_performance_system_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8323,7 +8323,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_byte_pool_performance_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8364,7 +8364,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_byte_pool_performance_system_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8405,7 +8405,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_event_flags_performance_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8446,7 +8446,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_event_flags_performance_system_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8487,7 +8487,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_mutex_performance_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8528,7 +8528,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_mutex_performance_system_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8569,7 +8569,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_queue_performance_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8610,7 +8610,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_queue_performance_system_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8651,7 +8651,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_semaphore_performance_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8692,7 +8692,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_semaphore_performance_system_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8733,7 +8733,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_timer_performance_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8774,7 +8774,7 @@
   "file": "Middlewares/ST/threadx/common/src/tx_timer_performance_system_info_get.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8815,7 +8815,7 @@
   "file": "Middlewares/ST/threadx/utility/low_power/tx_low_power.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8856,7 +8856,7 @@
   "file": "Core/Src/sysmem.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8897,7 +8897,7 @@
   "file": "Core/Src/syscalls.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8938,7 +8938,7 @@
   "file": "THREADX_API/api_flash.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -8979,7 +8979,48 @@
   "file": "THREADX_API/api_linked_list.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
+  "arguments": [
+   "arm-none-eabi-gcc",
+   "-c",
+   "-mcpu=cortex-m7",
+   "-mthumb",
+   "-mfpu=fpv5-d16",
+   "-mfloat-abi=hard",
+   "-DUSE_PWR_LDO_SUPPLY",
+   "-DTX_INCLUDE_USER_DEFINE_FILE",
+   "-DUSE_HAL_DRIVER",
+   "-DSTM32H743xx",
+   "-ICore/Inc",
+   "-IAZURE_RTOS/App",
+   "-IDrivers/STM32H7xx_HAL_Driver/Inc",
+   "-IDrivers/STM32H7xx_HAL_Driver/Inc/Legacy",
+   "-IDrivers/CMSIS/Device/ST/STM32H7xx/Include",
+   "-IDrivers/CMSIS/Include",
+   "-IMiddlewares/ST/threadx/common/inc/",
+   "-IMiddlewares/ST/threadx/ports/cortex_m7/gnu/inc/",
+   "-IMiddlewares/ST/threadx/utility/low_power/",
+   "-ITHREADX_API/",
+   "-ITHREADX_API_COMMON/",
+   "-ITHREADX_APP/",
+   "-Og",
+   "-Wall",
+   "-fdata-sections",
+   "-ffunction-sections",
+   "-g",
+   "-gdwarf-2",
+   "-MMD",
+   "-MP",
+   "-MFbuild/Debug/api_memory.d",
+   "-Wa,-a,-ad,-alms=build/Debug/api_memory.lst",
+   "THREADX_API/api_memory.c",
+   "-o",
+   "build/Debug/api_memory.o"
+  ],
+  "file": "THREADX_API/api_memory.c"
+ },
+ {
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -9020,7 +9061,7 @@
   "file": "THREADX_API/api_ring.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -9061,7 +9102,7 @@
   "file": "THREADX_API/api_start.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -9102,7 +9143,7 @@
   "file": "THREADX_API/api_uart.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -9143,7 +9184,48 @@
   "file": "THREADX_API/api_ymodem.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
+  "arguments": [
+   "arm-none-eabi-gcc",
+   "-c",
+   "-mcpu=cortex-m7",
+   "-mthumb",
+   "-mfpu=fpv5-d16",
+   "-mfloat-abi=hard",
+   "-DUSE_PWR_LDO_SUPPLY",
+   "-DTX_INCLUDE_USER_DEFINE_FILE",
+   "-DUSE_HAL_DRIVER",
+   "-DSTM32H743xx",
+   "-ICore/Inc",
+   "-IAZURE_RTOS/App",
+   "-IDrivers/STM32H7xx_HAL_Driver/Inc",
+   "-IDrivers/STM32H7xx_HAL_Driver/Inc/Legacy",
+   "-IDrivers/CMSIS/Device/ST/STM32H7xx/Include",
+   "-IDrivers/CMSIS/Include",
+   "-IMiddlewares/ST/threadx/common/inc/",
+   "-IMiddlewares/ST/threadx/ports/cortex_m7/gnu/inc/",
+   "-IMiddlewares/ST/threadx/utility/low_power/",
+   "-ITHREADX_API/",
+   "-ITHREADX_API_COMMON/",
+   "-ITHREADX_APP/",
+   "-Og",
+   "-Wall",
+   "-fdata-sections",
+   "-ffunction-sections",
+   "-g",
+   "-gdwarf-2",
+   "-MMD",
+   "-MP",
+   "-MFbuild/Debug/app_boot_loader.d",
+   "-Wa,-a,-ad,-alms=build/Debug/app_boot_loader.lst",
+   "THREADX_APP/app_boot_loader.c",
+   "-o",
+   "build/Debug/app_boot_loader.o"
+  ],
+  "file": "THREADX_APP/app_boot_loader.c"
+ },
+ {
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-c",
@@ -9184,7 +9266,7 @@
   "file": "THREADX_APP/app_start.c"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-x",
@@ -9226,7 +9308,7 @@
   "file": "startup_stm32h743xx.s"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-x",
@@ -9268,7 +9350,7 @@
   "file": "Core/Src/tx_initialize_low_level.S"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-x",
@@ -9310,7 +9392,7 @@
   "file": "Middlewares/ST/threadx/ports/cortex_m7/gnu/src/tx_thread_context_restore.S"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-x",
@@ -9352,7 +9434,7 @@
   "file": "Middlewares/ST/threadx/ports/cortex_m7/gnu/src/tx_thread_context_save.S"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-x",
@@ -9394,7 +9476,7 @@
   "file": "Middlewares/ST/threadx/ports/cortex_m7/gnu/src/tx_thread_interrupt_control.S"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-x",
@@ -9436,7 +9518,7 @@
   "file": "Middlewares/ST/threadx/ports/cortex_m7/gnu/src/tx_thread_interrupt_disable.S"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-x",
@@ -9478,7 +9560,7 @@
   "file": "Middlewares/ST/threadx/ports/cortex_m7/gnu/src/tx_thread_interrupt_restore.S"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-x",
@@ -9520,7 +9602,7 @@
   "file": "Middlewares/ST/threadx/ports/cortex_m7/gnu/src/tx_thread_schedule.S"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-x",
@@ -9562,7 +9644,7 @@
   "file": "Middlewares/ST/threadx/ports/cortex_m7/gnu/src/tx_thread_stack_build.S"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-x",
@@ -9604,7 +9686,7 @@
   "file": "Middlewares/ST/threadx/ports/cortex_m7/gnu/src/tx_thread_system_return.S"
  },
  {
-  "directory": "E:/threadx/h743_boot",
+  "directory": "C:/Users/leejunggyun/Desktop/study/threadx/threadx_boot",
   "arguments": [
    "arm-none-eabi-gcc",
    "-x",

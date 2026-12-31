@@ -67,7 +67,7 @@ RAM (xrw)      : ORIGIN = 0x24000000, LENGTH = 512K
 RAM_D2 (xrw)      : ORIGIN = 0x30000000, LENGTH = 288K
 RAM_D3 (xrw)      : ORIGIN = 0x38000000, LENGTH = 64K
 ITCMRAM (xrw)      : ORIGIN = 0x00000000, LENGTH = 64K
-FLASH (rx)      : ORIGIN = 0x8000000, LENGTH = 2048K
+FLASH (rx)      : ORIGIN = 0x8000000, LENGTH = 256K
 }
 
 /* Define output sections */
@@ -167,7 +167,7 @@ SECTIONS
 
     . = ALIGN(4);
     _edata = .;        /* define a global symbol at data end */
-  } >DTCMRAM AT> FLASH
+  } >RAM AT> FLASH
 
 
   /* Uninitialized data section */
@@ -184,7 +184,7 @@ SECTIONS
     . = ALIGN(4);
     _ebss = .;         /* define a global symbol at bss end */
     __bss_end__ = _ebss;
-  } >DTCMRAM
+  } >RAM
 
   /* User_heap_stack section, used to check that there is enough RAM left */
   ._user_heap_stack :
@@ -195,7 +195,7 @@ SECTIONS
     . = . + _Min_Heap_Size;
     . = . + _Min_Stack_Size;
     . = ALIGN(8);
-  } >DTCMRAM
+  } >RAM
 
 
 
@@ -207,45 +207,141 @@ SECTIONS
     libgcc.a ( * )
   }
 
-  .dtcmram (NOLOAD) :
-  {
-    . = ALIGN(4);
-    *(.dtcmram)
-    *(.dtcmram*)
-    . = ALIGN(4);
-  } > DTCMRAM
+  dtcm_data_load_addr = LOADADDR(.dtcm_data);
 
-  .sram1 (NOLOAD) :
+  .dtcm_data :
   {
     . = ALIGN(4);
-    *(.sram1)
-    *(.sram1*)
-    . = ALIGN(4);
-  } > RAM
+    dtcm_data_start = ABSOLUTE(.);        /* create a global symbol at data start */
+    KEEP(*(.dtcm_data))           /* .data sections */
+    KEEP(*(.dtcm_data*))          /* .data* sections */
 
-  .sram2 (NOLOAD) :
-  {
     . = ALIGN(4);
-    *(.sram2)
-    *(.sram2*)
-    . = ALIGN(4);
-  } > RAM_D2
+    dtcm_data_end = ABSOLUTE(.);        /* define a global symbol at data end */
+  } >DTCMRAM AT> FLASH
 
-  .sram3 (NOLOAD) :
-  {
-    . = ALIGN(4);
-    *(.sram3)
-    *(.sram3*)
-    . = ALIGN(4);
-  } > RAM_D3
 
-  .itcmram (NOLOAD) :
+  /* Uninitialized data section */
+  . = ALIGN(4);
+  .dtcm_bss (NOLOAD) :
+  {
+    /* This is used by the startup in order to initialize the .bss secion */
+    dtcm_bss_start = ABSOLUTE(.);         /* define a global symbol at bss start */
+    KEEP(*(.dtcm_bss))
+    KEEP(*(.dtcm_bss*))
+
+    . = ALIGN(4);
+    dtcm_bss_end = ABSOLUTE(.);
+  } >DTCMRAM
+
+  sram1_data_load_addr = LOADADDR(.sram1_data);
+
+  .sram1_data :
   {
     . = ALIGN(4);
-    *(.itcmram)
-    *(.itcmram*)
+    sram1_data_start = ABSOLUTE(.);        /* create a global symbol at data start */
+    KEEP(*(.sram1_data))           /* .data sections */
+    KEEP(*(.sram1_data*))          /* .data* sections */
+
     . = ALIGN(4);
-  } > ITCMRAM
+    sram1_data_end = ABSOLUTE(.);        /* define a global symbol at data end */
+  } >RAM AT> FLASH
+
+
+  /* Uninitialized data section */
+  . = ALIGN(4);
+  .sram1_bss (NOLOAD) :
+  {
+    /* This is used by the startup in order to initialize the .bss secion */
+    sram1_bss_start = ABSOLUTE(.);         /* define a global symbol at bss start */
+    KEEP(*(.sram1_bss))
+    KEEP(*(.sram1_bss*))
+
+    . = ALIGN(4);
+    sram1_bss_end = ABSOLUTE(.);
+  } >RAM
+
+  sram2_data_load_addr = LOADADDR(.sram2_data);
+
+  .sram2_data :
+  {
+    . = ALIGN(4);
+    sram2_data_start = ABSOLUTE(.);        /* create a global symbol at data start */
+    KEEP(*(.sram2_data))           /* .data sections */
+    KEEP(*(.sram2_data*))          /* .data* sections */
+
+    . = ALIGN(4);
+    sram2_data_end = ABSOLUTE(.);        /* define a global symbol at data end */
+  } >RAM_D2 AT> FLASH
+
+
+  /* Uninitialized data section */
+  . = ALIGN(4);
+  .sram2_bss (NOLOAD) :
+  {
+    /* This is used by the startup in order to initialize the .bss secion */
+    sram2_bss_start = ABSOLUTE(.);         /* define a global symbol at bss start */
+    KEEP(*(.sram2_bss))
+    KEEP(*(.sram2_bss*))
+
+    . = ALIGN(4);
+    sram2_bss_end = ABSOLUTE(.);
+  } >RAM_D2
+
+  sram3_data_load_addr = LOADADDR(.sram3_data);
+
+  .sram3_data :
+  {
+    . = ALIGN(4);
+    sram3_data_start = ABSOLUTE(.);        /* create a global symbol at data start */
+    KEEP(*(.sram3_data))           /* .data sections */
+    KEEP(*(.sram3_data*))          /* .data* sections */
+
+    . = ALIGN(4);
+    sram3_data_end = ABSOLUTE(.);        /* define a global symbol at data end */
+  } >RAM_D3 AT> FLASH
+
+
+  /* Uninitialized data section */
+  . = ALIGN(4);
+  .sram3_bss (NOLOAD) :
+  {
+    /* This is used by the startup in order to initialize the .bss secion */
+    sram3_bss_start = ABSOLUTE(.);         /* define a global symbol at bss start */
+    KEEP(*(.sram3_bss))
+    KEEP(*(.sram3_bss*))
+
+    . = ALIGN(4);
+    sram3_bss_end = ABSOLUTE(.);
+  } >RAM_D3
+
+
+  itcm_data_load_addr = LOADADDR(.itcm_data);
+
+  .itcm_data :
+  {
+    . = ALIGN(4);
+    itcm_data_start = ABSOLUTE(.);        /* create a global symbol at data start */
+    KEEP(*(.itcm_data))           /* .data sections */
+    KEEP(*(.itcm_data*))          /* .data* sections */
+
+    . = ALIGN(4);
+    itcm_data_end = ABSOLUTE(.);        /* define a global symbol at data end */
+  } >RAM_D3 AT> FLASH
+
+
+  /* Uninitialized data section */
+  . = ALIGN(4);
+  .itcm_bss (NOLOAD) :
+  {
+    /* This is used by the startup in order to initialize the .bss secion */
+    itcm_bss_start = ABSOLUTE(.);         /* define a global symbol at bss start */
+    KEEP(*(.itcm_bss))
+    KEEP(*(.itcm_bss*))
+
+    . = ALIGN(4);
+    itcm_bss_end = ABSOLUTE(.);
+  } >RAM_D3
 }
 
 

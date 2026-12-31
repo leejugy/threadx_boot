@@ -1,4 +1,4 @@
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 1
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccsQXsEm.s 			page 1
 
 
    1              		.cpu cortex-m7
@@ -26,7 +26,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 1
   23              		.thumb_func
   25              	linked_list_unlink:
   26              	.LVL0:
-  27              	.LFB160:
+  27              	.LFB161:
    1:THREADX_API/api_linked_list.c **** #include "api_linked_list.h"
    2:THREADX_API/api_linked_list.c **** 
    3:THREADX_API/api_linked_list.c **** void linked_list_add_to_tail(linked_list_t *list, linked_node_t *node, void *data, uint32_t data_si
@@ -58,7 +58,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 1
   29:THREADX_API/api_linked_list.c ****     node->data = data;
   30:THREADX_API/api_linked_list.c ****     node->data_size = data_size;
   31:THREADX_API/api_linked_list.c ****     /* 첫 노드 삽입인지 체크 */
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 2
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccsQXsEm.s 			page 2
 
 
   32:THREADX_API/api_linked_list.c ****     if (list->head == NULL && list->tail == NULL) {
@@ -118,7 +118,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 1
   63:THREADX_API/api_linked_list.c ****         /* tail 노드가 아님, 단순하게, prev->next와 현재 노드 연결 제거 */
   64:THREADX_API/api_linked_list.c ****         prev->next = next;
   51              		.loc 1 64 9 is_stmt 1 view .LVU11
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 3
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccsQXsEm.s 			page 3
 
 
   52              		.loc 1 64 20 is_stmt 0 view .LVU12
@@ -159,7 +159,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 1
   75 0018 4360     		str	r3, [r0, #4]
   76 001a F7E7     		b	.L5
   77              		.cfi_endproc
-  78              	.LFE160:
+  78              	.LFE161:
   80              		.section	.text.linked_list_add_to_tail,"ax",%progbits
   81              		.align	1
   82              		.global	linked_list_add_to_tail
@@ -168,7 +168,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 1
   85              		.thumb_func
   87              	linked_list_add_to_tail:
   88              	.LVL5:
-  89              	.LFB158:
+  89              	.LFB159:
    4:THREADX_API/api_linked_list.c ****     /* 노드에 데이터 정보를 복제 */
   90              		.loc 1 4 1 is_stmt 1 view -0
   91              		.cfi_startproc
@@ -178,7 +178,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 1
    6:THREADX_API/api_linked_list.c ****     node->data_size = data_size;
   95              		.loc 1 6 5 view .LVU24
    6:THREADX_API/api_linked_list.c ****     node->data_size = data_size;
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 4
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccsQXsEm.s 			page 4
 
 
   96              		.loc 1 6 16 is_stmt 0 view .LVU25
@@ -238,7 +238,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 1
  132              		.loc 1 9 28 discriminator 1 view .LVU43
  133 001a 002B     		cmp	r3, #0
  134 001c F4D1     		bne	.L7
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 5
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccsQXsEm.s 			page 5
 
 
   11:THREADX_API/api_linked_list.c ****         list->tail = node;
@@ -264,7 +264,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 1
  147 0024 0B60     		str	r3, [r1]
  148 0026 7047     		bx	lr
  149              		.cfi_endproc
- 150              	.LFE158:
+ 150              	.LFE159:
  152              		.section	.text.linked_list_add_to_head,"ax",%progbits
  153              		.align	1
  154              		.global	linked_list_add_to_head
@@ -273,7 +273,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 1
  157              		.thumb_func
  159              	linked_list_add_to_head:
  160              	.LVL10:
- 161              	.LFB159:
+ 161              	.LFB160:
   27:THREADX_API/api_linked_list.c ****     /* 노드에 데이터 정보를 복제 */
  162              		.loc 1 27 1 is_stmt 1 view -0
  163              		.cfi_startproc
@@ -298,7 +298,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 1
  176              	.LVL11:
   32:THREADX_API/api_linked_list.c ****         /* 첫 번째 노드 삽입 */
  177              		.loc 1 32 8 view .LVU59
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 6
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccsQXsEm.s 			page 6
 
 
  178 0006 33B1     		cbz	r3, .L13
@@ -358,7 +358,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 1
   37:THREADX_API/api_linked_list.c ****         node->prev = NULL;
  215              		.loc 1 37 20 is_stmt 0 view .LVU77
  216 0020 4B60     		str	r3, [r1, #4]
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 7
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccsQXsEm.s 			page 7
 
 
   38:THREADX_API/api_linked_list.c ****     } else {
@@ -368,7 +368,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 1
  219 0022 0B60     		str	r3, [r1]
  220 0024 7047     		bx	lr
  221              		.cfi_endproc
- 222              	.LFE159:
+ 222              	.LFE160:
  224              		.section	.text.linked_list_remove_from_tail,"ax",%progbits
  225              		.align	1
  226              		.global	linked_list_remove_from_tail
@@ -377,7 +377,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 1
  229              		.thumb_func
  231              	linked_list_remove_from_tail:
  232              	.LVL17:
- 233              	.LFB161:
+ 233              	.LFB162:
   73:THREADX_API/api_linked_list.c **** 
   74:THREADX_API/api_linked_list.c **** void linked_list_remove_from_tail(linked_list_t *list, linked_node_t *node)
   75:THREADX_API/api_linked_list.c **** {
@@ -418,7 +418,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 1
   82:THREADX_API/api_linked_list.c ****         /* 노드를 찾았는지 */
  259              		.loc 1 82 35 is_stmt 1 view .LVU89
  260 000c 5B68     		ldr	r3, [r3, #4]
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 8
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccsQXsEm.s 			page 8
 
 
  261              	.LVL20:
@@ -441,7 +441,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 1
  271              		.loc 1 90 1 is_stmt 0 view .LVU93
  272 0014 08BD     		pop	{r3, pc}
  273              		.cfi_endproc
- 274              	.LFE161:
+ 274              	.LFE162:
  276              		.section	.text.linked_list_remove_from_head,"ax",%progbits
  277              		.align	1
  278              		.global	linked_list_remove_from_head
@@ -450,7 +450,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 1
  281              		.thumb_func
  283              	linked_list_remove_from_head:
  284              	.LVL23:
- 285              	.LFB162:
+ 285              	.LFB163:
   91:THREADX_API/api_linked_list.c **** 
   92:THREADX_API/api_linked_list.c **** void linked_list_remove_from_head(linked_list_t *list, linked_node_t *node)
   93:THREADX_API/api_linked_list.c **** {
@@ -478,7 +478,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 1
  304              	.L23:
   97:THREADX_API/api_linked_list.c ****         return;
   98:THREADX_API/api_linked_list.c ****     }
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 9
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccsQXsEm.s 			page 9
 
 
   99:THREADX_API/api_linked_list.c ****     /* 전체 노드 탐색 */
@@ -514,26 +514,26 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 1
  323              		.loc 1 108 1 is_stmt 0 view .LVU107
  324 0014 08BD     		pop	{r3, pc}
  325              		.cfi_endproc
- 326              	.LFE162:
+ 326              	.LFE163:
  328              		.text
  329              	.Letext0:
  330              		.file 2 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
  331              		.file 3 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
  332              		.file 4 "THREADX_API/api_linked_list.h"
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 10
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccsQXsEm.s 			page 10
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 api_linked_list.c
-C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s:20     .text.linked_list_unlink:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s:25     .text.linked_list_unlink:00000000 linked_list_unlink
-C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s:81     .text.linked_list_add_to_tail:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s:87     .text.linked_list_add_to_tail:00000000 linked_list_add_to_tail
-C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s:153    .text.linked_list_add_to_head:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s:159    .text.linked_list_add_to_head:00000000 linked_list_add_to_head
-C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s:225    .text.linked_list_remove_from_tail:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s:231    .text.linked_list_remove_from_tail:00000000 linked_list_remove_from_tail
-C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s:277    .text.linked_list_remove_from_head:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s:283    .text.linked_list_remove_from_head:00000000 linked_list_remove_from_head
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccsQXsEm.s:20     .text.linked_list_unlink:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccsQXsEm.s:25     .text.linked_list_unlink:00000000 linked_list_unlink
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccsQXsEm.s:81     .text.linked_list_add_to_tail:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccsQXsEm.s:87     .text.linked_list_add_to_tail:00000000 linked_list_add_to_tail
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccsQXsEm.s:153    .text.linked_list_add_to_head:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccsQXsEm.s:159    .text.linked_list_add_to_head:00000000 linked_list_add_to_head
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccsQXsEm.s:225    .text.linked_list_remove_from_tail:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccsQXsEm.s:231    .text.linked_list_remove_from_tail:00000000 linked_list_remove_from_tail
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccsQXsEm.s:277    .text.linked_list_remove_from_head:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccsQXsEm.s:283    .text.linked_list_remove_from_head:00000000 linked_list_remove_from_head
 
 NO UNDEFINED SYMBOLS

@@ -1,4 +1,4 @@
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 1
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 1
 
 
    1              		.cpu cortex-m7
@@ -58,7 +58,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 1
   15:THREADX_API/api_ymodem.c ****         }
   16:THREADX_API/api_ymodem.c **** 
   17:THREADX_API/api_ymodem.c ****         if (crc & 0x10000) {
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 2
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 2
 
 
   18:THREADX_API/api_ymodem.c ****             crc ^= 0x1021;
@@ -118,7 +118,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 1
   21:THREADX_API/api_ymodem.c **** 
   22:THREADX_API/api_ymodem.c ****     return crc & 0xFFFFU;
   79              		.loc 1 22 5 is_stmt 1 view .LVU20
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 3
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 3
 
 
   23:THREADX_API/api_ymodem.c **** }
@@ -178,7 +178,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 1
  126 000a 14F8011B 		ldrb	r1, [r4], #1	@ zero_extendqisi2
  127              	.LVL16:
  128              		.loc 1 31 15 view .LVU33
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 4
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 4
 
 
  129 000e 80B2     		uxth	r0, r0
@@ -238,7 +238,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 1
  174              		.cfi_def_cfa_offset 4
  175              		.cfi_offset 14, -4
  176 0002 83B0     		sub	sp, sp, #12
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 5
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 5
 
 
  177              	.LCFI2:
@@ -298,7 +298,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 1
  221              		.loc 1 53 5 view .LVU57
  222              		.loc 1 53 17 is_stmt 0 view .LVU58
  223 0000 0023     		movs	r3, #0
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 6
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 6
 
 
  224 0002 80F81235 		strb	r3, [r0, #1298]
@@ -358,7 +358,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 1
  270 000e FFF7FEFF 		bl	ymodem_send_byte
  271              	.LVL29:
   64:THREADX_API/api_ymodem.c ****     ymodem_recv_clear(y);
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 7
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 7
 
 
  272              		.loc 1 64 5 view .LVU72
@@ -418,7 +418,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 1
  319              		.loc 1 73 5 is_stmt 1 view .LVU85
  320              		.loc 1 73 22 is_stmt 0 view .LVU86
  321 001e 84F81A35 		strb	r3, [r4, #1306]
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 8
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 8
 
 
   74:THREADX_API/api_ymodem.c **** }
@@ -454,153 +454,159 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 1
   91:THREADX_API/api_ymodem.c **** 
   92:THREADX_API/api_ymodem.c **** static void ymodem_recv_process(ymodem_t *y)
   93:THREADX_API/api_ymodem.c **** {
-  94:THREADX_API/api_ymodem.c ****     if (y->seq_duplicate) {
-  95:THREADX_API/api_ymodem.c ****         return;
-  96:THREADX_API/api_ymodem.c ****     }
-  97:THREADX_API/api_ymodem.c **** 
-  98:THREADX_API/api_ymodem.c ****     switch (y->proc_step) {
-  99:THREADX_API/api_ymodem.c ****     case YMODEM_PROC_FILE_INIT:
- 100:THREADX_API/api_ymodem.c ****         if (ymodem_recv_file_info(y) < 0) {
- 101:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
- 102:THREADX_API/api_ymodem.c ****             break;
- 103:THREADX_API/api_ymodem.c ****         }
- 104:THREADX_API/api_ymodem.c ****         ymodem_send_byte(y, YMODEM_ACK);
- 105:THREADX_API/api_ymodem.c ****         ymodem_send_byte(y, YMODEM_C);
- 106:THREADX_API/api_ymodem.c ****         y->proc_step = YMODEM_PROC_FILE;
- 107:THREADX_API/api_ymodem.c ****         break;
- 108:THREADX_API/api_ymodem.c **** 
- 109:THREADX_API/api_ymodem.c ****     case YMODEM_PROC_FILE:
- 110:THREADX_API/api_ymodem.c ****         if (y->rx_file) {
- 111:THREADX_API/api_ymodem.c ****             y->err = y->rx_file(y, y->rx_buf, y->rx_size);
- 112:THREADX_API/api_ymodem.c ****             if (y->err < 0) {
- 113:THREADX_API/api_ymodem.c ****                 ymodem_recv_cancel(y);
- 114:THREADX_API/api_ymodem.c ****                 break;
- 115:THREADX_API/api_ymodem.c ****             }
- 116:THREADX_API/api_ymodem.c ****         }
- 117:THREADX_API/api_ymodem.c ****         y->total_size += y->rx_size;
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 9
+  94:THREADX_API/api_ymodem.c ****     uint32_t rx_size = 0;
+  95:THREADX_API/api_ymodem.c ****     if (y->seq_duplicate) {
+  96:THREADX_API/api_ymodem.c ****         return;
+  97:THREADX_API/api_ymodem.c ****     }
+  98:THREADX_API/api_ymodem.c **** 
+  99:THREADX_API/api_ymodem.c ****     switch (y->proc_step) {
+ 100:THREADX_API/api_ymodem.c ****     case YMODEM_PROC_FILE_INIT:
+ 101:THREADX_API/api_ymodem.c ****         if (ymodem_recv_file_info(y) < 0) {
+ 102:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
+ 103:THREADX_API/api_ymodem.c ****             break;
+ 104:THREADX_API/api_ymodem.c ****         }
+ 105:THREADX_API/api_ymodem.c ****         ymodem_send_byte(y, YMODEM_ACK);
+ 106:THREADX_API/api_ymodem.c ****         ymodem_send_byte(y, YMODEM_C);
+ 107:THREADX_API/api_ymodem.c ****         y->proc_step = YMODEM_PROC_FILE;
+ 108:THREADX_API/api_ymodem.c ****         break;
+ 109:THREADX_API/api_ymodem.c **** 
+ 110:THREADX_API/api_ymodem.c ****     case YMODEM_PROC_FILE:
+ 111:THREADX_API/api_ymodem.c ****         if (y->rx_file) {
+ 112:THREADX_API/api_ymodem.c ****             if (y->total_size + y->rx_size > y->file_size) {
+ 113:THREADX_API/api_ymodem.c ****                 rx_size = y->file_size - y->total_size;
+ 114:THREADX_API/api_ymodem.c ****             } else {
+ 115:THREADX_API/api_ymodem.c ****                 rx_size = y->rx_size;
+ 116:THREADX_API/api_ymodem.c ****             }
+ 117:THREADX_API/api_ymodem.c ****             y->err = y->rx_file(y, y->rx_buf, rx_size);
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 9
 
 
- 118:THREADX_API/api_ymodem.c ****         ymodem_send_byte(y, YMODEM_ACK);
- 119:THREADX_API/api_ymodem.c ****         break;
- 120:THREADX_API/api_ymodem.c **** 
- 121:THREADX_API/api_ymodem.c ****     case YMODEM_PROC_END:
- 122:THREADX_API/api_ymodem.c ****         switch (y->end_step) {
- 123:THREADX_API/api_ymodem.c ****         case YMODEM_END_1:
- 124:THREADX_API/api_ymodem.c ****             y->end_step = YMODEM_END_2;
- 125:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_NACK);
- 126:THREADX_API/api_ymodem.c ****             break;
- 127:THREADX_API/api_ymodem.c **** 
- 128:THREADX_API/api_ymodem.c ****         case YMODEM_END_2:
- 129:THREADX_API/api_ymodem.c ****             y->seq = UINT8_MAX;
- 130:THREADX_API/api_ymodem.c ****             y->end_step = YMODEM_END_3;
- 131:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_ACK);
- 132:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_C);
- 133:THREADX_API/api_ymodem.c ****             break;
- 134:THREADX_API/api_ymodem.c ****         
- 135:THREADX_API/api_ymodem.c ****         case YMODEM_END_3:
- 136:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_ACK);
- 137:THREADX_API/api_ymodem.c ****             ymodem_recv_clear(y);
- 138:THREADX_API/api_ymodem.c ****             break;
- 139:THREADX_API/api_ymodem.c **** 
- 140:THREADX_API/api_ymodem.c ****         default:
- 141:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
- 142:THREADX_API/api_ymodem.c ****             break;
- 143:THREADX_API/api_ymodem.c ****         }
- 144:THREADX_API/api_ymodem.c ****         break;
- 145:THREADX_API/api_ymodem.c ****     
- 146:THREADX_API/api_ymodem.c ****     default:
- 147:THREADX_API/api_ymodem.c ****         ymodem_recv_cancel(y);
- 148:THREADX_API/api_ymodem.c ****         break;
- 149:THREADX_API/api_ymodem.c ****     }
- 150:THREADX_API/api_ymodem.c **** }
- 151:THREADX_API/api_ymodem.c **** 
- 152:THREADX_API/api_ymodem.c **** static void ymodem_recv_header(ymodem_t *y, uint8_t c)
- 153:THREADX_API/api_ymodem.c **** {
- 154:THREADX_API/api_ymodem.c ****     if (c == YMODEM_SOH) {
- 155:THREADX_API/api_ymodem.c ****         y->soh = true;
- 156:THREADX_API/api_ymodem.c ****         y->parse_step = YMODEM_PARSER_SEQ;
- 157:THREADX_API/api_ymodem.c ****     } else if (c == YMODEM_STX) {
- 158:THREADX_API/api_ymodem.c ****         y->soh = false;
- 159:THREADX_API/api_ymodem.c ****         y->parse_step = YMODEM_PARSER_SEQ;
- 160:THREADX_API/api_ymodem.c ****     } else if (c == YMODEM_CAN || c == YMODEM_ESC) {
- 161:THREADX_API/api_ymodem.c ****         y->err = -ECANCELED;
- 162:THREADX_API/api_ymodem.c ****         ymodem_recv_cancel(y);
- 163:THREADX_API/api_ymodem.c ****     } else if (c == YMODEM_EOT) {
- 164:THREADX_API/api_ymodem.c ****         y->proc_step = YMODEM_PROC_END;
- 165:THREADX_API/api_ymodem.c ****         ymodem_recv_process(y);
- 166:THREADX_API/api_ymodem.c ****     }
- 167:THREADX_API/api_ymodem.c **** }
- 168:THREADX_API/api_ymodem.c **** 
- 169:THREADX_API/api_ymodem.c **** static void ymodem_recv_data(ymodem_t *y, uint8_t c)
- 170:THREADX_API/api_ymodem.c **** {
- 337              		.loc 1 170 1 is_stmt 1 view -0
+ 118:THREADX_API/api_ymodem.c ****             if (y->err < 0) {
+ 119:THREADX_API/api_ymodem.c ****                 ymodem_recv_cancel(y);
+ 120:THREADX_API/api_ymodem.c ****                 break;
+ 121:THREADX_API/api_ymodem.c ****             }
+ 122:THREADX_API/api_ymodem.c ****         }
+ 123:THREADX_API/api_ymodem.c ****         y->total_size += y->rx_size;
+ 124:THREADX_API/api_ymodem.c ****         ymodem_send_byte(y, YMODEM_ACK);
+ 125:THREADX_API/api_ymodem.c ****         break;
+ 126:THREADX_API/api_ymodem.c **** 
+ 127:THREADX_API/api_ymodem.c ****     case YMODEM_PROC_END:
+ 128:THREADX_API/api_ymodem.c ****         switch (y->end_step) {
+ 129:THREADX_API/api_ymodem.c ****         case YMODEM_END_1:
+ 130:THREADX_API/api_ymodem.c ****             y->end_step = YMODEM_END_2;
+ 131:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_NACK);
+ 132:THREADX_API/api_ymodem.c ****             break;
+ 133:THREADX_API/api_ymodem.c **** 
+ 134:THREADX_API/api_ymodem.c ****         case YMODEM_END_2:
+ 135:THREADX_API/api_ymodem.c ****             y->seq = UINT8_MAX;
+ 136:THREADX_API/api_ymodem.c ****             y->end_step = YMODEM_END_3;
+ 137:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_ACK);
+ 138:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_C);
+ 139:THREADX_API/api_ymodem.c ****             break;
+ 140:THREADX_API/api_ymodem.c ****         
+ 141:THREADX_API/api_ymodem.c ****         case YMODEM_END_3:
+ 142:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_ACK);
+ 143:THREADX_API/api_ymodem.c ****             ymodem_recv_clear(y);
+ 144:THREADX_API/api_ymodem.c ****             break;
+ 145:THREADX_API/api_ymodem.c **** 
+ 146:THREADX_API/api_ymodem.c ****         default:
+ 147:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
+ 148:THREADX_API/api_ymodem.c ****             break;
+ 149:THREADX_API/api_ymodem.c ****         }
+ 150:THREADX_API/api_ymodem.c ****         break;
+ 151:THREADX_API/api_ymodem.c ****     
+ 152:THREADX_API/api_ymodem.c ****     default:
+ 153:THREADX_API/api_ymodem.c ****         ymodem_recv_cancel(y);
+ 154:THREADX_API/api_ymodem.c ****         break;
+ 155:THREADX_API/api_ymodem.c ****     }
+ 156:THREADX_API/api_ymodem.c **** }
+ 157:THREADX_API/api_ymodem.c **** 
+ 158:THREADX_API/api_ymodem.c **** static void ymodem_recv_header(ymodem_t *y, uint8_t c)
+ 159:THREADX_API/api_ymodem.c **** {
+ 160:THREADX_API/api_ymodem.c ****     if (c == YMODEM_SOH) {
+ 161:THREADX_API/api_ymodem.c ****         y->soh = true;
+ 162:THREADX_API/api_ymodem.c ****         y->parse_step = YMODEM_PARSER_SEQ;
+ 163:THREADX_API/api_ymodem.c ****     } else if (c == YMODEM_STX) {
+ 164:THREADX_API/api_ymodem.c ****         y->soh = false;
+ 165:THREADX_API/api_ymodem.c ****         y->parse_step = YMODEM_PARSER_SEQ;
+ 166:THREADX_API/api_ymodem.c ****     } else if (c == YMODEM_CAN || c == YMODEM_ESC) {
+ 167:THREADX_API/api_ymodem.c ****         y->err = -ECANCELED;
+ 168:THREADX_API/api_ymodem.c ****         ymodem_recv_cancel(y);
+ 169:THREADX_API/api_ymodem.c ****     } else if (c == YMODEM_EOT) {
+ 170:THREADX_API/api_ymodem.c ****         y->proc_step = YMODEM_PROC_END;
+ 171:THREADX_API/api_ymodem.c ****         ymodem_recv_process(y);
+ 172:THREADX_API/api_ymodem.c ****     }
+ 173:THREADX_API/api_ymodem.c **** }
+ 174:THREADX_API/api_ymodem.c **** 
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 10
+
+
+ 175:THREADX_API/api_ymodem.c **** static void ymodem_recv_data(ymodem_t *y, uint8_t c)
+ 176:THREADX_API/api_ymodem.c **** {
+ 337              		.loc 1 176 1 is_stmt 1 view -0
  338              		.cfi_startproc
  339              		@ args = 0, pretend = 0, frame = 0
  340              		@ frame_needed = 0, uses_anonymous_args = 0
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 10
-
-
  341              		@ link register save eliminated.
- 171:THREADX_API/api_ymodem.c ****     y->rx_buf[y->rx_size++] = c;
- 342              		.loc 1 171 5 view .LVU90
- 343              		.loc 1 171 16 is_stmt 0 view .LVU91
+ 177:THREADX_API/api_ymodem.c ****     y->rx_buf[y->rx_size++] = c;
+ 342              		.loc 1 177 5 view .LVU90
+ 343              		.loc 1 177 16 is_stmt 0 view .LVU91
  344 0000 D0F80835 		ldr	r3, [r0, #1288]
- 345              		.loc 1 171 25 view .LVU92
+ 345              		.loc 1 177 25 view .LVU92
  346 0004 5A1C     		adds	r2, r3, #1
  347 0006 C0F80825 		str	r2, [r0, #1288]
- 348              		.loc 1 171 29 view .LVU93
+ 348              		.loc 1 177 29 view .LVU93
  349 000a 0344     		add	r3, r3, r0
  350 000c 83F80811 		strb	r1, [r3, #264]
- 172:THREADX_API/api_ymodem.c ****     if (y->soh) {
- 351              		.loc 1 172 5 is_stmt 1 view .LVU94
- 352              		.loc 1 172 10 is_stmt 0 view .LVU95
+ 178:THREADX_API/api_ymodem.c ****     if (y->soh) {
+ 351              		.loc 1 178 5 is_stmt 1 view .LVU94
+ 352              		.loc 1 178 10 is_stmt 0 view .LVU95
  353 0010 90F81835 		ldrb	r3, [r0, #1304]	@ zero_extendqisi2
- 354              		.loc 1 172 8 view .LVU96
+ 354              		.loc 1 178 8 view .LVU96
  355 0014 33B1     		cbz	r3, .L18
- 173:THREADX_API/api_ymodem.c ****         if (y->rx_size == YMODEM_SOH_LEN) {
- 356              		.loc 1 173 9 is_stmt 1 view .LVU97
- 357              		.loc 1 173 12 is_stmt 0 view .LVU98
+ 179:THREADX_API/api_ymodem.c ****         if (y->rx_size == YMODEM_SOH_LEN) {
+ 356              		.loc 1 179 9 is_stmt 1 view .LVU97
+ 357              		.loc 1 179 12 is_stmt 0 view .LVU98
  358 0016 802A     		cmp	r2, #128
  359 0018 00D0     		beq	.L20
  360              	.L17:
- 174:THREADX_API/api_ymodem.c ****             y->parse_step = YMODEM_PARSER_CRC16_HIGH;
- 175:THREADX_API/api_ymodem.c ****         }
- 176:THREADX_API/api_ymodem.c ****     } else {
- 177:THREADX_API/api_ymodem.c ****         if (y->rx_size == YMODEM_STX_LEN) {
- 178:THREADX_API/api_ymodem.c ****             y->parse_step = YMODEM_PARSER_CRC16_HIGH;
- 179:THREADX_API/api_ymodem.c ****         }
- 180:THREADX_API/api_ymodem.c ****     }
- 181:THREADX_API/api_ymodem.c **** }
- 361              		.loc 1 181 1 view .LVU99
+ 180:THREADX_API/api_ymodem.c ****             y->parse_step = YMODEM_PARSER_CRC16_HIGH;
+ 181:THREADX_API/api_ymodem.c ****         }
+ 182:THREADX_API/api_ymodem.c ****     } else {
+ 183:THREADX_API/api_ymodem.c ****         if (y->rx_size == YMODEM_STX_LEN) {
+ 184:THREADX_API/api_ymodem.c ****             y->parse_step = YMODEM_PARSER_CRC16_HIGH;
+ 185:THREADX_API/api_ymodem.c ****         }
+ 186:THREADX_API/api_ymodem.c ****     }
+ 187:THREADX_API/api_ymodem.c **** }
+ 361              		.loc 1 187 1 view .LVU99
  362 001a 7047     		bx	lr
  363              	.L20:
- 174:THREADX_API/api_ymodem.c ****             y->parse_step = YMODEM_PARSER_CRC16_HIGH;
- 364              		.loc 1 174 13 is_stmt 1 view .LVU100
- 174:THREADX_API/api_ymodem.c ****             y->parse_step = YMODEM_PARSER_CRC16_HIGH;
- 365              		.loc 1 174 27 is_stmt 0 view .LVU101
+ 180:THREADX_API/api_ymodem.c ****             y->parse_step = YMODEM_PARSER_CRC16_HIGH;
+ 364              		.loc 1 180 13 is_stmt 1 view .LVU100
+ 180:THREADX_API/api_ymodem.c ****             y->parse_step = YMODEM_PARSER_CRC16_HIGH;
+ 365              		.loc 1 180 27 is_stmt 0 view .LVU101
  366 001c 0423     		movs	r3, #4
  367 001e 80F81035 		strb	r3, [r0, #1296]
  368 0022 7047     		bx	lr
  369              	.L18:
- 177:THREADX_API/api_ymodem.c ****             y->parse_step = YMODEM_PARSER_CRC16_HIGH;
- 370              		.loc 1 177 9 is_stmt 1 view .LVU102
- 177:THREADX_API/api_ymodem.c ****             y->parse_step = YMODEM_PARSER_CRC16_HIGH;
- 371              		.loc 1 177 12 is_stmt 0 view .LVU103
+ 183:THREADX_API/api_ymodem.c ****             y->parse_step = YMODEM_PARSER_CRC16_HIGH;
+ 370              		.loc 1 183 9 is_stmt 1 view .LVU102
+ 183:THREADX_API/api_ymodem.c ****             y->parse_step = YMODEM_PARSER_CRC16_HIGH;
+ 371              		.loc 1 183 12 is_stmt 0 view .LVU103
  372 0024 B2F5806F 		cmp	r2, #1024
  373 0028 F7D1     		bne	.L17
- 178:THREADX_API/api_ymodem.c ****         }
- 374              		.loc 1 178 13 is_stmt 1 view .LVU104
- 178:THREADX_API/api_ymodem.c ****         }
- 375              		.loc 1 178 27 is_stmt 0 view .LVU105
+ 184:THREADX_API/api_ymodem.c ****         }
+ 374              		.loc 1 184 13 is_stmt 1 view .LVU104
+ 184:THREADX_API/api_ymodem.c ****         }
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 11
+
+
+ 375              		.loc 1 184 27 is_stmt 0 view .LVU105
  376 002a 0423     		movs	r3, #4
  377 002c 80F81035 		strb	r3, [r0, #1296]
- 378              		.loc 1 181 1 view .LVU106
+ 378              		.loc 1 187 1 view .LVU106
  379 0030 F3E7     		b	.L17
  380              		.cfi_endproc
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 11
-
-
  381              	.LFE20:
  383              		.section	.text.ymodem_recv_seq,"ax",%progbits
  384              		.align	1
@@ -610,72 +616,72 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 1
  389              	ymodem_recv_seq:
  390              	.LVL34:
  391              	.LFB21:
- 182:THREADX_API/api_ymodem.c **** 
- 183:THREADX_API/api_ymodem.c **** static void ymodem_recv_seq(ymodem_t *y, uint8_t c)
- 184:THREADX_API/api_ymodem.c **** {
- 392              		.loc 1 184 1 is_stmt 1 view -0
+ 188:THREADX_API/api_ymodem.c **** 
+ 189:THREADX_API/api_ymodem.c **** static void ymodem_recv_seq(ymodem_t *y, uint8_t c)
+ 190:THREADX_API/api_ymodem.c **** {
+ 392              		.loc 1 190 1 is_stmt 1 view -0
  393              		.cfi_startproc
  394              		@ args = 0, pretend = 0, frame = 0
  395              		@ frame_needed = 0, uses_anonymous_args = 0
- 396              		.loc 1 184 1 is_stmt 0 view .LVU108
+ 396              		.loc 1 190 1 is_stmt 0 view .LVU108
  397 0000 08B5     		push	{r3, lr}
  398              	.LCFI6:
  399              		.cfi_def_cfa_offset 8
  400              		.cfi_offset 3, -8
  401              		.cfi_offset 14, -4
- 185:THREADX_API/api_ymodem.c ****     if ((uint8_t)(y->seq) == c) {
- 402              		.loc 1 185 5 is_stmt 1 view .LVU109
- 403              		.loc 1 185 20 is_stmt 0 view .LVU110
+ 191:THREADX_API/api_ymodem.c ****     if ((uint8_t)(y->seq) == c) {
+ 402              		.loc 1 191 5 is_stmt 1 view .LVU109
+ 403              		.loc 1 191 20 is_stmt 0 view .LVU110
  404 0002 90F81B35 		ldrb	r3, [r0, #1307]	@ zero_extendqisi2
- 405              		.loc 1 185 8 view .LVU111
+ 405              		.loc 1 191 8 view .LVU111
  406 0006 8B42     		cmp	r3, r1
  407 0008 09D0     		beq	.L26
- 186:THREADX_API/api_ymodem.c ****         y->seq_duplicate = true;
- 187:THREADX_API/api_ymodem.c ****     } else if ((uint8_t)(y->seq + 1) != c) {
- 408              		.loc 1 187 12 is_stmt 1 view .LVU112
- 409              		.loc 1 187 16 is_stmt 0 view .LVU113
+ 192:THREADX_API/api_ymodem.c ****         y->seq_duplicate = true;
+ 193:THREADX_API/api_ymodem.c ****     } else if ((uint8_t)(y->seq + 1) != c) {
+ 408              		.loc 1 193 12 is_stmt 1 view .LVU112
+ 409              		.loc 1 193 16 is_stmt 0 view .LVU113
  410 000a 0133     		adds	r3, r3, #1
  411 000c DBB2     		uxtb	r3, r3
- 412              		.loc 1 187 15 view .LVU114
+ 412              		.loc 1 193 15 view .LVU114
  413 000e 8B42     		cmp	r3, r1
  414 0010 09D1     		bne	.L27
  415              	.L23:
- 188:THREADX_API/api_ymodem.c ****         ymodem_recv_nack(y);
- 189:THREADX_API/api_ymodem.c ****         return;
- 190:THREADX_API/api_ymodem.c ****     }
- 191:THREADX_API/api_ymodem.c ****     y->recv_seq = c;
- 416              		.loc 1 191 5 is_stmt 1 view .LVU115
- 417              		.loc 1 191 17 is_stmt 0 view .LVU116
+ 194:THREADX_API/api_ymodem.c ****         ymodem_recv_nack(y);
+ 195:THREADX_API/api_ymodem.c ****         return;
+ 196:THREADX_API/api_ymodem.c ****     }
+ 197:THREADX_API/api_ymodem.c ****     y->recv_seq = c;
+ 416              		.loc 1 197 5 is_stmt 1 view .LVU115
+ 417              		.loc 1 197 17 is_stmt 0 view .LVU116
  418 0012 80F81C15 		strb	r1, [r0, #1308]
- 192:THREADX_API/api_ymodem.c ****     y->parse_step = YMODEM_PARSER_NSEQ;
- 419              		.loc 1 192 5 is_stmt 1 view .LVU117
- 420              		.loc 1 192 19 is_stmt 0 view .LVU118
+ 198:THREADX_API/api_ymodem.c ****     y->parse_step = YMODEM_PARSER_NSEQ;
+ 419              		.loc 1 198 5 is_stmt 1 view .LVU117
+ 420              		.loc 1 198 19 is_stmt 0 view .LVU118
  421 0016 0223     		movs	r3, #2
  422 0018 80F81035 		strb	r3, [r0, #1296]
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 12
+
+
  423              	.LVL35:
  424              	.L21:
- 193:THREADX_API/api_ymodem.c **** }
- 425              		.loc 1 193 1 view .LVU119
+ 199:THREADX_API/api_ymodem.c **** }
+ 425              		.loc 1 199 1 view .LVU119
  426 001c 08BD     		pop	{r3, pc}
  427              	.LVL36:
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 12
-
-
  428              	.L26:
- 186:THREADX_API/api_ymodem.c ****     } else if ((uint8_t)(y->seq + 1) != c) {
- 429              		.loc 1 186 9 is_stmt 1 view .LVU120
- 186:THREADX_API/api_ymodem.c ****     } else if ((uint8_t)(y->seq + 1) != c) {
- 430              		.loc 1 186 26 is_stmt 0 view .LVU121
+ 192:THREADX_API/api_ymodem.c ****     } else if ((uint8_t)(y->seq + 1) != c) {
+ 429              		.loc 1 192 9 is_stmt 1 view .LVU120
+ 192:THREADX_API/api_ymodem.c ****     } else if ((uint8_t)(y->seq + 1) != c) {
+ 430              		.loc 1 192 26 is_stmt 0 view .LVU121
  431 001e 0123     		movs	r3, #1
  432 0020 80F81A35 		strb	r3, [r0, #1306]
  433 0024 F5E7     		b	.L23
  434              	.L27:
- 188:THREADX_API/api_ymodem.c ****         return;
- 435              		.loc 1 188 9 is_stmt 1 view .LVU122
+ 194:THREADX_API/api_ymodem.c ****         return;
+ 435              		.loc 1 194 9 is_stmt 1 view .LVU122
  436 0026 FFF7FEFF 		bl	ymodem_recv_nack
  437              	.LVL37:
- 189:THREADX_API/api_ymodem.c ****     }
- 438              		.loc 1 189 9 view .LVU123
+ 195:THREADX_API/api_ymodem.c ****     }
+ 438              		.loc 1 195 9 view .LVU123
  439 002a F7E7     		b	.L21
  440              		.cfi_endproc
  441              	.LFE21:
@@ -687,56 +693,56 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 1
  449              	ymodem_recv_nseq:
  450              	.LVL38:
  451              	.LFB22:
- 194:THREADX_API/api_ymodem.c **** 
- 195:THREADX_API/api_ymodem.c **** static void ymodem_recv_nseq(ymodem_t *y, uint8_t c)
- 196:THREADX_API/api_ymodem.c **** {
- 452              		.loc 1 196 1 view -0
+ 200:THREADX_API/api_ymodem.c **** 
+ 201:THREADX_API/api_ymodem.c **** static void ymodem_recv_nseq(ymodem_t *y, uint8_t c)
+ 202:THREADX_API/api_ymodem.c **** {
+ 452              		.loc 1 202 1 view -0
  453              		.cfi_startproc
  454              		@ args = 0, pretend = 0, frame = 0
  455              		@ frame_needed = 0, uses_anonymous_args = 0
- 456              		.loc 1 196 1 is_stmt 0 view .LVU125
+ 456              		.loc 1 202 1 is_stmt 0 view .LVU125
  457 0000 08B5     		push	{r3, lr}
  458              	.LCFI7:
  459              		.cfi_def_cfa_offset 8
  460              		.cfi_offset 3, -8
  461              		.cfi_offset 14, -4
- 197:THREADX_API/api_ymodem.c ****     if (y->recv_seq != (uint8_t)~c) {
- 462              		.loc 1 197 5 is_stmt 1 view .LVU126
- 463              		.loc 1 197 10 is_stmt 0 view .LVU127
+ 203:THREADX_API/api_ymodem.c ****     if (y->recv_seq != (uint8_t)~c) {
+ 462              		.loc 1 203 5 is_stmt 1 view .LVU126
+ 463              		.loc 1 203 10 is_stmt 0 view .LVU127
  464 0002 90F81C35 		ldrb	r3, [r0, #1308]	@ zero_extendqisi2
- 465              		.loc 1 197 24 view .LVU128
+ 465              		.loc 1 203 24 view .LVU128
  466 0006 C943     		mvns	r1, r1
  467              	.LVL39:
- 468              		.loc 1 197 24 view .LVU129
+ 468              		.loc 1 203 24 view .LVU129
  469 0008 C9B2     		uxtb	r1, r1
  470              	.LVL40:
- 471              		.loc 1 197 8 view .LVU130
+ 471              		.loc 1 203 8 view .LVU130
  472 000a 8B42     		cmp	r3, r1
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 13
+
+
  473 000c 03D1     		bne	.L32
- 198:THREADX_API/api_ymodem.c ****         ymodem_recv_nack(y);
- 199:THREADX_API/api_ymodem.c ****         return;
- 200:THREADX_API/api_ymodem.c ****     }
- 201:THREADX_API/api_ymodem.c ****     y->parse_step = YMODEM_PARSER_DATA;
- 474              		.loc 1 201 5 is_stmt 1 view .LVU131
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 13
-
-
- 475              		.loc 1 201 19 is_stmt 0 view .LVU132
+ 204:THREADX_API/api_ymodem.c ****         ymodem_recv_nack(y);
+ 205:THREADX_API/api_ymodem.c ****         return;
+ 206:THREADX_API/api_ymodem.c ****     }
+ 207:THREADX_API/api_ymodem.c ****     y->parse_step = YMODEM_PARSER_DATA;
+ 474              		.loc 1 207 5 is_stmt 1 view .LVU131
+ 475              		.loc 1 207 19 is_stmt 0 view .LVU132
  476 000e 0323     		movs	r3, #3
  477 0010 80F81035 		strb	r3, [r0, #1296]
  478              	.LVL41:
  479              	.L28:
- 202:THREADX_API/api_ymodem.c **** }
- 480              		.loc 1 202 1 view .LVU133
+ 208:THREADX_API/api_ymodem.c **** }
+ 480              		.loc 1 208 1 view .LVU133
  481 0014 08BD     		pop	{r3, pc}
  482              	.LVL42:
  483              	.L32:
- 198:THREADX_API/api_ymodem.c ****         ymodem_recv_nack(y);
- 484              		.loc 1 198 9 is_stmt 1 view .LVU134
+ 204:THREADX_API/api_ymodem.c ****         ymodem_recv_nack(y);
+ 484              		.loc 1 204 9 is_stmt 1 view .LVU134
  485 0016 FFF7FEFF 		bl	ymodem_recv_nack
  486              	.LVL43:
- 199:THREADX_API/api_ymodem.c ****     }
- 487              		.loc 1 199 9 view .LVU135
+ 205:THREADX_API/api_ymodem.c ****     }
+ 487              		.loc 1 205 9 view .LVU135
  488 001a FBE7     		b	.L28
  489              		.cfi_endproc
  490              	.LFE22:
@@ -748,39 +754,39 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 1
  498              	ymodem_recv_crc_high:
  499              	.LVL44:
  500              	.LFB23:
- 203:THREADX_API/api_ymodem.c **** 
- 204:THREADX_API/api_ymodem.c **** static void ymodem_recv_crc_high(ymodem_t *y, uint8_t c)
- 205:THREADX_API/api_ymodem.c **** {
- 501              		.loc 1 205 1 view -0
+ 209:THREADX_API/api_ymodem.c **** 
+ 210:THREADX_API/api_ymodem.c **** static void ymodem_recv_crc_high(ymodem_t *y, uint8_t c)
+ 211:THREADX_API/api_ymodem.c **** {
+ 501              		.loc 1 211 1 view -0
  502              		.cfi_startproc
  503              		@ args = 0, pretend = 0, frame = 0
  504              		@ frame_needed = 0, uses_anonymous_args = 0
  505              		@ link register save eliminated.
- 206:THREADX_API/api_ymodem.c ****     y->recv_crc = (c << 8) & 0xff00;
- 506              		.loc 1 206 5 view .LVU137
- 507              		.loc 1 206 17 is_stmt 0 view .LVU138
+ 212:THREADX_API/api_ymodem.c ****     y->recv_crc = (c << 8) & 0xff00;
+ 506              		.loc 1 212 5 view .LVU137
+ 507              		.loc 1 212 17 is_stmt 0 view .LVU138
  508 0000 0902     		lsls	r1, r1, #8
  509              	.LVL45:
- 510              		.loc 1 206 17 view .LVU139
+ 510              		.loc 1 212 17 view .LVU139
  511 0002 A0F81615 		strh	r1, [r0, #1302]	@ movhi
- 207:THREADX_API/api_ymodem.c ****     y->parse_step = YMODEM_PARSER_CRC16_LOW;
- 512              		.loc 1 207 5 is_stmt 1 view .LVU140
- 513              		.loc 1 207 19 is_stmt 0 view .LVU141
+ 213:THREADX_API/api_ymodem.c ****     y->parse_step = YMODEM_PARSER_CRC16_LOW;
+ 512              		.loc 1 213 5 is_stmt 1 view .LVU140
+ 513              		.loc 1 213 19 is_stmt 0 view .LVU141
  514 0006 0523     		movs	r3, #5
  515 0008 80F81035 		strb	r3, [r0, #1296]
- 208:THREADX_API/api_ymodem.c **** }
- 516              		.loc 1 208 1 view .LVU142
+ 214:THREADX_API/api_ymodem.c **** }
+ 516              		.loc 1 214 1 view .LVU142
  517 000c 7047     		bx	lr
  518              		.cfi_endproc
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 14
+
+
  519              	.LFE23:
  521              		.section	.rodata.ymodem_recv_file_info.str1.4,"aMS",%progbits,1
  522              		.align	2
  523              	.LC0:
  524 0000 25732025 		.ascii	"%s %ld\000"
  524      6C6400
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 14
-
-
  525              		.section	.text.ymodem_recv_file_info,"ax",%progbits
  526              		.align	1
  527              		.syntax unified
@@ -832,15 +838,15 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 1
  564 0016 04F58273 		add	r3, r4, #260
  565 001a 2246     		mov	r2, r4
  566 001c 0649     		ldr	r1, .L39
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 15
+
+
  567 001e 2846     		mov	r0, r5
  568 0020 FFF7FEFF 		bl	sscanf
  569              	.LVL50:
   85:THREADX_API/api_ymodem.c ****         return true;
  570              		.loc 1 85 5 is_stmt 1 view .LVU153
   85:THREADX_API/api_ymodem.c ****         return true;
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 15
-
-
  571              		.loc 1 85 8 is_stmt 0 view .LVU154
  572 0024 0228     		cmp	r0, #2
  573 0026 01D1     		bne	.L38
@@ -878,1181 +884,1214 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 1
  602              	ymodem_recv_process:
  603              	.LVL54:
  604              	.LFB18:
-  93:THREADX_API/api_ymodem.c ****     if (y->seq_duplicate) {
+  93:THREADX_API/api_ymodem.c ****     uint32_t rx_size = 0;
  605              		.loc 1 93 1 is_stmt 1 view -0
  606              		.cfi_startproc
  607              		@ args = 0, pretend = 0, frame = 0
  608              		@ frame_needed = 0, uses_anonymous_args = 0
-  94:THREADX_API/api_ymodem.c ****         return;
+  94:THREADX_API/api_ymodem.c ****     if (y->seq_duplicate) {
  609              		.loc 1 94 5 view .LVU161
-  94:THREADX_API/api_ymodem.c ****         return;
- 610              		.loc 1 94 10 is_stmt 0 view .LVU162
- 611 0000 90F81A35 		ldrb	r3, [r0, #1306]	@ zero_extendqisi2
-  94:THREADX_API/api_ymodem.c ****         return;
- 612              		.loc 1 94 8 view .LVU163
- 613 0004 002B     		cmp	r3, #0
- 614 0006 62D1     		bne	.L52
-  93:THREADX_API/api_ymodem.c ****     if (y->seq_duplicate) {
- 615              		.loc 1 93 1 view .LVU164
- 616 0008 10B5     		push	{r4, lr}
- 617              	.LCFI9:
- 618              		.cfi_def_cfa_offset 8
- 619              		.cfi_offset 4, -8
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 16
+  95:THREADX_API/api_ymodem.c ****         return;
+ 610              		.loc 1 95 5 view .LVU162
+  95:THREADX_API/api_ymodem.c ****         return;
+ 611              		.loc 1 95 10 is_stmt 0 view .LVU163
+ 612 0000 90F81A35 		ldrb	r3, [r0, #1306]	@ zero_extendqisi2
+  95:THREADX_API/api_ymodem.c ****         return;
+ 613              		.loc 1 95 8 view .LVU164
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 16
 
 
- 620              		.cfi_offset 14, -4
- 621 000a 0446     		mov	r4, r0
-  98:THREADX_API/api_ymodem.c ****     case YMODEM_PROC_FILE_INIT:
- 622              		.loc 1 98 5 is_stmt 1 view .LVU165
-  98:THREADX_API/api_ymodem.c ****     case YMODEM_PROC_FILE_INIT:
- 623              		.loc 1 98 14 is_stmt 0 view .LVU166
- 624 000c 90F81135 		ldrb	r3, [r0, #1297]	@ zero_extendqisi2
-  98:THREADX_API/api_ymodem.c ****     case YMODEM_PROC_FILE_INIT:
- 625              		.loc 1 98 5 view .LVU167
- 626 0010 012B     		cmp	r3, #1
- 627 0012 17D0     		beq	.L43
- 628 0014 022B     		cmp	r3, #2
- 629 0016 31D0     		beq	.L44
- 630 0018 002B     		cmp	r3, #0
- 631 001a 55D1     		bne	.L45
- 100:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
- 632              		.loc 1 100 9 is_stmt 1 view .LVU168
- 100:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
- 633              		.loc 1 100 13 is_stmt 0 view .LVU169
- 634 001c FFF7FEFF 		bl	ymodem_recv_file_info
- 635              	.LVL55:
- 100:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
- 636              		.loc 1 100 12 discriminator 1 view .LVU170
- 637 0020 0028     		cmp	r0, #0
- 638 0022 0BDB     		blt	.L55
- 104:THREADX_API/api_ymodem.c ****         ymodem_send_byte(y, YMODEM_C);
- 639              		.loc 1 104 9 is_stmt 1 view .LVU171
- 640 0024 0621     		movs	r1, #6
- 641 0026 2046     		mov	r0, r4
- 642 0028 FFF7FEFF 		bl	ymodem_send_byte
- 643              	.LVL56:
- 105:THREADX_API/api_ymodem.c ****         y->proc_step = YMODEM_PROC_FILE;
- 644              		.loc 1 105 9 view .LVU172
- 645 002c 4321     		movs	r1, #67
- 646 002e 2046     		mov	r0, r4
- 647 0030 FFF7FEFF 		bl	ymodem_send_byte
- 648              	.LVL57:
- 106:THREADX_API/api_ymodem.c ****         break;
- 649              		.loc 1 106 9 view .LVU173
- 106:THREADX_API/api_ymodem.c ****         break;
- 650              		.loc 1 106 22 is_stmt 0 view .LVU174
- 651 0034 0123     		movs	r3, #1
- 652 0036 84F81135 		strb	r3, [r4, #1297]
- 107:THREADX_API/api_ymodem.c **** 
- 653              		.loc 1 107 9 is_stmt 1 view .LVU175
- 654 003a 47E0     		b	.L41
- 655              	.L55:
- 101:THREADX_API/api_ymodem.c ****             break;
- 656              		.loc 1 101 13 view .LVU176
- 657 003c 2046     		mov	r0, r4
- 658 003e FFF7FEFF 		bl	ymodem_recv_cancel
- 659              	.LVL58:
- 102:THREADX_API/api_ymodem.c ****         }
- 660              		.loc 1 102 13 view .LVU177
- 661 0042 43E0     		b	.L41
- 662              	.LVL59:
- 663              	.L43:
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 17
+ 614 0004 002B     		cmp	r3, #0
+ 615 0006 6CD1     		bne	.L53
+  93:THREADX_API/api_ymodem.c ****     uint32_t rx_size = 0;
+ 616              		.loc 1 93 1 view .LVU165
+ 617 0008 10B5     		push	{r4, lr}
+ 618              	.LCFI9:
+ 619              		.cfi_def_cfa_offset 8
+ 620              		.cfi_offset 4, -8
+ 621              		.cfi_offset 14, -4
+ 622 000a 0446     		mov	r4, r0
+  99:THREADX_API/api_ymodem.c ****     case YMODEM_PROC_FILE_INIT:
+ 623              		.loc 1 99 5 is_stmt 1 view .LVU166
+  99:THREADX_API/api_ymodem.c ****     case YMODEM_PROC_FILE_INIT:
+ 624              		.loc 1 99 14 is_stmt 0 view .LVU167
+ 625 000c 90F81135 		ldrb	r3, [r0, #1297]	@ zero_extendqisi2
+  99:THREADX_API/api_ymodem.c ****     case YMODEM_PROC_FILE_INIT:
+ 626              		.loc 1 99 5 view .LVU168
+ 627 0010 012B     		cmp	r3, #1
+ 628 0012 17D0     		beq	.L43
+ 629 0014 022B     		cmp	r3, #2
+ 630 0016 3BD0     		beq	.L44
+ 631 0018 002B     		cmp	r3, #0
+ 632 001a 5FD1     		bne	.L45
+ 101:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
+ 633              		.loc 1 101 9 is_stmt 1 view .LVU169
+ 101:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
+ 634              		.loc 1 101 13 is_stmt 0 view .LVU170
+ 635 001c FFF7FEFF 		bl	ymodem_recv_file_info
+ 636              	.LVL55:
+ 101:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
+ 637              		.loc 1 101 12 discriminator 1 view .LVU171
+ 638 0020 0028     		cmp	r0, #0
+ 639 0022 0BDB     		blt	.L56
+ 105:THREADX_API/api_ymodem.c ****         ymodem_send_byte(y, YMODEM_C);
+ 640              		.loc 1 105 9 is_stmt 1 view .LVU172
+ 641 0024 0621     		movs	r1, #6
+ 642 0026 2046     		mov	r0, r4
+ 643 0028 FFF7FEFF 		bl	ymodem_send_byte
+ 644              	.LVL56:
+ 106:THREADX_API/api_ymodem.c ****         y->proc_step = YMODEM_PROC_FILE;
+ 645              		.loc 1 106 9 view .LVU173
+ 646 002c 4321     		movs	r1, #67
+ 647 002e 2046     		mov	r0, r4
+ 648 0030 FFF7FEFF 		bl	ymodem_send_byte
+ 649              	.LVL57:
+ 107:THREADX_API/api_ymodem.c ****         break;
+ 650              		.loc 1 107 9 view .LVU174
+ 107:THREADX_API/api_ymodem.c ****         break;
+ 651              		.loc 1 107 22 is_stmt 0 view .LVU175
+ 652 0034 0123     		movs	r3, #1
+ 653 0036 84F81135 		strb	r3, [r4, #1297]
+ 108:THREADX_API/api_ymodem.c **** 
+ 654              		.loc 1 108 9 is_stmt 1 view .LVU176
+ 655 003a 51E0     		b	.L41
+ 656              	.L56:
+ 102:THREADX_API/api_ymodem.c ****             break;
+ 657              		.loc 1 102 13 view .LVU177
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 17
 
 
- 110:THREADX_API/api_ymodem.c ****             y->err = y->rx_file(y, y->rx_buf, y->rx_size);
- 664              		.loc 1 110 9 view .LVU178
- 110:THREADX_API/api_ymodem.c ****             y->err = y->rx_file(y, y->rx_buf, y->rx_size);
- 665              		.loc 1 110 14 is_stmt 0 view .LVU179
- 666 0044 D0F82C35 		ldr	r3, [r0, #1324]
- 110:THREADX_API/api_ymodem.c ****             y->err = y->rx_file(y, y->rx_buf, y->rx_size);
- 667              		.loc 1 110 12 view .LVU180
- 668 0048 43B1     		cbz	r3, .L47
- 111:THREADX_API/api_ymodem.c ****             if (y->err < 0) {
- 669              		.loc 1 111 13 is_stmt 1 view .LVU181
- 111:THREADX_API/api_ymodem.c ****             if (y->err < 0) {
- 670              		.loc 1 111 22 is_stmt 0 view .LVU182
- 671 004a D0F80825 		ldr	r2, [r0, #1288]
- 672 004e 00F58471 		add	r1, r0, #264
- 673 0052 9847     		blx	r3
- 674              	.LVL60:
- 111:THREADX_API/api_ymodem.c ****             if (y->err < 0) {
- 675              		.loc 1 111 20 discriminator 1 view .LVU183
- 676 0054 C4F82005 		str	r0, [r4, #1312]
- 112:THREADX_API/api_ymodem.c ****                 ymodem_recv_cancel(y);
- 677              		.loc 1 112 13 is_stmt 1 view .LVU184
- 112:THREADX_API/api_ymodem.c ****                 ymodem_recv_cancel(y);
- 678              		.loc 1 112 16 is_stmt 0 view .LVU185
- 679 0058 0028     		cmp	r0, #0
- 680 005a 0BDB     		blt	.L56
- 681              	.L47:
- 117:THREADX_API/api_ymodem.c ****         ymodem_send_byte(y, YMODEM_ACK);
- 682              		.loc 1 117 9 is_stmt 1 view .LVU186
- 117:THREADX_API/api_ymodem.c ****         ymodem_send_byte(y, YMODEM_ACK);
- 683              		.loc 1 117 10 is_stmt 0 view .LVU187
- 684 005c D4F80C35 		ldr	r3, [r4, #1292]
- 117:THREADX_API/api_ymodem.c ****         ymodem_send_byte(y, YMODEM_ACK);
- 685              		.loc 1 117 27 view .LVU188
- 686 0060 D4F80825 		ldr	r2, [r4, #1288]
- 117:THREADX_API/api_ymodem.c ****         ymodem_send_byte(y, YMODEM_ACK);
- 687              		.loc 1 117 23 view .LVU189
- 688 0064 1344     		add	r3, r3, r2
- 689 0066 C4F80C35 		str	r3, [r4, #1292]
- 118:THREADX_API/api_ymodem.c ****         break;
- 690              		.loc 1 118 9 is_stmt 1 view .LVU190
- 691 006a 0621     		movs	r1, #6
- 692 006c 2046     		mov	r0, r4
- 693 006e FFF7FEFF 		bl	ymodem_send_byte
- 694              	.LVL61:
- 119:THREADX_API/api_ymodem.c **** 
- 695              		.loc 1 119 9 view .LVU191
- 696 0072 2BE0     		b	.L41
- 697              	.L56:
- 113:THREADX_API/api_ymodem.c ****                 break;
- 698              		.loc 1 113 17 view .LVU192
- 699 0074 2046     		mov	r0, r4
- 700 0076 FFF7FEFF 		bl	ymodem_recv_cancel
- 701              	.LVL62:
- 114:THREADX_API/api_ymodem.c ****             }
- 702              		.loc 1 114 17 view .LVU193
- 703 007a 27E0     		b	.L41
- 704              	.LVL63:
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 18
+ 658 003c 2046     		mov	r0, r4
+ 659 003e FFF7FEFF 		bl	ymodem_recv_cancel
+ 660              	.LVL58:
+ 103:THREADX_API/api_ymodem.c ****         }
+ 661              		.loc 1 103 13 view .LVU178
+ 662 0042 4DE0     		b	.L41
+ 663              	.LVL59:
+ 664              	.L43:
+ 111:THREADX_API/api_ymodem.c ****             if (y->total_size + y->rx_size > y->file_size) {
+ 665              		.loc 1 111 9 view .LVU179
+ 111:THREADX_API/api_ymodem.c ****             if (y->total_size + y->rx_size > y->file_size) {
+ 666              		.loc 1 111 14 is_stmt 0 view .LVU180
+ 667 0044 D0F82C35 		ldr	r3, [r0, #1324]
+ 111:THREADX_API/api_ymodem.c ****             if (y->total_size + y->rx_size > y->file_size) {
+ 668              		.loc 1 111 12 view .LVU181
+ 669 0048 93B1     		cbz	r3, .L47
+ 112:THREADX_API/api_ymodem.c ****                 rx_size = y->file_size - y->total_size;
+ 670              		.loc 1 112 13 is_stmt 1 view .LVU182
+ 112:THREADX_API/api_ymodem.c ****                 rx_size = y->file_size - y->total_size;
+ 671              		.loc 1 112 18 is_stmt 0 view .LVU183
+ 672 004a D0F80C15 		ldr	r1, [r0, #1292]
+ 112:THREADX_API/api_ymodem.c ****                 rx_size = y->file_size - y->total_size;
+ 673              		.loc 1 112 34 view .LVU184
+ 674 004e D0F80825 		ldr	r2, [r0, #1288]
+ 112:THREADX_API/api_ymodem.c ****                 rx_size = y->file_size - y->total_size;
+ 675              		.loc 1 112 31 view .LVU185
+ 676 0052 01EB020C 		add	ip, r1, r2
+ 112:THREADX_API/api_ymodem.c ****                 rx_size = y->file_size - y->total_size;
+ 677              		.loc 1 112 47 view .LVU186
+ 678 0056 D0F80401 		ldr	r0, [r0, #260]
+ 679              	.LVL60:
+ 112:THREADX_API/api_ymodem.c ****                 rx_size = y->file_size - y->total_size;
+ 680              		.loc 1 112 16 view .LVU187
+ 681 005a 8445     		cmp	ip, r0
+ 682 005c 00D9     		bls	.L48
+ 113:THREADX_API/api_ymodem.c ****             } else {
+ 683              		.loc 1 113 17 is_stmt 1 view .LVU188
+ 113:THREADX_API/api_ymodem.c ****             } else {
+ 684              		.loc 1 113 25 is_stmt 0 view .LVU189
+ 685 005e 421A     		subs	r2, r0, r1
+ 686              	.L48:
+ 687              	.LVL61:
+ 117:THREADX_API/api_ymodem.c ****             if (y->err < 0) {
+ 688              		.loc 1 117 13 is_stmt 1 view .LVU190
+ 117:THREADX_API/api_ymodem.c ****             if (y->err < 0) {
+ 689              		.loc 1 117 22 is_stmt 0 view .LVU191
+ 690 0060 04F58471 		add	r1, r4, #264
+ 691 0064 2046     		mov	r0, r4
+ 692 0066 9847     		blx	r3
+ 693              	.LVL62:
+ 117:THREADX_API/api_ymodem.c ****             if (y->err < 0) {
+ 694              		.loc 1 117 20 discriminator 1 view .LVU192
+ 695 0068 C4F82005 		str	r0, [r4, #1312]
+ 118:THREADX_API/api_ymodem.c ****                 ymodem_recv_cancel(y);
+ 696              		.loc 1 118 13 is_stmt 1 view .LVU193
+ 118:THREADX_API/api_ymodem.c ****                 ymodem_recv_cancel(y);
+ 697              		.loc 1 118 16 is_stmt 0 view .LVU194
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 18
 
 
- 705              	.L44:
- 122:THREADX_API/api_ymodem.c ****         case YMODEM_END_1:
- 706              		.loc 1 122 9 view .LVU194
- 122:THREADX_API/api_ymodem.c ****         case YMODEM_END_1:
- 707              		.loc 1 122 18 is_stmt 0 view .LVU195
- 708 007c 90F81235 		ldrb	r3, [r0, #1298]	@ zero_extendqisi2
- 122:THREADX_API/api_ymodem.c ****         case YMODEM_END_1:
- 709              		.loc 1 122 9 view .LVU196
- 710 0080 012B     		cmp	r3, #1
- 711 0082 09D0     		beq	.L48
- 712 0084 022B     		cmp	r3, #2
- 713 0086 15D0     		beq	.L49
- 714 0088 DBB9     		cbnz	r3, .L50
- 124:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_NACK);
- 715              		.loc 1 124 13 is_stmt 1 view .LVU197
- 124:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_NACK);
- 716              		.loc 1 124 25 is_stmt 0 view .LVU198
- 717 008a 0123     		movs	r3, #1
- 718 008c 80F81235 		strb	r3, [r0, #1298]
- 125:THREADX_API/api_ymodem.c ****             break;
- 719              		.loc 1 125 13 is_stmt 1 view .LVU199
- 720 0090 1521     		movs	r1, #21
- 721 0092 FFF7FEFF 		bl	ymodem_send_byte
- 722              	.LVL64:
- 126:THREADX_API/api_ymodem.c **** 
- 723              		.loc 1 126 13 view .LVU200
- 724 0096 19E0     		b	.L41
- 725              	.LVL65:
- 726              	.L48:
- 129:THREADX_API/api_ymodem.c ****             y->end_step = YMODEM_END_3;
- 727              		.loc 1 129 13 view .LVU201
- 129:THREADX_API/api_ymodem.c ****             y->end_step = YMODEM_END_3;
- 728              		.loc 1 129 20 is_stmt 0 view .LVU202
- 729 0098 FF23     		movs	r3, #255
- 730 009a 80F81B35 		strb	r3, [r0, #1307]
- 130:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_ACK);
- 731              		.loc 1 130 13 is_stmt 1 view .LVU203
- 130:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_ACK);
- 732              		.loc 1 130 25 is_stmt 0 view .LVU204
- 733 009e 0223     		movs	r3, #2
- 734 00a0 80F81235 		strb	r3, [r0, #1298]
- 131:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_C);
- 735              		.loc 1 131 13 is_stmt 1 view .LVU205
- 736 00a4 0621     		movs	r1, #6
- 737 00a6 FFF7FEFF 		bl	ymodem_send_byte
- 738              	.LVL66:
- 132:THREADX_API/api_ymodem.c ****             break;
- 739              		.loc 1 132 13 view .LVU206
- 740 00aa 4321     		movs	r1, #67
- 741 00ac 2046     		mov	r0, r4
- 742 00ae FFF7FEFF 		bl	ymodem_send_byte
- 743              	.LVL67:
- 133:THREADX_API/api_ymodem.c ****         
- 744              		.loc 1 133 13 view .LVU207
- 745 00b2 0BE0     		b	.L41
- 746              	.LVL68:
+ 698 006c 0028     		cmp	r0, #0
+ 699 006e 0BDB     		blt	.L57
+ 700              	.LVL63:
+ 701              	.L47:
+ 123:THREADX_API/api_ymodem.c ****         ymodem_send_byte(y, YMODEM_ACK);
+ 702              		.loc 1 123 9 is_stmt 1 view .LVU195
+ 123:THREADX_API/api_ymodem.c ****         ymodem_send_byte(y, YMODEM_ACK);
+ 703              		.loc 1 123 10 is_stmt 0 view .LVU196
+ 704 0070 D4F80C35 		ldr	r3, [r4, #1292]
+ 123:THREADX_API/api_ymodem.c ****         ymodem_send_byte(y, YMODEM_ACK);
+ 705              		.loc 1 123 27 view .LVU197
+ 706 0074 D4F80825 		ldr	r2, [r4, #1288]
+ 123:THREADX_API/api_ymodem.c ****         ymodem_send_byte(y, YMODEM_ACK);
+ 707              		.loc 1 123 23 view .LVU198
+ 708 0078 1344     		add	r3, r3, r2
+ 709 007a C4F80C35 		str	r3, [r4, #1292]
+ 124:THREADX_API/api_ymodem.c ****         break;
+ 710              		.loc 1 124 9 is_stmt 1 view .LVU199
+ 711 007e 0621     		movs	r1, #6
+ 712 0080 2046     		mov	r0, r4
+ 713 0082 FFF7FEFF 		bl	ymodem_send_byte
+ 714              	.LVL64:
+ 125:THREADX_API/api_ymodem.c **** 
+ 715              		.loc 1 125 9 view .LVU200
+ 716 0086 2BE0     		b	.L41
+ 717              	.LVL65:
+ 718              	.L57:
+ 119:THREADX_API/api_ymodem.c ****                 break;
+ 719              		.loc 1 119 17 view .LVU201
+ 720 0088 2046     		mov	r0, r4
+ 721 008a FFF7FEFF 		bl	ymodem_recv_cancel
+ 722              	.LVL66:
+ 120:THREADX_API/api_ymodem.c ****             }
+ 723              		.loc 1 120 17 view .LVU202
+ 724 008e 27E0     		b	.L41
+ 725              	.LVL67:
+ 726              	.L44:
+ 128:THREADX_API/api_ymodem.c ****         case YMODEM_END_1:
+ 727              		.loc 1 128 9 view .LVU203
+ 128:THREADX_API/api_ymodem.c ****         case YMODEM_END_1:
+ 728              		.loc 1 128 18 is_stmt 0 view .LVU204
+ 729 0090 90F81235 		ldrb	r3, [r0, #1298]	@ zero_extendqisi2
+ 128:THREADX_API/api_ymodem.c ****         case YMODEM_END_1:
+ 730              		.loc 1 128 9 view .LVU205
+ 731 0094 012B     		cmp	r3, #1
+ 732 0096 09D0     		beq	.L49
+ 733 0098 022B     		cmp	r3, #2
+ 734 009a 15D0     		beq	.L50
+ 735 009c DBB9     		cbnz	r3, .L51
+ 130:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_NACK);
+ 736              		.loc 1 130 13 is_stmt 1 view .LVU206
+ 130:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_NACK);
+ 737              		.loc 1 130 25 is_stmt 0 view .LVU207
+ 738 009e 0123     		movs	r3, #1
+ 739 00a0 80F81235 		strb	r3, [r0, #1298]
+ 131:THREADX_API/api_ymodem.c ****             break;
+ 740              		.loc 1 131 13 is_stmt 1 view .LVU208
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 19
+
+
+ 741 00a4 1521     		movs	r1, #21
+ 742 00a6 FFF7FEFF 		bl	ymodem_send_byte
+ 743              	.LVL68:
+ 132:THREADX_API/api_ymodem.c **** 
+ 744              		.loc 1 132 13 view .LVU209
+ 745 00aa 19E0     		b	.L41
+ 746              	.LVL69:
  747              	.L49:
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 19
+ 135:THREADX_API/api_ymodem.c ****             y->end_step = YMODEM_END_3;
+ 748              		.loc 1 135 13 view .LVU210
+ 135:THREADX_API/api_ymodem.c ****             y->end_step = YMODEM_END_3;
+ 749              		.loc 1 135 20 is_stmt 0 view .LVU211
+ 750 00ac FF23     		movs	r3, #255
+ 751 00ae 80F81B35 		strb	r3, [r0, #1307]
+ 136:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_ACK);
+ 752              		.loc 1 136 13 is_stmt 1 view .LVU212
+ 136:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_ACK);
+ 753              		.loc 1 136 25 is_stmt 0 view .LVU213
+ 754 00b2 0223     		movs	r3, #2
+ 755 00b4 80F81235 		strb	r3, [r0, #1298]
+ 137:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_C);
+ 756              		.loc 1 137 13 is_stmt 1 view .LVU214
+ 757 00b8 0621     		movs	r1, #6
+ 758 00ba FFF7FEFF 		bl	ymodem_send_byte
+ 759              	.LVL70:
+ 138:THREADX_API/api_ymodem.c ****             break;
+ 760              		.loc 1 138 13 view .LVU215
+ 761 00be 4321     		movs	r1, #67
+ 762 00c0 2046     		mov	r0, r4
+ 763 00c2 FFF7FEFF 		bl	ymodem_send_byte
+ 764              	.LVL71:
+ 139:THREADX_API/api_ymodem.c ****         
+ 765              		.loc 1 139 13 view .LVU216
+ 766 00c6 0BE0     		b	.L41
+ 767              	.LVL72:
+ 768              	.L50:
+ 142:THREADX_API/api_ymodem.c ****             ymodem_recv_clear(y);
+ 769              		.loc 1 142 13 view .LVU217
+ 770 00c8 0621     		movs	r1, #6
+ 771 00ca FFF7FEFF 		bl	ymodem_send_byte
+ 772              	.LVL73:
+ 143:THREADX_API/api_ymodem.c ****             break;
+ 773              		.loc 1 143 13 view .LVU218
+ 774 00ce 2046     		mov	r0, r4
+ 775 00d0 FFF7FEFF 		bl	ymodem_recv_clear
+ 776              	.LVL74:
+ 144:THREADX_API/api_ymodem.c **** 
+ 777              		.loc 1 144 13 view .LVU219
+ 778 00d4 04E0     		b	.L41
+ 779              	.LVL75:
+ 780              	.L51:
+ 147:THREADX_API/api_ymodem.c ****             break;
+ 781              		.loc 1 147 13 view .LVU220
+ 782 00d6 FFF7FEFF 		bl	ymodem_recv_cancel
+ 783              	.LVL76:
+ 148:THREADX_API/api_ymodem.c ****         }
+ 784              		.loc 1 148 13 view .LVU221
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 20
 
 
- 136:THREADX_API/api_ymodem.c ****             ymodem_recv_clear(y);
- 748              		.loc 1 136 13 view .LVU208
- 749 00b4 0621     		movs	r1, #6
- 750 00b6 FFF7FEFF 		bl	ymodem_send_byte
- 751              	.LVL69:
- 137:THREADX_API/api_ymodem.c ****             break;
- 752              		.loc 1 137 13 view .LVU209
- 753 00ba 2046     		mov	r0, r4
- 754 00bc FFF7FEFF 		bl	ymodem_recv_clear
- 755              	.LVL70:
- 138:THREADX_API/api_ymodem.c **** 
- 756              		.loc 1 138 13 view .LVU210
- 757 00c0 04E0     		b	.L41
- 758              	.LVL71:
- 759              	.L50:
- 141:THREADX_API/api_ymodem.c ****             break;
- 760              		.loc 1 141 13 view .LVU211
- 761 00c2 FFF7FEFF 		bl	ymodem_recv_cancel
- 762              	.LVL72:
- 142:THREADX_API/api_ymodem.c ****         }
- 763              		.loc 1 142 13 view .LVU212
- 764 00c6 01E0     		b	.L41
- 765              	.LVL73:
- 766              	.L45:
- 147:THREADX_API/api_ymodem.c ****         break;
- 767              		.loc 1 147 9 view .LVU213
- 768 00c8 FFF7FEFF 		bl	ymodem_recv_cancel
- 769              	.LVL74:
- 148:THREADX_API/api_ymodem.c ****     }
- 770              		.loc 1 148 9 view .LVU214
- 771              	.L41:
- 150:THREADX_API/api_ymodem.c **** 
- 772              		.loc 1 150 1 is_stmt 0 view .LVU215
- 773 00cc 10BD     		pop	{r4, pc}
- 774              	.LVL75:
- 775              	.L52:
- 776              	.LCFI10:
- 777              		.cfi_def_cfa_offset 0
- 778              		.cfi_restore 4
- 779              		.cfi_restore 14
- 150:THREADX_API/api_ymodem.c **** 
- 780              		.loc 1 150 1 view .LVU216
- 781 00ce 7047     		bx	lr
- 782              		.cfi_endproc
- 783              	.LFE18:
- 785              		.section	.text.ymodem_recv_header,"ax",%progbits
- 786              		.align	1
- 787              		.syntax unified
- 788              		.thumb
- 789              		.thumb_func
- 791              	ymodem_recv_header:
- 792              	.LVL76:
- 793              	.LFB19:
- 153:THREADX_API/api_ymodem.c ****     if (c == YMODEM_SOH) {
- 794              		.loc 1 153 1 is_stmt 1 view -0
- 795              		.cfi_startproc
- 796              		@ args = 0, pretend = 0, frame = 0
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 20
+ 785 00da 01E0     		b	.L41
+ 786              	.LVL77:
+ 787              	.L45:
+ 153:THREADX_API/api_ymodem.c ****         break;
+ 788              		.loc 1 153 9 view .LVU222
+ 789 00dc FFF7FEFF 		bl	ymodem_recv_cancel
+ 790              	.LVL78:
+ 154:THREADX_API/api_ymodem.c ****     }
+ 791              		.loc 1 154 9 view .LVU223
+ 792              	.L41:
+ 156:THREADX_API/api_ymodem.c **** 
+ 793              		.loc 1 156 1 is_stmt 0 view .LVU224
+ 794 00e0 10BD     		pop	{r4, pc}
+ 795              	.LVL79:
+ 796              	.L53:
+ 797              	.LCFI10:
+ 798              		.cfi_def_cfa_offset 0
+ 799              		.cfi_restore 4
+ 800              		.cfi_restore 14
+ 156:THREADX_API/api_ymodem.c **** 
+ 801              		.loc 1 156 1 view .LVU225
+ 802 00e2 7047     		bx	lr
+ 803              		.cfi_endproc
+ 804              	.LFE18:
+ 806              		.section	.text.ymodem_recv_header,"ax",%progbits
+ 807              		.align	1
+ 808              		.syntax unified
+ 809              		.thumb
+ 810              		.thumb_func
+ 812              	ymodem_recv_header:
+ 813              	.LVL80:
+ 814              	.LFB19:
+ 159:THREADX_API/api_ymodem.c ****     if (c == YMODEM_SOH) {
+ 815              		.loc 1 159 1 is_stmt 1 view -0
+ 816              		.cfi_startproc
+ 817              		@ args = 0, pretend = 0, frame = 0
+ 818              		@ frame_needed = 0, uses_anonymous_args = 0
+ 159:THREADX_API/api_ymodem.c ****     if (c == YMODEM_SOH) {
+ 819              		.loc 1 159 1 is_stmt 0 view .LVU227
+ 820 0000 08B5     		push	{r3, lr}
+ 821              	.LCFI11:
+ 822              		.cfi_def_cfa_offset 8
+ 823              		.cfi_offset 3, -8
+ 824              		.cfi_offset 14, -4
+ 160:THREADX_API/api_ymodem.c ****         y->soh = true;
+ 825              		.loc 1 160 5 is_stmt 1 view .LVU228
+ 826 0002 0139     		subs	r1, r1, #1
+ 827              	.LVL81:
+ 160:THREADX_API/api_ymodem.c ****         y->soh = true;
+ 828              		.loc 1 160 5 is_stmt 0 view .LVU229
+ 829 0004 1A29     		cmp	r1, #26
+ 830 0006 22D8     		bhi	.L58
+ 831 0008 DFE801F0 		tbb	[pc, r1]
+ 832              	.L61:
+ 833 000c 0E       		.byte	(.L64-.L61)/2
+ 834 000d 14       		.byte	(.L63-.L61)/2
+ 835 000e 21       		.byte	(.L58-.L61)/2
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 21
 
 
- 797              		@ frame_needed = 0, uses_anonymous_args = 0
- 153:THREADX_API/api_ymodem.c ****     if (c == YMODEM_SOH) {
- 798              		.loc 1 153 1 is_stmt 0 view .LVU218
- 799 0000 08B5     		push	{r3, lr}
- 800              	.LCFI11:
- 801              		.cfi_def_cfa_offset 8
- 802              		.cfi_offset 3, -8
- 803              		.cfi_offset 14, -4
- 154:THREADX_API/api_ymodem.c ****         y->soh = true;
- 804              		.loc 1 154 5 is_stmt 1 view .LVU219
- 805 0002 0139     		subs	r1, r1, #1
- 806              	.LVL77:
- 154:THREADX_API/api_ymodem.c ****         y->soh = true;
- 807              		.loc 1 154 5 is_stmt 0 view .LVU220
- 808 0004 1A29     		cmp	r1, #26
- 809 0006 22D8     		bhi	.L57
- 810 0008 DFE801F0 		tbb	[pc, r1]
- 811              	.L60:
- 812 000c 0E       		.byte	(.L63-.L60)/2
- 813 000d 14       		.byte	(.L62-.L60)/2
- 814 000e 21       		.byte	(.L57-.L60)/2
- 815 000f 22       		.byte	(.L61-.L60)/2
- 816 0010 21       		.byte	(.L57-.L60)/2
- 817 0011 21       		.byte	(.L57-.L60)/2
- 818 0012 21       		.byte	(.L57-.L60)/2
- 819 0013 21       		.byte	(.L57-.L60)/2
- 820 0014 21       		.byte	(.L57-.L60)/2
- 821 0015 21       		.byte	(.L57-.L60)/2
- 822 0016 21       		.byte	(.L57-.L60)/2
- 823 0017 21       		.byte	(.L57-.L60)/2
- 824 0018 21       		.byte	(.L57-.L60)/2
- 825 0019 21       		.byte	(.L57-.L60)/2
- 826 001a 21       		.byte	(.L57-.L60)/2
- 827 001b 21       		.byte	(.L57-.L60)/2
- 828 001c 21       		.byte	(.L57-.L60)/2
- 829 001d 21       		.byte	(.L57-.L60)/2
- 830 001e 21       		.byte	(.L57-.L60)/2
- 831 001f 21       		.byte	(.L57-.L60)/2
- 832 0020 21       		.byte	(.L57-.L60)/2
- 833 0021 21       		.byte	(.L57-.L60)/2
- 834 0022 21       		.byte	(.L57-.L60)/2
- 835 0023 1B       		.byte	(.L59-.L60)/2
- 836 0024 21       		.byte	(.L57-.L60)/2
- 837 0025 21       		.byte	(.L57-.L60)/2
- 838 0026 1B       		.byte	(.L59-.L60)/2
- 839 0027 00       		.p2align 1
- 840              	.L63:
- 155:THREADX_API/api_ymodem.c ****         y->parse_step = YMODEM_PARSER_SEQ;
- 841              		.loc 1 155 9 is_stmt 1 view .LVU221
- 155:THREADX_API/api_ymodem.c ****         y->parse_step = YMODEM_PARSER_SEQ;
- 842              		.loc 1 155 16 is_stmt 0 view .LVU222
- 843 0028 0123     		movs	r3, #1
- 844 002a 80F81835 		strb	r3, [r0, #1304]
- 156:THREADX_API/api_ymodem.c ****     } else if (c == YMODEM_STX) {
- 845              		.loc 1 156 9 is_stmt 1 view .LVU223
- 156:THREADX_API/api_ymodem.c ****     } else if (c == YMODEM_STX) {
- 846              		.loc 1 156 23 is_stmt 0 view .LVU224
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 21
+ 836 000f 22       		.byte	(.L62-.L61)/2
+ 837 0010 21       		.byte	(.L58-.L61)/2
+ 838 0011 21       		.byte	(.L58-.L61)/2
+ 839 0012 21       		.byte	(.L58-.L61)/2
+ 840 0013 21       		.byte	(.L58-.L61)/2
+ 841 0014 21       		.byte	(.L58-.L61)/2
+ 842 0015 21       		.byte	(.L58-.L61)/2
+ 843 0016 21       		.byte	(.L58-.L61)/2
+ 844 0017 21       		.byte	(.L58-.L61)/2
+ 845 0018 21       		.byte	(.L58-.L61)/2
+ 846 0019 21       		.byte	(.L58-.L61)/2
+ 847 001a 21       		.byte	(.L58-.L61)/2
+ 848 001b 21       		.byte	(.L58-.L61)/2
+ 849 001c 21       		.byte	(.L58-.L61)/2
+ 850 001d 21       		.byte	(.L58-.L61)/2
+ 851 001e 21       		.byte	(.L58-.L61)/2
+ 852 001f 21       		.byte	(.L58-.L61)/2
+ 853 0020 21       		.byte	(.L58-.L61)/2
+ 854 0021 21       		.byte	(.L58-.L61)/2
+ 855 0022 21       		.byte	(.L58-.L61)/2
+ 856 0023 1B       		.byte	(.L60-.L61)/2
+ 857 0024 21       		.byte	(.L58-.L61)/2
+ 858 0025 21       		.byte	(.L58-.L61)/2
+ 859 0026 1B       		.byte	(.L60-.L61)/2
+ 860 0027 00       		.p2align 1
+ 861              	.L64:
+ 161:THREADX_API/api_ymodem.c ****         y->parse_step = YMODEM_PARSER_SEQ;
+ 862              		.loc 1 161 9 is_stmt 1 view .LVU230
+ 161:THREADX_API/api_ymodem.c ****         y->parse_step = YMODEM_PARSER_SEQ;
+ 863              		.loc 1 161 16 is_stmt 0 view .LVU231
+ 864 0028 0123     		movs	r3, #1
+ 865 002a 80F81835 		strb	r3, [r0, #1304]
+ 162:THREADX_API/api_ymodem.c ****     } else if (c == YMODEM_STX) {
+ 866              		.loc 1 162 9 is_stmt 1 view .LVU232
+ 162:THREADX_API/api_ymodem.c ****     } else if (c == YMODEM_STX) {
+ 867              		.loc 1 162 23 is_stmt 0 view .LVU233
+ 868 002e 80F81035 		strb	r3, [r0, #1296]
+ 869 0032 0CE0     		b	.L58
+ 870              	.L63:
+ 164:THREADX_API/api_ymodem.c ****         y->parse_step = YMODEM_PARSER_SEQ;
+ 871              		.loc 1 164 9 is_stmt 1 view .LVU234
+ 164:THREADX_API/api_ymodem.c ****         y->parse_step = YMODEM_PARSER_SEQ;
+ 872              		.loc 1 164 16 is_stmt 0 view .LVU235
+ 873 0034 0023     		movs	r3, #0
+ 874 0036 80F81835 		strb	r3, [r0, #1304]
+ 165:THREADX_API/api_ymodem.c ****     } else if (c == YMODEM_CAN || c == YMODEM_ESC) {
+ 875              		.loc 1 165 9 is_stmt 1 view .LVU236
+ 165:THREADX_API/api_ymodem.c ****     } else if (c == YMODEM_CAN || c == YMODEM_ESC) {
+ 876              		.loc 1 165 23 is_stmt 0 view .LVU237
+ 877 003a 0123     		movs	r3, #1
+ 878 003c 80F81035 		strb	r3, [r0, #1296]
+ 879 0040 05E0     		b	.L58
+ 880              	.L60:
+ 167:THREADX_API/api_ymodem.c ****         ymodem_recv_cancel(y);
+ 881              		.loc 1 167 9 is_stmt 1 view .LVU238
+ 167:THREADX_API/api_ymodem.c ****         ymodem_recv_cancel(y);
+ 882              		.loc 1 167 16 is_stmt 0 view .LVU239
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 22
 
 
- 847 002e 80F81035 		strb	r3, [r0, #1296]
- 848 0032 0CE0     		b	.L57
- 849              	.L62:
- 158:THREADX_API/api_ymodem.c ****         y->parse_step = YMODEM_PARSER_SEQ;
- 850              		.loc 1 158 9 is_stmt 1 view .LVU225
- 158:THREADX_API/api_ymodem.c ****         y->parse_step = YMODEM_PARSER_SEQ;
- 851              		.loc 1 158 16 is_stmt 0 view .LVU226
- 852 0034 0023     		movs	r3, #0
- 853 0036 80F81835 		strb	r3, [r0, #1304]
- 159:THREADX_API/api_ymodem.c ****     } else if (c == YMODEM_CAN || c == YMODEM_ESC) {
- 854              		.loc 1 159 9 is_stmt 1 view .LVU227
- 159:THREADX_API/api_ymodem.c ****     } else if (c == YMODEM_CAN || c == YMODEM_ESC) {
- 855              		.loc 1 159 23 is_stmt 0 view .LVU228
- 856 003a 0123     		movs	r3, #1
- 857 003c 80F81035 		strb	r3, [r0, #1296]
- 858 0040 05E0     		b	.L57
- 859              	.L59:
- 161:THREADX_API/api_ymodem.c ****         ymodem_recv_cancel(y);
- 860              		.loc 1 161 9 is_stmt 1 view .LVU229
- 161:THREADX_API/api_ymodem.c ****         ymodem_recv_cancel(y);
- 861              		.loc 1 161 16 is_stmt 0 view .LVU230
- 862 0042 6FF08B03 		mvn	r3, #139
- 863 0046 C0F82035 		str	r3, [r0, #1312]
- 162:THREADX_API/api_ymodem.c ****     } else if (c == YMODEM_EOT) {
- 864              		.loc 1 162 9 is_stmt 1 view .LVU231
- 865 004a FFF7FEFF 		bl	ymodem_recv_cancel
- 866              	.LVL78:
- 867              	.L57:
- 167:THREADX_API/api_ymodem.c **** 
- 868              		.loc 1 167 1 is_stmt 0 view .LVU232
- 869 004e 08BD     		pop	{r3, pc}
- 870              	.LVL79:
- 871              	.L61:
- 164:THREADX_API/api_ymodem.c ****         ymodem_recv_process(y);
- 872              		.loc 1 164 9 is_stmt 1 view .LVU233
- 164:THREADX_API/api_ymodem.c ****         ymodem_recv_process(y);
- 873              		.loc 1 164 22 is_stmt 0 view .LVU234
- 874 0050 0223     		movs	r3, #2
- 875 0052 80F81135 		strb	r3, [r0, #1297]
- 165:THREADX_API/api_ymodem.c ****     }
- 876              		.loc 1 165 9 is_stmt 1 view .LVU235
- 877 0056 FFF7FEFF 		bl	ymodem_recv_process
- 878              	.LVL80:
- 167:THREADX_API/api_ymodem.c **** 
- 879              		.loc 1 167 1 is_stmt 0 view .LVU236
- 880 005a F8E7     		b	.L57
- 881              		.cfi_endproc
- 882              	.LFE19:
- 884              		.section	.text.ymodem_recv_crc_low,"ax",%progbits
- 885              		.align	1
- 886              		.syntax unified
- 887              		.thumb
- 888              		.thumb_func
- 890              	ymodem_recv_crc_low:
- 891              	.LVL81:
- 892              	.LFB24:
- 209:THREADX_API/api_ymodem.c **** 
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 22
+ 883 0042 6FF08B03 		mvn	r3, #139
+ 884 0046 C0F82035 		str	r3, [r0, #1312]
+ 168:THREADX_API/api_ymodem.c ****     } else if (c == YMODEM_EOT) {
+ 885              		.loc 1 168 9 is_stmt 1 view .LVU240
+ 886 004a FFF7FEFF 		bl	ymodem_recv_cancel
+ 887              	.LVL82:
+ 888              	.L58:
+ 173:THREADX_API/api_ymodem.c **** 
+ 889              		.loc 1 173 1 is_stmt 0 view .LVU241
+ 890 004e 08BD     		pop	{r3, pc}
+ 891              	.LVL83:
+ 892              	.L62:
+ 170:THREADX_API/api_ymodem.c ****         ymodem_recv_process(y);
+ 893              		.loc 1 170 9 is_stmt 1 view .LVU242
+ 170:THREADX_API/api_ymodem.c ****         ymodem_recv_process(y);
+ 894              		.loc 1 170 22 is_stmt 0 view .LVU243
+ 895 0050 0223     		movs	r3, #2
+ 896 0052 80F81135 		strb	r3, [r0, #1297]
+ 171:THREADX_API/api_ymodem.c ****     }
+ 897              		.loc 1 171 9 is_stmt 1 view .LVU244
+ 898 0056 FFF7FEFF 		bl	ymodem_recv_process
+ 899              	.LVL84:
+ 173:THREADX_API/api_ymodem.c **** 
+ 900              		.loc 1 173 1 is_stmt 0 view .LVU245
+ 901 005a F8E7     		b	.L58
+ 902              		.cfi_endproc
+ 903              	.LFE19:
+ 905              		.section	.text.ymodem_recv_crc_low,"ax",%progbits
+ 906              		.align	1
+ 907              		.syntax unified
+ 908              		.thumb
+ 909              		.thumb_func
+ 911              	ymodem_recv_crc_low:
+ 912              	.LVL85:
+ 913              	.LFB24:
+ 215:THREADX_API/api_ymodem.c **** 
+ 216:THREADX_API/api_ymodem.c **** static void ymodem_recv_crc_low(ymodem_t *y, uint8_t c)
+ 217:THREADX_API/api_ymodem.c **** {
+ 914              		.loc 1 217 1 is_stmt 1 view -0
+ 915              		.cfi_startproc
+ 916              		@ args = 0, pretend = 0, frame = 0
+ 917              		@ frame_needed = 0, uses_anonymous_args = 0
+ 918              		.loc 1 217 1 is_stmt 0 view .LVU247
+ 919 0000 38B5     		push	{r3, r4, r5, lr}
+ 920              	.LCFI12:
+ 921              		.cfi_def_cfa_offset 16
+ 922              		.cfi_offset 3, -16
+ 923              		.cfi_offset 4, -12
+ 924              		.cfi_offset 5, -8
+ 925              		.cfi_offset 14, -4
+ 926 0002 0446     		mov	r4, r0
+ 218:THREADX_API/api_ymodem.c ****     uint16_t crc = 0;
+ 927              		.loc 1 218 5 is_stmt 1 view .LVU248
+ 928              	.LVL86:
+ 219:THREADX_API/api_ymodem.c **** 
+ 220:THREADX_API/api_ymodem.c ****     y->recv_crc += c;
+ 929              		.loc 1 220 5 view .LVU249
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 23
 
 
- 210:THREADX_API/api_ymodem.c **** static void ymodem_recv_crc_low(ymodem_t *y, uint8_t c)
- 211:THREADX_API/api_ymodem.c **** {
- 893              		.loc 1 211 1 is_stmt 1 view -0
- 894              		.cfi_startproc
- 895              		@ args = 0, pretend = 0, frame = 0
- 896              		@ frame_needed = 0, uses_anonymous_args = 0
- 897              		.loc 1 211 1 is_stmt 0 view .LVU238
- 898 0000 38B5     		push	{r3, r4, r5, lr}
- 899              	.LCFI12:
- 900              		.cfi_def_cfa_offset 16
- 901              		.cfi_offset 3, -16
- 902              		.cfi_offset 4, -12
- 903              		.cfi_offset 5, -8
- 904              		.cfi_offset 14, -4
- 905 0002 0446     		mov	r4, r0
- 212:THREADX_API/api_ymodem.c ****     uint16_t crc = 0;
- 906              		.loc 1 212 5 is_stmt 1 view .LVU239
- 907              	.LVL82:
- 213:THREADX_API/api_ymodem.c **** 
- 214:THREADX_API/api_ymodem.c ****     y->recv_crc += c;
- 908              		.loc 1 214 5 view .LVU240
- 909              		.loc 1 214 6 is_stmt 0 view .LVU241
- 910 0004 B0F81635 		ldrh	r3, [r0, #1302]
- 911              		.loc 1 214 17 view .LVU242
- 912 0008 CD18     		adds	r5, r1, r3
- 913 000a ADB2     		uxth	r5, r5
- 914 000c A0F81655 		strh	r5, [r0, #1302]	@ movhi
- 215:THREADX_API/api_ymodem.c ****     y->parse_step = YMODEM_PARSER_HEADER;
- 915              		.loc 1 215 5 is_stmt 1 view .LVU243
- 916              		.loc 1 215 19 is_stmt 0 view .LVU244
- 917 0010 0023     		movs	r3, #0
- 918 0012 80F81035 		strb	r3, [r0, #1296]
- 216:THREADX_API/api_ymodem.c **** 
- 217:THREADX_API/api_ymodem.c ****     crc = ymodem_crc16_buf(y->rx_buf, y->rx_size);
- 919              		.loc 1 217 5 is_stmt 1 view .LVU245
- 920              		.loc 1 217 11 is_stmt 0 view .LVU246
- 921 0016 D0F80815 		ldr	r1, [r0, #1288]
- 922              	.LVL83:
- 923              		.loc 1 217 11 view .LVU247
- 924 001a 00F58470 		add	r0, r0, #264
- 925              	.LVL84:
- 926              		.loc 1 217 11 view .LVU248
- 927 001e FFF7FEFF 		bl	ymodem_crc16_buf
- 928              	.LVL85:
- 218:THREADX_API/api_ymodem.c ****     if (crc == y->recv_crc) {
- 929              		.loc 1 218 5 is_stmt 1 view .LVU249
- 930              		.loc 1 218 8 is_stmt 0 view .LVU250
- 931 0022 8542     		cmp	r5, r0
- 932 0024 03D0     		beq	.L70
- 219:THREADX_API/api_ymodem.c ****         ymodem_recv_process(y);
- 220:THREADX_API/api_ymodem.c ****         y->seq = y->recv_seq;
- 221:THREADX_API/api_ymodem.c ****         y->seq_duplicate = false;
- 222:THREADX_API/api_ymodem.c ****         y->rx_size = 0;
- 223:THREADX_API/api_ymodem.c ****     } else {
- 224:THREADX_API/api_ymodem.c ****         ymodem_recv_nack(y);
- 933              		.loc 1 224 9 is_stmt 1 view .LVU251
- 934 0026 2046     		mov	r0, r4
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 23
+ 930              		.loc 1 220 6 is_stmt 0 view .LVU250
+ 931 0004 B0F81635 		ldrh	r3, [r0, #1302]
+ 932              		.loc 1 220 17 view .LVU251
+ 933 0008 CD18     		adds	r5, r1, r3
+ 934 000a ADB2     		uxth	r5, r5
+ 935 000c A0F81655 		strh	r5, [r0, #1302]	@ movhi
+ 221:THREADX_API/api_ymodem.c ****     y->parse_step = YMODEM_PARSER_HEADER;
+ 936              		.loc 1 221 5 is_stmt 1 view .LVU252
+ 937              		.loc 1 221 19 is_stmt 0 view .LVU253
+ 938 0010 0023     		movs	r3, #0
+ 939 0012 80F81035 		strb	r3, [r0, #1296]
+ 222:THREADX_API/api_ymodem.c **** 
+ 223:THREADX_API/api_ymodem.c ****     crc = ymodem_crc16_buf(y->rx_buf, y->rx_size);
+ 940              		.loc 1 223 5 is_stmt 1 view .LVU254
+ 941              		.loc 1 223 11 is_stmt 0 view .LVU255
+ 942 0016 D0F80815 		ldr	r1, [r0, #1288]
+ 943              	.LVL87:
+ 944              		.loc 1 223 11 view .LVU256
+ 945 001a 00F58470 		add	r0, r0, #264
+ 946              	.LVL88:
+ 947              		.loc 1 223 11 view .LVU257
+ 948 001e FFF7FEFF 		bl	ymodem_crc16_buf
+ 949              	.LVL89:
+ 224:THREADX_API/api_ymodem.c ****     if (crc == y->recv_crc) {
+ 950              		.loc 1 224 5 is_stmt 1 view .LVU258
+ 951              		.loc 1 224 8 is_stmt 0 view .LVU259
+ 952 0022 8542     		cmp	r5, r0
+ 953 0024 03D0     		beq	.L71
+ 225:THREADX_API/api_ymodem.c ****         ymodem_recv_process(y);
+ 226:THREADX_API/api_ymodem.c ****         y->seq = y->recv_seq;
+ 227:THREADX_API/api_ymodem.c ****         y->seq_duplicate = false;
+ 228:THREADX_API/api_ymodem.c ****         y->rx_size = 0;
+ 229:THREADX_API/api_ymodem.c ****     } else {
+ 230:THREADX_API/api_ymodem.c ****         ymodem_recv_nack(y);
+ 954              		.loc 1 230 9 is_stmt 1 view .LVU260
+ 955 0026 2046     		mov	r0, r4
+ 956              	.LVL90:
+ 957              		.loc 1 230 9 is_stmt 0 view .LVU261
+ 958 0028 FFF7FEFF 		bl	ymodem_recv_nack
+ 959              	.LVL91:
+ 960              	.L67:
+ 231:THREADX_API/api_ymodem.c ****     }
+ 232:THREADX_API/api_ymodem.c **** }
+ 961              		.loc 1 232 1 view .LVU262
+ 962 002c 38BD     		pop	{r3, r4, r5, pc}
+ 963              	.LVL92:
+ 964              	.L71:
+ 225:THREADX_API/api_ymodem.c ****         ymodem_recv_process(y);
+ 965              		.loc 1 225 9 is_stmt 1 view .LVU263
+ 966 002e 2046     		mov	r0, r4
+ 967              	.LVL93:
+ 225:THREADX_API/api_ymodem.c ****         ymodem_recv_process(y);
+ 968              		.loc 1 225 9 is_stmt 0 view .LVU264
+ 969 0030 FFF7FEFF 		bl	ymodem_recv_process
+ 970              	.LVL94:
+ 226:THREADX_API/api_ymodem.c ****         y->seq_duplicate = false;
+ 971              		.loc 1 226 9 is_stmt 1 view .LVU265
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 24
 
 
- 935              	.LVL86:
- 936              		.loc 1 224 9 is_stmt 0 view .LVU252
- 937 0028 FFF7FEFF 		bl	ymodem_recv_nack
- 938              	.LVL87:
- 939              	.L66:
- 225:THREADX_API/api_ymodem.c ****     }
- 226:THREADX_API/api_ymodem.c **** }
- 940              		.loc 1 226 1 view .LVU253
- 941 002c 38BD     		pop	{r3, r4, r5, pc}
- 942              	.LVL88:
- 943              	.L70:
- 219:THREADX_API/api_ymodem.c ****         ymodem_recv_process(y);
- 944              		.loc 1 219 9 is_stmt 1 view .LVU254
- 945 002e 2046     		mov	r0, r4
- 946              	.LVL89:
- 219:THREADX_API/api_ymodem.c ****         ymodem_recv_process(y);
- 947              		.loc 1 219 9 is_stmt 0 view .LVU255
- 948 0030 FFF7FEFF 		bl	ymodem_recv_process
- 949              	.LVL90:
- 220:THREADX_API/api_ymodem.c ****         y->seq_duplicate = false;
- 950              		.loc 1 220 9 is_stmt 1 view .LVU256
- 220:THREADX_API/api_ymodem.c ****         y->seq_duplicate = false;
- 951              		.loc 1 220 19 is_stmt 0 view .LVU257
- 952 0034 94F81C35 		ldrb	r3, [r4, #1308]	@ zero_extendqisi2
- 220:THREADX_API/api_ymodem.c ****         y->seq_duplicate = false;
- 953              		.loc 1 220 16 view .LVU258
- 954 0038 84F81B35 		strb	r3, [r4, #1307]
- 221:THREADX_API/api_ymodem.c ****         y->rx_size = 0;
- 955              		.loc 1 221 9 is_stmt 1 view .LVU259
- 221:THREADX_API/api_ymodem.c ****         y->rx_size = 0;
- 956              		.loc 1 221 26 is_stmt 0 view .LVU260
- 957 003c 0023     		movs	r3, #0
- 958 003e 84F81A35 		strb	r3, [r4, #1306]
- 222:THREADX_API/api_ymodem.c ****     } else {
- 959              		.loc 1 222 9 is_stmt 1 view .LVU261
- 222:THREADX_API/api_ymodem.c ****     } else {
- 960              		.loc 1 222 20 is_stmt 0 view .LVU262
- 961 0042 C4F80835 		str	r3, [r4, #1288]
- 962 0046 F1E7     		b	.L66
- 963              		.cfi_endproc
- 964              	.LFE24:
- 966              		.section	.text.ymodem_recv_parser,"ax",%progbits
- 967              		.align	1
- 968              		.syntax unified
- 969              		.thumb
- 970              		.thumb_func
- 972              	ymodem_recv_parser:
- 973              	.LVL91:
- 974              	.LFB25:
- 227:THREADX_API/api_ymodem.c **** 
- 228:THREADX_API/api_ymodem.c **** static void ymodem_recv_parser(ymodem_t *y, uint8_t *buf, int buf_size)
- 229:THREADX_API/api_ymodem.c **** {
- 975              		.loc 1 229 1 is_stmt 1 view -0
- 976              		.cfi_startproc
- 977              		@ args = 0, pretend = 0, frame = 0
- 978              		@ frame_needed = 0, uses_anonymous_args = 0
- 979              		.loc 1 229 1 is_stmt 0 view .LVU264
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 24
-
-
- 980 0000 F8B5     		push	{r3, r4, r5, r6, r7, lr}
- 981              	.LCFI13:
- 982              		.cfi_def_cfa_offset 24
- 983              		.cfi_offset 3, -24
- 984              		.cfi_offset 4, -20
- 985              		.cfi_offset 5, -16
- 986              		.cfi_offset 6, -12
- 987              		.cfi_offset 7, -8
- 988              		.cfi_offset 14, -4
- 989 0002 0546     		mov	r5, r0
- 990 0004 0F46     		mov	r7, r1
- 991 0006 1646     		mov	r6, r2
- 230:THREADX_API/api_ymodem.c ****     int loop = 0;
- 992              		.loc 1 230 5 is_stmt 1 view .LVU265
- 993              	.LVL92:
- 231:THREADX_API/api_ymodem.c **** 
- 232:THREADX_API/api_ymodem.c ****     for (; loop < buf_size; loop++) {
- 994              		.loc 1 232 5 view .LVU266
- 230:THREADX_API/api_ymodem.c ****     int loop = 0;
- 995              		.loc 1 230 9 is_stmt 0 view .LVU267
- 996 0008 0024     		movs	r4, #0
- 997              		.loc 1 232 5 view .LVU268
- 998 000a 04E0     		b	.L72
- 999              	.LVL93:
- 1000              	.L80:
- 233:THREADX_API/api_ymodem.c ****         switch (y->parse_step) {
- 234:THREADX_API/api_ymodem.c ****         case YMODEM_PARSER_HEADER:
- 235:THREADX_API/api_ymodem.c ****             ymodem_recv_header(y, buf[loop]);
- 1001              		.loc 1 235 13 is_stmt 1 view .LVU269
- 1002 000c 395D     		ldrb	r1, [r7, r4]	@ zero_extendqisi2
- 1003 000e 2846     		mov	r0, r5
- 1004 0010 FFF7FEFF 		bl	ymodem_recv_header
- 1005              	.LVL94:
- 236:THREADX_API/api_ymodem.c ****             break;
- 1006              		.loc 1 236 13 view .LVU270
- 1007              	.L73:
- 232:THREADX_API/api_ymodem.c ****         switch (y->parse_step) {
- 1008              		.loc 1 232 33 view .LVU271
- 1009 0014 0134     		adds	r4, r4, #1
- 1010              	.LVL95:
- 1011              	.L72:
- 232:THREADX_API/api_ymodem.c ****         switch (y->parse_step) {
- 1012              		.loc 1 232 17 discriminator 1 view .LVU272
- 1013 0016 B442     		cmp	r4, r6
- 1014 0018 2BDA     		bge	.L84
- 233:THREADX_API/api_ymodem.c ****         switch (y->parse_step) {
- 1015              		.loc 1 233 9 view .LVU273
- 233:THREADX_API/api_ymodem.c ****         switch (y->parse_step) {
- 1016              		.loc 1 233 18 is_stmt 0 view .LVU274
- 1017 001a 95F81035 		ldrb	r3, [r5, #1296]	@ zero_extendqisi2
- 233:THREADX_API/api_ymodem.c ****         switch (y->parse_step) {
- 1018              		.loc 1 233 9 view .LVU275
- 1019 001e 052B     		cmp	r3, #5
- 1020 0020 F8D8     		bhi	.L73
- 1021 0022 01A2     		adr	r2, .L75
- 1022 0024 52F823F0 		ldr	pc, [r2, r3, lsl #2]
- 1023              		.p2align 2
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 25
-
-
- 1024              	.L75:
- 1025 0028 0D000000 		.word	.L80+1
- 1026 002c 41000000 		.word	.L79+1
- 1027 0030 4B000000 		.word	.L78+1
- 1028 0034 55000000 		.word	.L77+1
- 1029 0038 5F000000 		.word	.L76+1
- 1030 003c 69000000 		.word	.L74+1
- 1031              		.p2align 1
- 1032              	.L79:
+ 226:THREADX_API/api_ymodem.c ****         y->seq_duplicate = false;
+ 972              		.loc 1 226 19 is_stmt 0 view .LVU266
+ 973 0034 94F81C35 		ldrb	r3, [r4, #1308]	@ zero_extendqisi2
+ 226:THREADX_API/api_ymodem.c ****         y->seq_duplicate = false;
+ 974              		.loc 1 226 16 view .LVU267
+ 975 0038 84F81B35 		strb	r3, [r4, #1307]
+ 227:THREADX_API/api_ymodem.c ****         y->rx_size = 0;
+ 976              		.loc 1 227 9 is_stmt 1 view .LVU268
+ 227:THREADX_API/api_ymodem.c ****         y->rx_size = 0;
+ 977              		.loc 1 227 26 is_stmt 0 view .LVU269
+ 978 003c 0023     		movs	r3, #0
+ 979 003e 84F81A35 		strb	r3, [r4, #1306]
+ 228:THREADX_API/api_ymodem.c ****     } else {
+ 980              		.loc 1 228 9 is_stmt 1 view .LVU270
+ 228:THREADX_API/api_ymodem.c ****     } else {
+ 981              		.loc 1 228 20 is_stmt 0 view .LVU271
+ 982 0042 C4F80835 		str	r3, [r4, #1288]
+ 983 0046 F1E7     		b	.L67
+ 984              		.cfi_endproc
+ 985              	.LFE24:
+ 987              		.section	.text.ymodem_recv_parser,"ax",%progbits
+ 988              		.align	1
+ 989              		.syntax unified
+ 990              		.thumb
+ 991              		.thumb_func
+ 993              	ymodem_recv_parser:
+ 994              	.LVL95:
+ 995              	.LFB25:
+ 233:THREADX_API/api_ymodem.c **** 
+ 234:THREADX_API/api_ymodem.c **** static void ymodem_recv_parser(ymodem_t *y, uint8_t *buf, int buf_size)
+ 235:THREADX_API/api_ymodem.c **** {
+ 996              		.loc 1 235 1 is_stmt 1 view -0
+ 997              		.cfi_startproc
+ 998              		@ args = 0, pretend = 0, frame = 0
+ 999              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1000              		.loc 1 235 1 is_stmt 0 view .LVU273
+ 1001 0000 F8B5     		push	{r3, r4, r5, r6, r7, lr}
+ 1002              	.LCFI13:
+ 1003              		.cfi_def_cfa_offset 24
+ 1004              		.cfi_offset 3, -24
+ 1005              		.cfi_offset 4, -20
+ 1006              		.cfi_offset 5, -16
+ 1007              		.cfi_offset 6, -12
+ 1008              		.cfi_offset 7, -8
+ 1009              		.cfi_offset 14, -4
+ 1010 0002 0546     		mov	r5, r0
+ 1011 0004 0F46     		mov	r7, r1
+ 1012 0006 1646     		mov	r6, r2
+ 236:THREADX_API/api_ymodem.c ****     int loop = 0;
+ 1013              		.loc 1 236 5 is_stmt 1 view .LVU274
+ 1014              	.LVL96:
  237:THREADX_API/api_ymodem.c **** 
- 238:THREADX_API/api_ymodem.c ****         case YMODEM_PARSER_SEQ:
- 239:THREADX_API/api_ymodem.c ****             ymodem_recv_seq(y, buf[loop]);
- 1033              		.loc 1 239 13 is_stmt 1 view .LVU276
- 1034 0040 395D     		ldrb	r1, [r7, r4]	@ zero_extendqisi2
- 1035 0042 2846     		mov	r0, r5
- 1036 0044 FFF7FEFF 		bl	ymodem_recv_seq
- 1037              	.LVL96:
- 240:THREADX_API/api_ymodem.c ****             break;
- 1038              		.loc 1 240 13 view .LVU277
- 1039 0048 E4E7     		b	.L73
- 1040              	.L78:
- 241:THREADX_API/api_ymodem.c **** 
- 242:THREADX_API/api_ymodem.c ****         case YMODEM_PARSER_NSEQ:
- 243:THREADX_API/api_ymodem.c ****             ymodem_recv_nseq(y, buf[loop]);
- 1041              		.loc 1 243 13 view .LVU278
- 1042 004a 395D     		ldrb	r1, [r7, r4]	@ zero_extendqisi2
- 1043 004c 2846     		mov	r0, r5
- 1044 004e FFF7FEFF 		bl	ymodem_recv_nseq
- 1045              	.LVL97:
- 244:THREADX_API/api_ymodem.c ****             break;
- 1046              		.loc 1 244 13 view .LVU279
- 1047 0052 DFE7     		b	.L73
- 1048              	.L77:
- 245:THREADX_API/api_ymodem.c ****         
- 246:THREADX_API/api_ymodem.c ****         case YMODEM_PARSER_DATA:
- 247:THREADX_API/api_ymodem.c ****             ymodem_recv_data(y, buf[loop]);
- 1049              		.loc 1 247 13 view .LVU280
- 1050 0054 395D     		ldrb	r1, [r7, r4]	@ zero_extendqisi2
- 1051 0056 2846     		mov	r0, r5
- 1052 0058 FFF7FEFF 		bl	ymodem_recv_data
- 1053              	.LVL98:
- 248:THREADX_API/api_ymodem.c ****             break;
- 1054              		.loc 1 248 13 view .LVU281
- 1055 005c DAE7     		b	.L73
- 1056              	.L76:
- 249:THREADX_API/api_ymodem.c ****             
- 250:THREADX_API/api_ymodem.c ****         case YMODEM_PARSER_CRC16_HIGH:
- 251:THREADX_API/api_ymodem.c ****             ymodem_recv_crc_high(y, buf[loop]);
- 1057              		.loc 1 251 13 view .LVU282
- 1058 005e 395D     		ldrb	r1, [r7, r4]	@ zero_extendqisi2
- 1059 0060 2846     		mov	r0, r5
- 1060 0062 FFF7FEFF 		bl	ymodem_recv_crc_high
- 1061              	.LVL99:
- 252:THREADX_API/api_ymodem.c ****             break;
- 1062              		.loc 1 252 13 view .LVU283
- 1063 0066 D5E7     		b	.L73
- 1064              	.L74:
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 26
+ 238:THREADX_API/api_ymodem.c ****     for (; loop < buf_size; loop++) {
+ 1015              		.loc 1 238 5 view .LVU275
+ 236:THREADX_API/api_ymodem.c ****     int loop = 0;
+ 1016              		.loc 1 236 9 is_stmt 0 view .LVU276
+ 1017 0008 0024     		movs	r4, #0
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 25
 
 
- 253:THREADX_API/api_ymodem.c **** 
- 254:THREADX_API/api_ymodem.c ****         case YMODEM_PARSER_CRC16_LOW:
- 255:THREADX_API/api_ymodem.c ****             ymodem_recv_crc_low(y, buf[loop]);
- 1065              		.loc 1 255 13 view .LVU284
- 1066 0068 395D     		ldrb	r1, [r7, r4]	@ zero_extendqisi2
- 1067 006a 2846     		mov	r0, r5
- 1068 006c FFF7FEFF 		bl	ymodem_recv_crc_low
- 1069              	.LVL100:
- 256:THREADX_API/api_ymodem.c ****             break;
- 1070              		.loc 1 256 13 view .LVU285
- 1071 0070 D0E7     		b	.L73
- 1072              	.L84:
- 257:THREADX_API/api_ymodem.c **** 
- 258:THREADX_API/api_ymodem.c ****         default:
- 259:THREADX_API/api_ymodem.c ****             break;
- 260:THREADX_API/api_ymodem.c ****         }
- 261:THREADX_API/api_ymodem.c ****     }
- 262:THREADX_API/api_ymodem.c **** }
- 1073              		.loc 1 262 1 is_stmt 0 view .LVU286
- 1074 0072 F8BD     		pop	{r3, r4, r5, r6, r7, pc}
- 1075              		.loc 1 262 1 view .LVU287
- 1076              		.cfi_endproc
- 1077              	.LFE25:
- 1079              		.section	.text.ymodem_recv_start,"ax",%progbits
- 1080              		.align	1
- 1081              		.global	ymodem_recv_start
- 1082              		.syntax unified
- 1083              		.thumb
- 1084              		.thumb_func
- 1086              	ymodem_recv_start:
- 1087              	.LVL101:
- 1088              	.LFB26:
+ 1018              		.loc 1 238 5 view .LVU277
+ 1019 000a 04E0     		b	.L73
+ 1020              	.LVL97:
+ 1021              	.L81:
+ 239:THREADX_API/api_ymodem.c ****         switch (y->parse_step) {
+ 240:THREADX_API/api_ymodem.c ****         case YMODEM_PARSER_HEADER:
+ 241:THREADX_API/api_ymodem.c ****             ymodem_recv_header(y, buf[loop]);
+ 1022              		.loc 1 241 13 is_stmt 1 view .LVU278
+ 1023 000c 395D     		ldrb	r1, [r7, r4]	@ zero_extendqisi2
+ 1024 000e 2846     		mov	r0, r5
+ 1025 0010 FFF7FEFF 		bl	ymodem_recv_header
+ 1026              	.LVL98:
+ 242:THREADX_API/api_ymodem.c ****             break;
+ 1027              		.loc 1 242 13 view .LVU279
+ 1028              	.L74:
+ 238:THREADX_API/api_ymodem.c ****         switch (y->parse_step) {
+ 1029              		.loc 1 238 33 view .LVU280
+ 1030 0014 0134     		adds	r4, r4, #1
+ 1031              	.LVL99:
+ 1032              	.L73:
+ 238:THREADX_API/api_ymodem.c ****         switch (y->parse_step) {
+ 1033              		.loc 1 238 17 discriminator 1 view .LVU281
+ 1034 0016 B442     		cmp	r4, r6
+ 1035 0018 2BDA     		bge	.L85
+ 239:THREADX_API/api_ymodem.c ****         switch (y->parse_step) {
+ 1036              		.loc 1 239 9 view .LVU282
+ 239:THREADX_API/api_ymodem.c ****         switch (y->parse_step) {
+ 1037              		.loc 1 239 18 is_stmt 0 view .LVU283
+ 1038 001a 95F81035 		ldrb	r3, [r5, #1296]	@ zero_extendqisi2
+ 239:THREADX_API/api_ymodem.c ****         switch (y->parse_step) {
+ 1039              		.loc 1 239 9 view .LVU284
+ 1040 001e 052B     		cmp	r3, #5
+ 1041 0020 F8D8     		bhi	.L74
+ 1042 0022 01A2     		adr	r2, .L76
+ 1043 0024 52F823F0 		ldr	pc, [r2, r3, lsl #2]
+ 1044              		.p2align 2
+ 1045              	.L76:
+ 1046 0028 0D000000 		.word	.L81+1
+ 1047 002c 41000000 		.word	.L80+1
+ 1048 0030 4B000000 		.word	.L79+1
+ 1049 0034 55000000 		.word	.L78+1
+ 1050 0038 5F000000 		.word	.L77+1
+ 1051 003c 69000000 		.word	.L75+1
+ 1052              		.p2align 1
+ 1053              	.L80:
+ 243:THREADX_API/api_ymodem.c **** 
+ 244:THREADX_API/api_ymodem.c ****         case YMODEM_PARSER_SEQ:
+ 245:THREADX_API/api_ymodem.c ****             ymodem_recv_seq(y, buf[loop]);
+ 1054              		.loc 1 245 13 is_stmt 1 view .LVU285
+ 1055 0040 395D     		ldrb	r1, [r7, r4]	@ zero_extendqisi2
+ 1056 0042 2846     		mov	r0, r5
+ 1057 0044 FFF7FEFF 		bl	ymodem_recv_seq
+ 1058              	.LVL100:
+ 246:THREADX_API/api_ymodem.c ****             break;
+ 1059              		.loc 1 246 13 view .LVU286
+ 1060 0048 E4E7     		b	.L74
+ 1061              	.L79:
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 26
+
+
+ 247:THREADX_API/api_ymodem.c **** 
+ 248:THREADX_API/api_ymodem.c ****         case YMODEM_PARSER_NSEQ:
+ 249:THREADX_API/api_ymodem.c ****             ymodem_recv_nseq(y, buf[loop]);
+ 1062              		.loc 1 249 13 view .LVU287
+ 1063 004a 395D     		ldrb	r1, [r7, r4]	@ zero_extendqisi2
+ 1064 004c 2846     		mov	r0, r5
+ 1065 004e FFF7FEFF 		bl	ymodem_recv_nseq
+ 1066              	.LVL101:
+ 250:THREADX_API/api_ymodem.c ****             break;
+ 1067              		.loc 1 250 13 view .LVU288
+ 1068 0052 DFE7     		b	.L74
+ 1069              	.L78:
+ 251:THREADX_API/api_ymodem.c ****         
+ 252:THREADX_API/api_ymodem.c ****         case YMODEM_PARSER_DATA:
+ 253:THREADX_API/api_ymodem.c ****             ymodem_recv_data(y, buf[loop]);
+ 1070              		.loc 1 253 13 view .LVU289
+ 1071 0054 395D     		ldrb	r1, [r7, r4]	@ zero_extendqisi2
+ 1072 0056 2846     		mov	r0, r5
+ 1073 0058 FFF7FEFF 		bl	ymodem_recv_data
+ 1074              	.LVL102:
+ 254:THREADX_API/api_ymodem.c ****             break;
+ 1075              		.loc 1 254 13 view .LVU290
+ 1076 005c DAE7     		b	.L74
+ 1077              	.L77:
+ 255:THREADX_API/api_ymodem.c ****             
+ 256:THREADX_API/api_ymodem.c ****         case YMODEM_PARSER_CRC16_HIGH:
+ 257:THREADX_API/api_ymodem.c ****             ymodem_recv_crc_high(y, buf[loop]);
+ 1078              		.loc 1 257 13 view .LVU291
+ 1079 005e 395D     		ldrb	r1, [r7, r4]	@ zero_extendqisi2
+ 1080 0060 2846     		mov	r0, r5
+ 1081 0062 FFF7FEFF 		bl	ymodem_recv_crc_high
+ 1082              	.LVL103:
+ 258:THREADX_API/api_ymodem.c ****             break;
+ 1083              		.loc 1 258 13 view .LVU292
+ 1084 0066 D5E7     		b	.L74
+ 1085              	.L75:
+ 259:THREADX_API/api_ymodem.c **** 
+ 260:THREADX_API/api_ymodem.c ****         case YMODEM_PARSER_CRC16_LOW:
+ 261:THREADX_API/api_ymodem.c ****             ymodem_recv_crc_low(y, buf[loop]);
+ 1086              		.loc 1 261 13 view .LVU293
+ 1087 0068 395D     		ldrb	r1, [r7, r4]	@ zero_extendqisi2
+ 1088 006a 2846     		mov	r0, r5
+ 1089 006c FFF7FEFF 		bl	ymodem_recv_crc_low
+ 1090              	.LVL104:
+ 262:THREADX_API/api_ymodem.c ****             break;
+ 1091              		.loc 1 262 13 view .LVU294
+ 1092 0070 D0E7     		b	.L74
+ 1093              	.L85:
  263:THREADX_API/api_ymodem.c **** 
- 264:THREADX_API/api_ymodem.c **** int ymodem_recv_start(ymodem_t *y, ymodem_rx_t *init)
- 265:THREADX_API/api_ymodem.c **** {
- 1089              		.loc 1 265 1 is_stmt 1 view -0
- 1090              		.cfi_startproc
- 1091              		@ args = 0, pretend = 0, frame = 1032
- 1092              		@ frame_needed = 0, uses_anonymous_args = 0
- 1093              		.loc 1 265 1 is_stmt 0 view .LVU289
- 1094 0000 F0B5     		push	{r4, r5, r6, r7, lr}
- 1095              	.LCFI14:
- 1096              		.cfi_def_cfa_offset 20
- 1097              		.cfi_offset 4, -20
- 1098              		.cfi_offset 5, -16
- 1099              		.cfi_offset 6, -12
- 1100              		.cfi_offset 7, -8
- 1101              		.cfi_offset 14, -4
- 1102 0002 ADF20C4D 		subw	sp, sp, #1036
- 1103              	.LCFI15:
- 1104              		.cfi_def_cfa_offset 1056
- 1105 0006 0446     		mov	r4, r0
- 1106 0008 0D46     		mov	r5, r1
- 266:THREADX_API/api_ymodem.c ****     int ret = 0;
- 1107              		.loc 1 266 5 is_stmt 1 view .LVU290
- 1108              	.LVL102:
- 267:THREADX_API/api_ymodem.c **** 
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 27
+ 264:THREADX_API/api_ymodem.c ****         default:
+ 265:THREADX_API/api_ymodem.c ****             break;
+ 266:THREADX_API/api_ymodem.c ****         }
+ 267:THREADX_API/api_ymodem.c ****     }
+ 268:THREADX_API/api_ymodem.c **** }
+ 1094              		.loc 1 268 1 is_stmt 0 view .LVU295
+ 1095 0072 F8BD     		pop	{r3, r4, r5, r6, r7, pc}
+ 1096              		.loc 1 268 1 view .LVU296
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 27
 
 
- 268:THREADX_API/api_ymodem.c ****     memset(y->file_name, 0, sizeof(y->file_name));
- 1109              		.loc 1 268 5 view .LVU291
- 1110 000a 4FF48072 		mov	r2, #256
- 1111 000e 0021     		movs	r1, #0
- 1112              	.LVL103:
- 1113              		.loc 1 268 5 is_stmt 0 view .LVU292
- 1114 0010 FFF7FEFF 		bl	memset
- 1115              	.LVL104:
- 269:THREADX_API/api_ymodem.c ****     y->rx = init->rx;
- 1116              		.loc 1 269 5 is_stmt 1 view .LVU293
- 1117              		.loc 1 269 17 is_stmt 0 view .LVU294
- 1118 0014 2A68     		ldr	r2, [r5]
- 1119              		.loc 1 269 11 view .LVU295
- 1120 0016 C4F82425 		str	r2, [r4, #1316]
- 270:THREADX_API/api_ymodem.c ****     y->tx = init->tx;
- 1121              		.loc 1 270 5 is_stmt 1 view .LVU296
- 1122              		.loc 1 270 17 is_stmt 0 view .LVU297
- 1123 001a 6968     		ldr	r1, [r5, #4]
- 1124              		.loc 1 270 11 view .LVU298
- 1125 001c C4F82815 		str	r1, [r4, #1320]
- 271:THREADX_API/api_ymodem.c ****     y->end = false;
- 1126              		.loc 1 271 5 is_stmt 1 view .LVU299
- 1127              		.loc 1 271 12 is_stmt 0 view .LVU300
- 1128 0020 0023     		movs	r3, #0
- 1129 0022 84F81935 		strb	r3, [r4, #1305]
- 272:THREADX_API/api_ymodem.c ****     y->arg = init->arg;
- 1130              		.loc 1 272 5 is_stmt 1 view .LVU301
- 1131              		.loc 1 272 18 is_stmt 0 view .LVU302
- 1132 0026 E868     		ldr	r0, [r5, #12]
- 1133              		.loc 1 272 12 view .LVU303
- 1134 0028 C4F80001 		str	r0, [r4, #256]
- 273:THREADX_API/api_ymodem.c ****     y->rx_file = init->rx_file;
- 1135              		.loc 1 273 5 is_stmt 1 view .LVU304
- 1136              		.loc 1 273 22 is_stmt 0 view .LVU305
- 1137 002c A868     		ldr	r0, [r5, #8]
- 1138              		.loc 1 273 16 view .LVU306
- 1139 002e C4F82C05 		str	r0, [r4, #1324]
- 274:THREADX_API/api_ymodem.c ****     y->file_size = 0;
- 1140              		.loc 1 274 5 is_stmt 1 view .LVU307
- 1141              		.loc 1 274 18 is_stmt 0 view .LVU308
- 1142 0032 C4F80431 		str	r3, [r4, #260]
- 275:THREADX_API/api_ymodem.c ****     y->total_size = 0;
- 1143              		.loc 1 275 5 is_stmt 1 view .LVU309
- 1144              		.loc 1 275 19 is_stmt 0 view .LVU310
- 1145 0036 C4F80C35 		str	r3, [r4, #1292]
- 276:THREADX_API/api_ymodem.c ****     y->nack_count = 0;
- 1146              		.loc 1 276 5 is_stmt 1 view .LVU311
- 1147              		.loc 1 276 19 is_stmt 0 view .LVU312
- 1148 003a A4F81435 		strh	r3, [r4, #1300]	@ movhi
- 277:THREADX_API/api_ymodem.c ****     y->err = 0;
- 1149              		.loc 1 277 5 is_stmt 1 view .LVU313
- 1150              		.loc 1 277 12 is_stmt 0 view .LVU314
- 1151 003e C4F82035 		str	r3, [r4, #1312]
- 278:THREADX_API/api_ymodem.c ****     y->seq = UINT8_MAX;
- 1152              		.loc 1 278 5 is_stmt 1 view .LVU315
- 1153              		.loc 1 278 12 is_stmt 0 view .LVU316
- 1154 0042 FF20     		movs	r0, #255
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 28
+ 1097              		.cfi_endproc
+ 1098              	.LFE25:
+ 1100              		.section	.text.ymodem_recv_start,"ax",%progbits
+ 1101              		.align	1
+ 1102              		.global	ymodem_recv_start
+ 1103              		.syntax unified
+ 1104              		.thumb
+ 1105              		.thumb_func
+ 1107              	ymodem_recv_start:
+ 1108              	.LVL105:
+ 1109              	.LFB26:
+ 269:THREADX_API/api_ymodem.c **** 
+ 270:THREADX_API/api_ymodem.c **** int ymodem_recv_start(ymodem_t *y, ymodem_rx_t *init)
+ 271:THREADX_API/api_ymodem.c **** {
+ 1110              		.loc 1 271 1 is_stmt 1 view -0
+ 1111              		.cfi_startproc
+ 1112              		@ args = 0, pretend = 0, frame = 1032
+ 1113              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1114              		.loc 1 271 1 is_stmt 0 view .LVU298
+ 1115 0000 F0B5     		push	{r4, r5, r6, r7, lr}
+ 1116              	.LCFI14:
+ 1117              		.cfi_def_cfa_offset 20
+ 1118              		.cfi_offset 4, -20
+ 1119              		.cfi_offset 5, -16
+ 1120              		.cfi_offset 6, -12
+ 1121              		.cfi_offset 7, -8
+ 1122              		.cfi_offset 14, -4
+ 1123 0002 ADF20C4D 		subw	sp, sp, #1036
+ 1124              	.LCFI15:
+ 1125              		.cfi_def_cfa_offset 1056
+ 1126 0006 0446     		mov	r4, r0
+ 1127 0008 0D46     		mov	r5, r1
+ 272:THREADX_API/api_ymodem.c ****     int ret = 0;
+ 1128              		.loc 1 272 5 is_stmt 1 view .LVU299
+ 1129              	.LVL106:
+ 273:THREADX_API/api_ymodem.c **** 
+ 274:THREADX_API/api_ymodem.c ****     memset(y->file_name, 0, sizeof(y->file_name));
+ 1130              		.loc 1 274 5 view .LVU300
+ 1131 000a 4FF48072 		mov	r2, #256
+ 1132 000e 0021     		movs	r1, #0
+ 1133              	.LVL107:
+ 1134              		.loc 1 274 5 is_stmt 0 view .LVU301
+ 1135 0010 FFF7FEFF 		bl	memset
+ 1136              	.LVL108:
+ 275:THREADX_API/api_ymodem.c ****     y->rx = init->rx;
+ 1137              		.loc 1 275 5 is_stmt 1 view .LVU302
+ 1138              		.loc 1 275 17 is_stmt 0 view .LVU303
+ 1139 0014 2A68     		ldr	r2, [r5]
+ 1140              		.loc 1 275 11 view .LVU304
+ 1141 0016 C4F82425 		str	r2, [r4, #1316]
+ 276:THREADX_API/api_ymodem.c ****     y->tx = init->tx;
+ 1142              		.loc 1 276 5 is_stmt 1 view .LVU305
+ 1143              		.loc 1 276 17 is_stmt 0 view .LVU306
+ 1144 001a 6968     		ldr	r1, [r5, #4]
+ 1145              		.loc 1 276 11 view .LVU307
+ 1146 001c C4F82815 		str	r1, [r4, #1320]
+ 277:THREADX_API/api_ymodem.c ****     y->end = false;
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 28
 
 
- 1155 0044 84F81B05 		strb	r0, [r4, #1307]
- 279:THREADX_API/api_ymodem.c ****     y->recv_seq = 0;
- 1156              		.loc 1 279 5 is_stmt 1 view .LVU317
- 1157              		.loc 1 279 17 is_stmt 0 view .LVU318
- 1158 0048 84F81C35 		strb	r3, [r4, #1308]
- 280:THREADX_API/api_ymodem.c ****     y->seq_duplicate = 0;
- 1159              		.loc 1 280 5 is_stmt 1 view .LVU319
- 1160              		.loc 1 280 22 is_stmt 0 view .LVU320
- 1161 004c 84F81A35 		strb	r3, [r4, #1306]
- 281:THREADX_API/api_ymodem.c ****     y->rx_size = 0;
- 1162              		.loc 1 281 5 is_stmt 1 view .LVU321
- 1163              		.loc 1 281 16 is_stmt 0 view .LVU322
- 1164 0050 C4F80835 		str	r3, [r4, #1288]
- 282:THREADX_API/api_ymodem.c ****     y->end_step = YMODEM_END_1;
- 1165              		.loc 1 282 5 is_stmt 1 view .LVU323
- 1166              		.loc 1 282 17 is_stmt 0 view .LVU324
- 1167 0054 84F81235 		strb	r3, [r4, #1298]
- 283:THREADX_API/api_ymodem.c ****     y->proc_step = YMODEM_PROC_FILE_INIT;
- 1168              		.loc 1 283 5 is_stmt 1 view .LVU325
- 1169              		.loc 1 283 18 is_stmt 0 view .LVU326
- 1170 0058 84F81135 		strb	r3, [r4, #1297]
- 284:THREADX_API/api_ymodem.c ****     y->parse_step = YMODEM_PARSER_HEADER;
- 1171              		.loc 1 284 5 is_stmt 1 view .LVU327
- 1172              		.loc 1 284 19 is_stmt 0 view .LVU328
- 1173 005c 84F81035 		strb	r3, [r4, #1296]
- 285:THREADX_API/api_ymodem.c **** 
- 286:THREADX_API/api_ymodem.c ****     if (y->rx == NULL || y->tx == NULL) {
- 1174              		.loc 1 286 5 is_stmt 1 view .LVU329
- 1175              		.loc 1 286 8 is_stmt 0 view .LVU330
- 1176 0060 002A     		cmp	r2, #0
- 1177 0062 5ED0     		beq	.L94
- 1178              		.loc 1 286 23 discriminator 1 view .LVU331
- 1179 0064 0029     		cmp	r1, #0
- 1180 0066 5FD0     		beq	.L95
- 287:THREADX_API/api_ymodem.c ****         return -EINVAL;
- 288:THREADX_API/api_ymodem.c ****     }
- 289:THREADX_API/api_ymodem.c **** 
- 290:THREADX_API/api_ymodem.c ****     int64_t  timeout = tx_time_get();
- 1181              		.loc 1 290 5 is_stmt 1 view .LVU332
- 1182              		.loc 1 290 24 is_stmt 0 view .LVU333
- 1183 0068 FFF7FEFF 		bl	_tx_time_get
- 1184              	.LVL105:
- 1185              		.loc 1 290 14 discriminator 1 view .LVU334
- 1186 006c 0021     		movs	r1, #0
- 1187 006e 0646     		mov	r6, r0
- 1188 0070 0F46     		mov	r7, r1
- 1189              	.LVL106:
- 291:THREADX_API/api_ymodem.c ****     uint8_t rx_buf[YMODEM_MAX_LEN] = {
- 1190              		.loc 1 291 5 is_stmt 1 view .LVU335
- 1191              		.loc 1 291 13 is_stmt 0 view .LVU336
- 1192 0072 40F20542 		movw	r2, #1029
- 1193 0076 6846     		mov	r0, sp
- 1194              	.LVL107:
- 1195              		.loc 1 291 13 view .LVU337
- 1196 0078 FFF7FEFF 		bl	memset
- 1197              	.LVL108:
- 292:THREADX_API/api_ymodem.c ****         0,
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 29
+ 1147              		.loc 1 277 5 is_stmt 1 view .LVU308
+ 1148              		.loc 1 277 12 is_stmt 0 view .LVU309
+ 1149 0020 0023     		movs	r3, #0
+ 1150 0022 84F81935 		strb	r3, [r4, #1305]
+ 278:THREADX_API/api_ymodem.c ****     y->arg = init->arg;
+ 1151              		.loc 1 278 5 is_stmt 1 view .LVU310
+ 1152              		.loc 1 278 18 is_stmt 0 view .LVU311
+ 1153 0026 E868     		ldr	r0, [r5, #12]
+ 1154              		.loc 1 278 12 view .LVU312
+ 1155 0028 C4F80001 		str	r0, [r4, #256]
+ 279:THREADX_API/api_ymodem.c ****     y->rx_file = init->rx_file;
+ 1156              		.loc 1 279 5 is_stmt 1 view .LVU313
+ 1157              		.loc 1 279 22 is_stmt 0 view .LVU314
+ 1158 002c A868     		ldr	r0, [r5, #8]
+ 1159              		.loc 1 279 16 view .LVU315
+ 1160 002e C4F82C05 		str	r0, [r4, #1324]
+ 280:THREADX_API/api_ymodem.c ****     y->file_size = 0;
+ 1161              		.loc 1 280 5 is_stmt 1 view .LVU316
+ 1162              		.loc 1 280 18 is_stmt 0 view .LVU317
+ 1163 0032 C4F80431 		str	r3, [r4, #260]
+ 281:THREADX_API/api_ymodem.c ****     y->total_size = 0;
+ 1164              		.loc 1 281 5 is_stmt 1 view .LVU318
+ 1165              		.loc 1 281 19 is_stmt 0 view .LVU319
+ 1166 0036 C4F80C35 		str	r3, [r4, #1292]
+ 282:THREADX_API/api_ymodem.c ****     y->nack_count = 0;
+ 1167              		.loc 1 282 5 is_stmt 1 view .LVU320
+ 1168              		.loc 1 282 19 is_stmt 0 view .LVU321
+ 1169 003a A4F81435 		strh	r3, [r4, #1300]	@ movhi
+ 283:THREADX_API/api_ymodem.c ****     y->err = 0;
+ 1170              		.loc 1 283 5 is_stmt 1 view .LVU322
+ 1171              		.loc 1 283 12 is_stmt 0 view .LVU323
+ 1172 003e C4F82035 		str	r3, [r4, #1312]
+ 284:THREADX_API/api_ymodem.c ****     y->seq = UINT8_MAX;
+ 1173              		.loc 1 284 5 is_stmt 1 view .LVU324
+ 1174              		.loc 1 284 12 is_stmt 0 view .LVU325
+ 1175 0042 FF20     		movs	r0, #255
+ 1176 0044 84F81B05 		strb	r0, [r4, #1307]
+ 285:THREADX_API/api_ymodem.c ****     y->recv_seq = 0;
+ 1177              		.loc 1 285 5 is_stmt 1 view .LVU326
+ 1178              		.loc 1 285 17 is_stmt 0 view .LVU327
+ 1179 0048 84F81C35 		strb	r3, [r4, #1308]
+ 286:THREADX_API/api_ymodem.c ****     y->seq_duplicate = 0;
+ 1180              		.loc 1 286 5 is_stmt 1 view .LVU328
+ 1181              		.loc 1 286 22 is_stmt 0 view .LVU329
+ 1182 004c 84F81A35 		strb	r3, [r4, #1306]
+ 287:THREADX_API/api_ymodem.c ****     y->rx_size = 0;
+ 1183              		.loc 1 287 5 is_stmt 1 view .LVU330
+ 1184              		.loc 1 287 16 is_stmt 0 view .LVU331
+ 1185 0050 C4F80835 		str	r3, [r4, #1288]
+ 288:THREADX_API/api_ymodem.c ****     y->end_step = YMODEM_END_1;
+ 1186              		.loc 1 288 5 is_stmt 1 view .LVU332
+ 1187              		.loc 1 288 17 is_stmt 0 view .LVU333
+ 1188 0054 84F81235 		strb	r3, [r4, #1298]
+ 289:THREADX_API/api_ymodem.c ****     y->proc_step = YMODEM_PROC_FILE_INIT;
+ 1189              		.loc 1 289 5 is_stmt 1 view .LVU334
+ 1190              		.loc 1 289 18 is_stmt 0 view .LVU335
+ 1191 0058 84F81135 		strb	r3, [r4, #1297]
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 29
 
 
- 293:THREADX_API/api_ymodem.c ****     };
- 294:THREADX_API/api_ymodem.c **** 
- 295:THREADX_API/api_ymodem.c ****     while (!y->end) {
- 1198              		.loc 1 295 5 is_stmt 1 view .LVU338
- 1199              		.loc 1 295 11 is_stmt 0 view .LVU339
- 1200 007c 15E0     		b	.L87
- 1201              	.LVL109:
- 1202              	.L100:
- 296:THREADX_API/api_ymodem.c ****         if (tx_time_get() - timeout > API_YMODEM_RX_TIMEOUT) {
- 297:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
- 1203              		.loc 1 297 13 is_stmt 1 view .LVU340
- 1204 007e 2046     		mov	r0, r4
- 1205 0080 FFF7FEFF 		bl	ymodem_recv_cancel
- 1206              	.LVL110:
- 298:THREADX_API/api_ymodem.c ****             return -ETIMEDOUT;
- 1207              		.loc 1 298 13 view .LVU341
- 1208              		.loc 1 298 20 is_stmt 0 view .LVU342
- 1209 0084 6FF07305 		mvn	r5, #115
- 1210              	.LVL111:
- 1211              	.L85:
- 299:THREADX_API/api_ymodem.c ****         }
+ 290:THREADX_API/api_ymodem.c ****     y->parse_step = YMODEM_PARSER_HEADER;
+ 1192              		.loc 1 290 5 is_stmt 1 view .LVU336
+ 1193              		.loc 1 290 19 is_stmt 0 view .LVU337
+ 1194 005c 84F81035 		strb	r3, [r4, #1296]
+ 291:THREADX_API/api_ymodem.c **** 
+ 292:THREADX_API/api_ymodem.c ****     if (y->rx == NULL || y->tx == NULL) {
+ 1195              		.loc 1 292 5 is_stmt 1 view .LVU338
+ 1196              		.loc 1 292 8 is_stmt 0 view .LVU339
+ 1197 0060 002A     		cmp	r2, #0
+ 1198 0062 5ED0     		beq	.L95
+ 1199              		.loc 1 292 23 discriminator 1 view .LVU340
+ 1200 0064 0029     		cmp	r1, #0
+ 1201 0066 5FD0     		beq	.L96
+ 293:THREADX_API/api_ymodem.c ****         return -EINVAL;
+ 294:THREADX_API/api_ymodem.c ****     }
+ 295:THREADX_API/api_ymodem.c **** 
+ 296:THREADX_API/api_ymodem.c ****     int64_t  timeout = tx_time_get();
+ 1202              		.loc 1 296 5 is_stmt 1 view .LVU341
+ 1203              		.loc 1 296 24 is_stmt 0 view .LVU342
+ 1204 0068 FFF7FEFF 		bl	_tx_time_get
+ 1205              	.LVL109:
+ 1206              		.loc 1 296 14 discriminator 1 view .LVU343
+ 1207 006c 0021     		movs	r1, #0
+ 1208 006e 0646     		mov	r6, r0
+ 1209 0070 0F46     		mov	r7, r1
+ 1210              	.LVL110:
+ 297:THREADX_API/api_ymodem.c ****     uint8_t rx_buf[YMODEM_MAX_LEN] = {
+ 1211              		.loc 1 297 5 is_stmt 1 view .LVU344
+ 1212              		.loc 1 297 13 is_stmt 0 view .LVU345
+ 1213 0072 40F20542 		movw	r2, #1029
+ 1214 0076 6846     		mov	r0, sp
+ 1215              	.LVL111:
+ 1216              		.loc 1 297 13 view .LVU346
+ 1217 0078 FFF7FEFF 		bl	memset
+ 1218              	.LVL112:
+ 298:THREADX_API/api_ymodem.c ****         0,
+ 299:THREADX_API/api_ymodem.c ****     };
  300:THREADX_API/api_ymodem.c **** 
- 301:THREADX_API/api_ymodem.c ****         if (y->nack_count > API_YMODEM_NACK_MAX_COUNT) {
- 302:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
- 303:THREADX_API/api_ymodem.c ****             return -EOVERFLOW;
- 304:THREADX_API/api_ymodem.c ****         }
- 305:THREADX_API/api_ymodem.c **** 
- 306:THREADX_API/api_ymodem.c ****         ret = y->rx(y, rx_buf, sizeof(rx_buf));
- 307:THREADX_API/api_ymodem.c ****         if (ret < 0) {
+ 301:THREADX_API/api_ymodem.c ****     while (!y->end) {
+ 1219              		.loc 1 301 5 is_stmt 1 view .LVU347
+ 1220              		.loc 1 301 11 is_stmt 0 view .LVU348
+ 1221 007c 15E0     		b	.L88
+ 1222              	.LVL113:
+ 1223              	.L101:
+ 302:THREADX_API/api_ymodem.c ****         if (tx_time_get() - timeout > API_YMODEM_RX_TIMEOUT) {
+ 303:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
+ 1224              		.loc 1 303 13 is_stmt 1 view .LVU349
+ 1225 007e 2046     		mov	r0, r4
+ 1226 0080 FFF7FEFF 		bl	ymodem_recv_cancel
+ 1227              	.LVL114:
+ 304:THREADX_API/api_ymodem.c ****             return -ETIMEDOUT;
+ 1228              		.loc 1 304 13 view .LVU350
+ 1229              		.loc 1 304 20 is_stmt 0 view .LVU351
+ 1230 0084 6FF07305 		mvn	r5, #115
+ 1231              	.LVL115:
+ 1232              	.L86:
+ 305:THREADX_API/api_ymodem.c ****         }
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 30
+
+
+ 306:THREADX_API/api_ymodem.c **** 
+ 307:THREADX_API/api_ymodem.c ****         if (y->nack_count > API_YMODEM_NACK_MAX_COUNT) {
  308:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
- 309:THREADX_API/api_ymodem.c ****             return ret;
+ 309:THREADX_API/api_ymodem.c ****             return -EOVERFLOW;
  310:THREADX_API/api_ymodem.c ****         }
  311:THREADX_API/api_ymodem.c **** 
- 312:THREADX_API/api_ymodem.c ****         if (ret > 0) {
- 313:THREADX_API/api_ymodem.c ****             timeout = tx_time_get();
- 314:THREADX_API/api_ymodem.c ****             ymodem_recv_parser(y, rx_buf, ret);
- 315:THREADX_API/api_ymodem.c ****         }
- 316:THREADX_API/api_ymodem.c **** 
- 317:THREADX_API/api_ymodem.c ****         if (y->proc_step == YMODEM_PROC_FILE_INIT) {
- 318:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_C);
- 319:THREADX_API/api_ymodem.c ****             tx_thread_sleep(100);
- 320:THREADX_API/api_ymodem.c ****         }
- 321:THREADX_API/api_ymodem.c ****     }
+ 312:THREADX_API/api_ymodem.c ****         ret = y->rx(y, rx_buf, sizeof(rx_buf));
+ 313:THREADX_API/api_ymodem.c ****         if (ret < 0) {
+ 314:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
+ 315:THREADX_API/api_ymodem.c ****             return ret;
+ 316:THREADX_API/api_ymodem.c ****         }
+ 317:THREADX_API/api_ymodem.c **** 
+ 318:THREADX_API/api_ymodem.c ****         if (ret > 0) {
+ 319:THREADX_API/api_ymodem.c ****             timeout = tx_time_get();
+ 320:THREADX_API/api_ymodem.c ****             ymodem_recv_parser(y, rx_buf, ret);
+ 321:THREADX_API/api_ymodem.c ****         }
  322:THREADX_API/api_ymodem.c **** 
- 323:THREADX_API/api_ymodem.c ****     if (y->err < 0) {
- 324:THREADX_API/api_ymodem.c ****         return y->err;
- 325:THREADX_API/api_ymodem.c ****     }
- 326:THREADX_API/api_ymodem.c **** 
- 327:THREADX_API/api_ymodem.c ****     if (y->file_size <= y->total_size) {
- 328:THREADX_API/api_ymodem.c ****         return y->file_size;
- 329:THREADX_API/api_ymodem.c ****     }
- 330:THREADX_API/api_ymodem.c **** 
- 331:THREADX_API/api_ymodem.c ****     return -EBADMSG;
- 332:THREADX_API/api_ymodem.c **** }
- 1212              		.loc 1 332 1 view .LVU343
- 1213 0088 2846     		mov	r0, r5
- 1214 008a 0DF20C4D 		addw	sp, sp, #1036
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 30
-
-
- 1215              	.LCFI16:
- 1216              		.cfi_remember_state
- 1217              		.cfi_def_cfa_offset 20
- 1218              		@ sp needed
- 1219 008e F0BD     		pop	{r4, r5, r6, r7, pc}
- 1220              	.LVL112:
- 1221              	.L101:
- 1222              	.LCFI17:
- 1223              		.cfi_restore_state
- 302:THREADX_API/api_ymodem.c ****             return -EOVERFLOW;
- 1224              		.loc 1 302 13 is_stmt 1 view .LVU344
- 1225 0090 2046     		mov	r0, r4
- 1226 0092 FFF7FEFF 		bl	ymodem_recv_cancel
- 1227              	.LVL113:
- 303:THREADX_API/api_ymodem.c ****         }
- 1228              		.loc 1 303 13 view .LVU345
- 303:THREADX_API/api_ymodem.c ****         }
- 1229              		.loc 1 303 20 is_stmt 0 view .LVU346
- 1230 0096 6FF08A05 		mvn	r5, #138
- 1231 009a F5E7     		b	.L85
- 1232              	.LVL114:
- 1233              	.L102:
- 308:THREADX_API/api_ymodem.c ****             return ret;
- 1234              		.loc 1 308 13 is_stmt 1 view .LVU347
- 1235 009c 2046     		mov	r0, r4
- 1236              	.LVL115:
- 308:THREADX_API/api_ymodem.c ****             return ret;
- 1237              		.loc 1 308 13 is_stmt 0 view .LVU348
- 1238 009e FFF7FEFF 		bl	ymodem_recv_cancel
- 1239              	.LVL116:
+ 323:THREADX_API/api_ymodem.c ****         if (y->proc_step == YMODEM_PROC_FILE_INIT) {
+ 324:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_C);
+ 325:THREADX_API/api_ymodem.c ****             tx_thread_sleep(100);
+ 326:THREADX_API/api_ymodem.c ****         }
+ 327:THREADX_API/api_ymodem.c ****     }
+ 328:THREADX_API/api_ymodem.c **** 
+ 329:THREADX_API/api_ymodem.c ****     if (y->err < 0) {
+ 330:THREADX_API/api_ymodem.c ****         return y->err;
+ 331:THREADX_API/api_ymodem.c ****     }
+ 332:THREADX_API/api_ymodem.c **** 
+ 333:THREADX_API/api_ymodem.c ****     if (y->file_size <= y->total_size) {
+ 334:THREADX_API/api_ymodem.c ****         return y->file_size;
+ 335:THREADX_API/api_ymodem.c ****     }
+ 336:THREADX_API/api_ymodem.c **** 
+ 337:THREADX_API/api_ymodem.c ****     return -EBADMSG;
+ 338:THREADX_API/api_ymodem.c **** }
+ 1233              		.loc 1 338 1 view .LVU352
+ 1234 0088 2846     		mov	r0, r5
+ 1235 008a 0DF20C4D 		addw	sp, sp, #1036
+ 1236              	.LCFI16:
+ 1237              		.cfi_remember_state
+ 1238              		.cfi_def_cfa_offset 20
+ 1239              		@ sp needed
+ 1240 008e F0BD     		pop	{r4, r5, r6, r7, pc}
+ 1241              	.LVL116:
+ 1242              	.L102:
+ 1243              	.LCFI17:
+ 1244              		.cfi_restore_state
+ 308:THREADX_API/api_ymodem.c ****             return -EOVERFLOW;
+ 1245              		.loc 1 308 13 is_stmt 1 view .LVU353
+ 1246 0090 2046     		mov	r0, r4
+ 1247 0092 FFF7FEFF 		bl	ymodem_recv_cancel
+ 1248              	.LVL117:
  309:THREADX_API/api_ymodem.c ****         }
- 1240              		.loc 1 309 13 is_stmt 1 view .LVU349
+ 1249              		.loc 1 309 13 view .LVU354
  309:THREADX_API/api_ymodem.c ****         }
- 1241              		.loc 1 309 20 is_stmt 0 view .LVU350
- 1242 00a2 F1E7     		b	.L85
- 1243              	.LVL117:
- 1244              	.L91:
- 317:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_C);
- 1245              		.loc 1 317 9 is_stmt 1 view .LVU351
- 317:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_C);
- 1246              		.loc 1 317 14 is_stmt 0 view .LVU352
- 1247 00a4 94F81135 		ldrb	r3, [r4, #1297]	@ zero_extendqisi2
- 317:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_C);
- 1248              		.loc 1 317 12 view .LVU353
- 1249 00a8 33B3     		cbz	r3, .L98
- 1250              	.LVL118:
- 1251              	.L87:
- 295:THREADX_API/api_ymodem.c ****         if (tx_time_get() - timeout > API_YMODEM_RX_TIMEOUT) {
- 1252              		.loc 1 295 12 is_stmt 1 view .LVU354
- 295:THREADX_API/api_ymodem.c ****         if (tx_time_get() - timeout > API_YMODEM_RX_TIMEOUT) {
- 1253              		.loc 1 295 14 is_stmt 0 view .LVU355
- 1254 00aa 94F81935 		ldrb	r3, [r4, #1305]	@ zero_extendqisi2
- 295:THREADX_API/api_ymodem.c ****         if (tx_time_get() - timeout > API_YMODEM_RX_TIMEOUT) {
- 1255              		.loc 1 295 12 view .LVU356
- 1256 00ae 5BBB     		cbnz	r3, .L99
- 296:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
- 1257              		.loc 1 296 9 is_stmt 1 view .LVU357
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 31
+ 1250              		.loc 1 309 20 is_stmt 0 view .LVU355
+ 1251 0096 6FF08A05 		mvn	r5, #138
+ 1252 009a F5E7     		b	.L86
+ 1253              	.LVL118:
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 31
 
 
- 296:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
- 1258              		.loc 1 296 13 is_stmt 0 view .LVU358
- 1259 00b0 FFF7FEFF 		bl	_tx_time_get
- 1260              	.LVL119:
- 296:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
- 1261              		.loc 1 296 27 discriminator 1 view .LVU359
- 1262 00b4 801B     		subs	r0, r0, r6
- 1263 00b6 67EB4703 		sbc	r3, r7, r7, lsl #1
- 296:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
- 1264              		.loc 1 296 12 discriminator 1 view .LVU360
- 1265 00ba 42F21172 		movw	r2, #10001
- 1266 00be 9042     		cmp	r0, r2
- 1267 00c0 73F10003 		sbcs	r3, r3, #0
- 1268 00c4 DBDA     		bge	.L100
- 301:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
- 1269              		.loc 1 301 9 is_stmt 1 view .LVU361
- 301:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
- 1270              		.loc 1 301 14 is_stmt 0 view .LVU362
- 1271 00c6 B4F81435 		ldrh	r3, [r4, #1300]
- 301:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
- 1272              		.loc 1 301 12 view .LVU363
- 1273 00ca 642B     		cmp	r3, #100
- 1274 00cc E0D8     		bhi	.L101
- 306:THREADX_API/api_ymodem.c ****         if (ret < 0) {
- 1275              		.loc 1 306 9 is_stmt 1 view .LVU364
- 306:THREADX_API/api_ymodem.c ****         if (ret < 0) {
- 1276              		.loc 1 306 16 is_stmt 0 view .LVU365
- 1277 00ce D4F82435 		ldr	r3, [r4, #1316]
- 306:THREADX_API/api_ymodem.c ****         if (ret < 0) {
- 1278              		.loc 1 306 15 view .LVU366
- 1279 00d2 40F20542 		movw	r2, #1029
- 1280 00d6 6946     		mov	r1, sp
- 1281 00d8 2046     		mov	r0, r4
- 1282 00da 9847     		blx	r3
- 1283              	.LVL120:
+ 1254              	.L103:
+ 314:THREADX_API/api_ymodem.c ****             return ret;
+ 1255              		.loc 1 314 13 is_stmt 1 view .LVU356
+ 1256 009c 2046     		mov	r0, r4
+ 1257              	.LVL119:
+ 314:THREADX_API/api_ymodem.c ****             return ret;
+ 1258              		.loc 1 314 13 is_stmt 0 view .LVU357
+ 1259 009e FFF7FEFF 		bl	ymodem_recv_cancel
+ 1260              	.LVL120:
+ 315:THREADX_API/api_ymodem.c ****         }
+ 1261              		.loc 1 315 13 is_stmt 1 view .LVU358
+ 315:THREADX_API/api_ymodem.c ****         }
+ 1262              		.loc 1 315 20 is_stmt 0 view .LVU359
+ 1263 00a2 F1E7     		b	.L86
+ 1264              	.LVL121:
+ 1265              	.L92:
+ 323:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_C);
+ 1266              		.loc 1 323 9 is_stmt 1 view .LVU360
+ 323:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_C);
+ 1267              		.loc 1 323 14 is_stmt 0 view .LVU361
+ 1268 00a4 94F81135 		ldrb	r3, [r4, #1297]	@ zero_extendqisi2
+ 323:THREADX_API/api_ymodem.c ****             ymodem_send_byte(y, YMODEM_C);
+ 1269              		.loc 1 323 12 view .LVU362
+ 1270 00a8 33B3     		cbz	r3, .L99
+ 1271              	.LVL122:
+ 1272              	.L88:
+ 301:THREADX_API/api_ymodem.c ****         if (tx_time_get() - timeout > API_YMODEM_RX_TIMEOUT) {
+ 1273              		.loc 1 301 12 is_stmt 1 view .LVU363
+ 301:THREADX_API/api_ymodem.c ****         if (tx_time_get() - timeout > API_YMODEM_RX_TIMEOUT) {
+ 1274              		.loc 1 301 14 is_stmt 0 view .LVU364
+ 1275 00aa 94F81935 		ldrb	r3, [r4, #1305]	@ zero_extendqisi2
+ 301:THREADX_API/api_ymodem.c ****         if (tx_time_get() - timeout > API_YMODEM_RX_TIMEOUT) {
+ 1276              		.loc 1 301 12 view .LVU365
+ 1277 00ae 5BBB     		cbnz	r3, .L100
+ 302:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
+ 1278              		.loc 1 302 9 is_stmt 1 view .LVU366
+ 302:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
+ 1279              		.loc 1 302 13 is_stmt 0 view .LVU367
+ 1280 00b0 FFF7FEFF 		bl	_tx_time_get
+ 1281              	.LVL123:
+ 302:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
+ 1282              		.loc 1 302 27 discriminator 1 view .LVU368
+ 1283 00b4 801B     		subs	r0, r0, r6
+ 1284 00b6 67EB4703 		sbc	r3, r7, r7, lsl #1
+ 302:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
+ 1285              		.loc 1 302 12 discriminator 1 view .LVU369
+ 1286 00ba 42F21172 		movw	r2, #10001
+ 1287 00be 9042     		cmp	r0, r2
+ 1288 00c0 73F10003 		sbcs	r3, r3, #0
+ 1289 00c4 DBDA     		bge	.L101
  307:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
- 1284              		.loc 1 307 9 is_stmt 1 view .LVU367
+ 1290              		.loc 1 307 9 is_stmt 1 view .LVU370
  307:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
- 1285              		.loc 1 307 12 is_stmt 0 view .LVU368
- 1286 00dc 051E     		subs	r5, r0, #0
- 1287 00de DDDB     		blt	.L102
- 312:THREADX_API/api_ymodem.c ****             timeout = tx_time_get();
- 1288              		.loc 1 312 9 is_stmt 1 view .LVU369
- 312:THREADX_API/api_ymodem.c ****             timeout = tx_time_get();
- 1289              		.loc 1 312 12 is_stmt 0 view .LVU370
- 1290 00e0 002D     		cmp	r5, #0
- 1291 00e2 DFDD     		ble	.L91
- 313:THREADX_API/api_ymodem.c ****             ymodem_recv_parser(y, rx_buf, ret);
- 1292              		.loc 1 313 13 is_stmt 1 view .LVU371
- 313:THREADX_API/api_ymodem.c ****             ymodem_recv_parser(y, rx_buf, ret);
- 1293              		.loc 1 313 23 is_stmt 0 view .LVU372
- 1294 00e4 FFF7FEFF 		bl	_tx_time_get
- 1295              	.LVL121:
- 313:THREADX_API/api_ymodem.c ****             ymodem_recv_parser(y, rx_buf, ret);
- 1296              		.loc 1 313 21 discriminator 1 view .LVU373
- 1297 00e8 0646     		mov	r6, r0
- 1298              	.LVL122:
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 32
+ 1291              		.loc 1 307 14 is_stmt 0 view .LVU371
+ 1292 00c6 B4F81435 		ldrh	r3, [r4, #1300]
+ 307:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
+ 1293              		.loc 1 307 12 view .LVU372
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 32
 
 
- 313:THREADX_API/api_ymodem.c ****             ymodem_recv_parser(y, rx_buf, ret);
- 1299              		.loc 1 313 21 discriminator 1 view .LVU374
- 1300 00ea 0027     		movs	r7, #0
- 1301              	.LVL123:
- 314:THREADX_API/api_ymodem.c ****         }
- 1302              		.loc 1 314 13 is_stmt 1 view .LVU375
- 1303 00ec 2A46     		mov	r2, r5
- 1304 00ee 6946     		mov	r1, sp
- 1305 00f0 2046     		mov	r0, r4
- 1306              	.LVL124:
- 314:THREADX_API/api_ymodem.c ****         }
- 1307              		.loc 1 314 13 is_stmt 0 view .LVU376
- 1308 00f2 FFF7FEFF 		bl	ymodem_recv_parser
- 1309              	.LVL125:
- 1310 00f6 D5E7     		b	.L91
- 1311              	.LVL126:
- 1312              	.L98:
- 318:THREADX_API/api_ymodem.c ****             tx_thread_sleep(100);
- 1313              		.loc 1 318 13 is_stmt 1 view .LVU377
- 1314 00f8 4321     		movs	r1, #67
- 1315 00fa 2046     		mov	r0, r4
- 1316 00fc FFF7FEFF 		bl	ymodem_send_byte
- 1317              	.LVL127:
- 319:THREADX_API/api_ymodem.c ****         }
- 1318              		.loc 1 319 13 view .LVU378
- 1319 0100 6420     		movs	r0, #100
- 1320 0102 FFF7FEFF 		bl	_tx_thread_sleep
- 1321              	.LVL128:
- 1322 0106 D0E7     		b	.L87
- 1323              	.LVL129:
- 1324              	.L99:
- 323:THREADX_API/api_ymodem.c ****         return y->err;
- 1325              		.loc 1 323 5 view .LVU379
- 323:THREADX_API/api_ymodem.c ****         return y->err;
- 1326              		.loc 1 323 10 is_stmt 0 view .LVU380
- 1327 0108 D4F82055 		ldr	r5, [r4, #1312]
- 323:THREADX_API/api_ymodem.c ****         return y->err;
- 1328              		.loc 1 323 8 view .LVU381
- 1329 010c 002D     		cmp	r5, #0
- 1330 010e BBDB     		blt	.L85
- 327:THREADX_API/api_ymodem.c ****         return y->file_size;
- 1331              		.loc 1 327 5 is_stmt 1 view .LVU382
- 327:THREADX_API/api_ymodem.c ****         return y->file_size;
- 1332              		.loc 1 327 10 is_stmt 0 view .LVU383
- 1333 0110 D4F80451 		ldr	r5, [r4, #260]
- 327:THREADX_API/api_ymodem.c ****         return y->file_size;
- 1334              		.loc 1 327 26 view .LVU384
- 1335 0114 D4F80C35 		ldr	r3, [r4, #1292]
- 327:THREADX_API/api_ymodem.c ****         return y->file_size;
- 1336              		.loc 1 327 8 view .LVU385
- 1337 0118 9D42     		cmp	r5, r3
- 1338 011a B5D9     		bls	.L85
- 331:THREADX_API/api_ymodem.c **** }
- 1339              		.loc 1 331 12 view .LVU386
- 1340 011c 6FF04C05 		mvn	r5, #76
- 1341 0120 B2E7     		b	.L85
- 1342              	.LVL130:
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 33
+ 1294 00ca 642B     		cmp	r3, #100
+ 1295 00cc E0D8     		bhi	.L102
+ 312:THREADX_API/api_ymodem.c ****         if (ret < 0) {
+ 1296              		.loc 1 312 9 is_stmt 1 view .LVU373
+ 312:THREADX_API/api_ymodem.c ****         if (ret < 0) {
+ 1297              		.loc 1 312 16 is_stmt 0 view .LVU374
+ 1298 00ce D4F82435 		ldr	r3, [r4, #1316]
+ 312:THREADX_API/api_ymodem.c ****         if (ret < 0) {
+ 1299              		.loc 1 312 15 view .LVU375
+ 1300 00d2 40F20542 		movw	r2, #1029
+ 1301 00d6 6946     		mov	r1, sp
+ 1302 00d8 2046     		mov	r0, r4
+ 1303 00da 9847     		blx	r3
+ 1304              	.LVL124:
+ 313:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
+ 1305              		.loc 1 313 9 is_stmt 1 view .LVU376
+ 313:THREADX_API/api_ymodem.c ****             ymodem_recv_cancel(y);
+ 1306              		.loc 1 313 12 is_stmt 0 view .LVU377
+ 1307 00dc 051E     		subs	r5, r0, #0
+ 1308 00de DDDB     		blt	.L103
+ 318:THREADX_API/api_ymodem.c ****             timeout = tx_time_get();
+ 1309              		.loc 1 318 9 is_stmt 1 view .LVU378
+ 318:THREADX_API/api_ymodem.c ****             timeout = tx_time_get();
+ 1310              		.loc 1 318 12 is_stmt 0 view .LVU379
+ 1311 00e0 002D     		cmp	r5, #0
+ 1312 00e2 DFDD     		ble	.L92
+ 319:THREADX_API/api_ymodem.c ****             ymodem_recv_parser(y, rx_buf, ret);
+ 1313              		.loc 1 319 13 is_stmt 1 view .LVU380
+ 319:THREADX_API/api_ymodem.c ****             ymodem_recv_parser(y, rx_buf, ret);
+ 1314              		.loc 1 319 23 is_stmt 0 view .LVU381
+ 1315 00e4 FFF7FEFF 		bl	_tx_time_get
+ 1316              	.LVL125:
+ 319:THREADX_API/api_ymodem.c ****             ymodem_recv_parser(y, rx_buf, ret);
+ 1317              		.loc 1 319 21 discriminator 1 view .LVU382
+ 1318 00e8 0646     		mov	r6, r0
+ 1319              	.LVL126:
+ 319:THREADX_API/api_ymodem.c ****             ymodem_recv_parser(y, rx_buf, ret);
+ 1320              		.loc 1 319 21 discriminator 1 view .LVU383
+ 1321 00ea 0027     		movs	r7, #0
+ 1322              	.LVL127:
+ 320:THREADX_API/api_ymodem.c ****         }
+ 1323              		.loc 1 320 13 is_stmt 1 view .LVU384
+ 1324 00ec 2A46     		mov	r2, r5
+ 1325 00ee 6946     		mov	r1, sp
+ 1326 00f0 2046     		mov	r0, r4
+ 1327              	.LVL128:
+ 320:THREADX_API/api_ymodem.c ****         }
+ 1328              		.loc 1 320 13 is_stmt 0 view .LVU385
+ 1329 00f2 FFF7FEFF 		bl	ymodem_recv_parser
+ 1330              	.LVL129:
+ 1331 00f6 D5E7     		b	.L92
+ 1332              	.LVL130:
+ 1333              	.L99:
+ 324:THREADX_API/api_ymodem.c ****             tx_thread_sleep(100);
+ 1334              		.loc 1 324 13 is_stmt 1 view .LVU386
+ 1335 00f8 4321     		movs	r1, #67
+ 1336 00fa 2046     		mov	r0, r4
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 33
 
 
- 1343              	.L94:
- 287:THREADX_API/api_ymodem.c ****     }
- 1344              		.loc 1 287 16 view .LVU387
- 1345 0122 6FF01505 		mvn	r5, #21
- 1346              	.LVL131:
- 287:THREADX_API/api_ymodem.c ****     }
- 1347              		.loc 1 287 16 view .LVU388
- 1348 0126 AFE7     		b	.L85
- 1349              	.LVL132:
- 1350              	.L95:
- 287:THREADX_API/api_ymodem.c ****     }
- 1351              		.loc 1 287 16 view .LVU389
- 1352 0128 6FF01505 		mvn	r5, #21
- 1353              	.LVL133:
- 287:THREADX_API/api_ymodem.c ****     }
- 1354              		.loc 1 287 16 view .LVU390
- 1355 012c ACE7     		b	.L85
- 1356              		.cfi_endproc
- 1357              	.LFE26:
- 1359              		.section	.text.ymodem_get_file_name,"ax",%progbits
- 1360              		.align	1
- 1361              		.global	ymodem_get_file_name
- 1362              		.syntax unified
- 1363              		.thumb
- 1364              		.thumb_func
- 1366              	ymodem_get_file_name:
- 1367              	.LVL134:
- 1368              	.LFB27:
- 333:THREADX_API/api_ymodem.c **** 
- 334:THREADX_API/api_ymodem.c **** char *ymodem_get_file_name(ymodem_t *y)
- 335:THREADX_API/api_ymodem.c **** {
- 1369              		.loc 1 335 1 is_stmt 1 view -0
- 1370              		.cfi_startproc
- 1371              		@ args = 0, pretend = 0, frame = 0
- 1372              		@ frame_needed = 0, uses_anonymous_args = 0
- 1373              		@ link register save eliminated.
- 336:THREADX_API/api_ymodem.c ****     return y->file_name;
- 1374              		.loc 1 336 5 view .LVU392
+ 1337 00fc FFF7FEFF 		bl	ymodem_send_byte
+ 1338              	.LVL131:
+ 325:THREADX_API/api_ymodem.c ****         }
+ 1339              		.loc 1 325 13 view .LVU387
+ 1340 0100 6420     		movs	r0, #100
+ 1341 0102 FFF7FEFF 		bl	_tx_thread_sleep
+ 1342              	.LVL132:
+ 1343 0106 D0E7     		b	.L88
+ 1344              	.LVL133:
+ 1345              	.L100:
+ 329:THREADX_API/api_ymodem.c ****         return y->err;
+ 1346              		.loc 1 329 5 view .LVU388
+ 329:THREADX_API/api_ymodem.c ****         return y->err;
+ 1347              		.loc 1 329 10 is_stmt 0 view .LVU389
+ 1348 0108 D4F82055 		ldr	r5, [r4, #1312]
+ 329:THREADX_API/api_ymodem.c ****         return y->err;
+ 1349              		.loc 1 329 8 view .LVU390
+ 1350 010c 002D     		cmp	r5, #0
+ 1351 010e BBDB     		blt	.L86
+ 333:THREADX_API/api_ymodem.c ****         return y->file_size;
+ 1352              		.loc 1 333 5 is_stmt 1 view .LVU391
+ 333:THREADX_API/api_ymodem.c ****         return y->file_size;
+ 1353              		.loc 1 333 10 is_stmt 0 view .LVU392
+ 1354 0110 D4F80451 		ldr	r5, [r4, #260]
+ 333:THREADX_API/api_ymodem.c ****         return y->file_size;
+ 1355              		.loc 1 333 26 view .LVU393
+ 1356 0114 D4F80C35 		ldr	r3, [r4, #1292]
+ 333:THREADX_API/api_ymodem.c ****         return y->file_size;
+ 1357              		.loc 1 333 8 view .LVU394
+ 1358 0118 9D42     		cmp	r5, r3
+ 1359 011a B5D9     		bls	.L86
  337:THREADX_API/api_ymodem.c **** }
- 1375              		.loc 1 337 1 is_stmt 0 view .LVU393
- 1376 0000 7047     		bx	lr
+ 1360              		.loc 1 337 12 view .LVU395
+ 1361 011c 6FF04C05 		mvn	r5, #76
+ 1362 0120 B2E7     		b	.L86
+ 1363              	.LVL134:
+ 1364              	.L95:
+ 293:THREADX_API/api_ymodem.c ****     }
+ 1365              		.loc 1 293 16 view .LVU396
+ 1366 0122 6FF01505 		mvn	r5, #21
+ 1367              	.LVL135:
+ 293:THREADX_API/api_ymodem.c ****     }
+ 1368              		.loc 1 293 16 view .LVU397
+ 1369 0126 AFE7     		b	.L86
+ 1370              	.LVL136:
+ 1371              	.L96:
+ 293:THREADX_API/api_ymodem.c ****     }
+ 1372              		.loc 1 293 16 view .LVU398
+ 1373 0128 6FF01505 		mvn	r5, #21
+ 1374              	.LVL137:
+ 293:THREADX_API/api_ymodem.c ****     }
+ 1375              		.loc 1 293 16 view .LVU399
+ 1376 012c ACE7     		b	.L86
  1377              		.cfi_endproc
- 1378              	.LFE27:
- 1380              		.section	.text.ymodem_get_file_size,"ax",%progbits
+ 1378              	.LFE26:
+ 1380              		.section	.text.ymodem_get_file_name,"ax",%progbits
  1381              		.align	1
- 1382              		.global	ymodem_get_file_size
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 34
+
+
+ 1382              		.global	ymodem_get_file_name
  1383              		.syntax unified
  1384              		.thumb
  1385              		.thumb_func
- 1387              	ymodem_get_file_size:
- 1388              	.LVL135:
- 1389              	.LFB28:
- 338:THREADX_API/api_ymodem.c **** 
- 339:THREADX_API/api_ymodem.c **** size_t ymodem_get_file_size(ymodem_t *y)
- 340:THREADX_API/api_ymodem.c **** {
- 1390              		.loc 1 340 1 is_stmt 1 view -0
+ 1387              	ymodem_get_file_name:
+ 1388              	.LVL138:
+ 1389              	.LFB27:
+ 339:THREADX_API/api_ymodem.c **** 
+ 340:THREADX_API/api_ymodem.c **** char *ymodem_get_file_name(ymodem_t *y)
+ 341:THREADX_API/api_ymodem.c **** {
+ 1390              		.loc 1 341 1 is_stmt 1 view -0
  1391              		.cfi_startproc
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 34
-
-
  1392              		@ args = 0, pretend = 0, frame = 0
  1393              		@ frame_needed = 0, uses_anonymous_args = 0
  1394              		@ link register save eliminated.
- 341:THREADX_API/api_ymodem.c ****     return y->file_size;
- 1395              		.loc 1 341 5 view .LVU395
- 342:THREADX_API/api_ymodem.c **** }
- 1396              		.loc 1 342 1 is_stmt 0 view .LVU396
- 1397 0000 D0F80401 		ldr	r0, [r0, #260]
- 1398              	.LVL136:
- 1399              		.loc 1 342 1 view .LVU397
- 1400 0004 7047     		bx	lr
- 1401              		.cfi_endproc
- 1402              	.LFE28:
- 1404              		.text
- 1405              	.Letext0:
- 1406              		.file 2 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/inc
- 1407              		.file 3 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
- 1408              		.file 4 "Middlewares/ST/threadx/ports/cortex_m7/gnu/inc/tx_port.h"
- 1409              		.file 5 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
- 1410              		.file 6 "THREADX_API/api_ymodem.h"
- 1411              		.file 7 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
- 1412              		.file 8 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
- 1413              		.file 9 "Middlewares/ST/threadx/common/inc/tx_api.h"
- 1414              		.file 10 "<built-in>"
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s 			page 35
+ 342:THREADX_API/api_ymodem.c ****     return y->file_name;
+ 1395              		.loc 1 342 5 view .LVU401
+ 343:THREADX_API/api_ymodem.c **** }
+ 1396              		.loc 1 343 1 is_stmt 0 view .LVU402
+ 1397 0000 7047     		bx	lr
+ 1398              		.cfi_endproc
+ 1399              	.LFE27:
+ 1401              		.section	.text.ymodem_get_file_size,"ax",%progbits
+ 1402              		.align	1
+ 1403              		.global	ymodem_get_file_size
+ 1404              		.syntax unified
+ 1405              		.thumb
+ 1406              		.thumb_func
+ 1408              	ymodem_get_file_size:
+ 1409              	.LVL139:
+ 1410              	.LFB28:
+ 344:THREADX_API/api_ymodem.c **** 
+ 345:THREADX_API/api_ymodem.c **** size_t ymodem_get_file_size(ymodem_t *y)
+ 346:THREADX_API/api_ymodem.c **** {
+ 1411              		.loc 1 346 1 is_stmt 1 view -0
+ 1412              		.cfi_startproc
+ 1413              		@ args = 0, pretend = 0, frame = 0
+ 1414              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1415              		@ link register save eliminated.
+ 347:THREADX_API/api_ymodem.c ****     return y->file_size;
+ 1416              		.loc 1 347 5 view .LVU404
+ 348:THREADX_API/api_ymodem.c **** }
+ 1417              		.loc 1 348 1 is_stmt 0 view .LVU405
+ 1418 0000 D0F80401 		ldr	r0, [r0, #260]
+ 1419              	.LVL140:
+ 1420              		.loc 1 348 1 view .LVU406
+ 1421 0004 7047     		bx	lr
+ 1422              		.cfi_endproc
+ 1423              	.LFE28:
+ 1425              		.text
+ 1426              	.Letext0:
+ 1427              		.file 2 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/inc
+ 1428              		.file 3 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
+ 1429              		.file 4 "Middlewares/ST/threadx/ports/cortex_m7/gnu/inc/tx_port.h"
+ 1430              		.file 5 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
+ 1431              		.file 6 "THREADX_API/api_ymodem.h"
+ 1432              		.file 7 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 35
+
+
+ 1433              		.file 8 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
+ 1434              		.file 9 "Middlewares/ST/threadx/common/inc/tx_api.h"
+ 1435              		.file 10 "<built-in>"
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s 			page 36
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 api_ymodem.c
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:20     .text.ymodem_crc16:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:25     .text.ymodem_crc16:00000000 ymodem_crc16
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:89     .text.ymodem_crc16_buf:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:94     .text.ymodem_crc16_buf:00000000 ymodem_crc16_buf
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:159    .text.ymodem_send_byte:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:164    .text.ymodem_send_byte:00000000 ymodem_send_byte
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:208    .text.ymodem_recv_clear:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:213    .text.ymodem_recv_clear:00000000 ymodem_recv_clear
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:244    .text.ymodem_recv_cancel:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:249    .text.ymodem_recv_cancel:00000000 ymodem_recv_cancel
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:283    .text.ymodem_recv_nack:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:288    .text.ymodem_recv_nack:00000000 ymodem_recv_nack
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:329    .text.ymodem_recv_data:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:334    .text.ymodem_recv_data:00000000 ymodem_recv_data
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:384    .text.ymodem_recv_seq:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:389    .text.ymodem_recv_seq:00000000 ymodem_recv_seq
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:444    .text.ymodem_recv_nseq:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:449    .text.ymodem_recv_nseq:00000000 ymodem_recv_nseq
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:493    .text.ymodem_recv_crc_high:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:498    .text.ymodem_recv_crc_high:00000000 ymodem_recv_crc_high
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:522    .rodata.ymodem_recv_file_info.str1.4:00000000 $d
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:526    .text.ymodem_recv_file_info:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:531    .text.ymodem_recv_file_info:00000000 ymodem_recv_file_info
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:592    .text.ymodem_recv_file_info:00000038 $d
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:597    .text.ymodem_recv_process:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:602    .text.ymodem_recv_process:00000000 ymodem_recv_process
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:786    .text.ymodem_recv_header:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:791    .text.ymodem_recv_header:00000000 ymodem_recv_header
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:812    .text.ymodem_recv_header:0000000c $d
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:885    .text.ymodem_recv_crc_low:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:890    .text.ymodem_recv_crc_low:00000000 ymodem_recv_crc_low
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:967    .text.ymodem_recv_parser:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:972    .text.ymodem_recv_parser:00000000 ymodem_recv_parser
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:1025   .text.ymodem_recv_parser:00000028 $d
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:1031   .text.ymodem_recv_parser:00000040 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:1080   .text.ymodem_recv_start:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:1086   .text.ymodem_recv_start:00000000 ymodem_recv_start
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:1360   .text.ymodem_get_file_name:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:1366   .text.ymodem_get_file_name:00000000 ymodem_get_file_name
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:1381   .text.ymodem_get_file_size:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:1387   .text.ymodem_get_file_size:00000000 ymodem_get_file_size
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:839    .text.ymodem_recv_header:00000027 $d
-C:\Users\ADMINI~1\AppData\Local\Temp\ccTD8H8V.s:839    .text.ymodem_recv_header:00000028 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:20     .text.ymodem_crc16:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:25     .text.ymodem_crc16:00000000 ymodem_crc16
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:89     .text.ymodem_crc16_buf:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:94     .text.ymodem_crc16_buf:00000000 ymodem_crc16_buf
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:159    .text.ymodem_send_byte:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:164    .text.ymodem_send_byte:00000000 ymodem_send_byte
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:208    .text.ymodem_recv_clear:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:213    .text.ymodem_recv_clear:00000000 ymodem_recv_clear
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:244    .text.ymodem_recv_cancel:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:249    .text.ymodem_recv_cancel:00000000 ymodem_recv_cancel
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:283    .text.ymodem_recv_nack:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:288    .text.ymodem_recv_nack:00000000 ymodem_recv_nack
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:329    .text.ymodem_recv_data:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:334    .text.ymodem_recv_data:00000000 ymodem_recv_data
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:384    .text.ymodem_recv_seq:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:389    .text.ymodem_recv_seq:00000000 ymodem_recv_seq
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:444    .text.ymodem_recv_nseq:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:449    .text.ymodem_recv_nseq:00000000 ymodem_recv_nseq
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:493    .text.ymodem_recv_crc_high:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:498    .text.ymodem_recv_crc_high:00000000 ymodem_recv_crc_high
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:522    .rodata.ymodem_recv_file_info.str1.4:00000000 $d
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:526    .text.ymodem_recv_file_info:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:531    .text.ymodem_recv_file_info:00000000 ymodem_recv_file_info
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:592    .text.ymodem_recv_file_info:00000038 $d
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:597    .text.ymodem_recv_process:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:602    .text.ymodem_recv_process:00000000 ymodem_recv_process
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:807    .text.ymodem_recv_header:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:812    .text.ymodem_recv_header:00000000 ymodem_recv_header
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:833    .text.ymodem_recv_header:0000000c $d
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:906    .text.ymodem_recv_crc_low:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:911    .text.ymodem_recv_crc_low:00000000 ymodem_recv_crc_low
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:988    .text.ymodem_recv_parser:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:993    .text.ymodem_recv_parser:00000000 ymodem_recv_parser
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:1046   .text.ymodem_recv_parser:00000028 $d
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:1052   .text.ymodem_recv_parser:00000040 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:1101   .text.ymodem_recv_start:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:1107   .text.ymodem_recv_start:00000000 ymodem_recv_start
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:1381   .text.ymodem_get_file_name:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:1387   .text.ymodem_get_file_name:00000000 ymodem_get_file_name
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:1402   .text.ymodem_get_file_size:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:1408   .text.ymodem_get_file_size:00000000 ymodem_get_file_size
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:860    .text.ymodem_recv_header:00000027 $d
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccVuaxCr.s:860    .text.ymodem_recv_header:00000028 $t
 
 UNDEFINED SYMBOLS
 strlen

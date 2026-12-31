@@ -29,7 +29,10 @@ build/Debug/api_start.o: THREADX_API/api_start.c THREADX_API/api_start.h \
  Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_tim_ex.h \
  Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_uart.h \
  Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_uart_ex.h \
- THREADX_API_COMMON/api_config.h
+ THREADX_API_COMMON/api_config.h THREADX_API_COMMON/api_util.h \
+ Middlewares/ST/threadx/common/inc/tx_api.h \
+ Middlewares/ST/threadx/ports/cortex_m7/gnu/inc/tx_port.h \
+ Core/Inc/tx_user.h THREADX_API/api_start.h
 THREADX_API/api_start.h:
 Core/Inc/main.h:
 Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal.h:
@@ -66,3 +69,8 @@ Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_tim_ex.h:
 Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_uart.h:
 Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_uart_ex.h:
 THREADX_API_COMMON/api_config.h:
+THREADX_API_COMMON/api_util.h:
+Middlewares/ST/threadx/common/inc/tx_api.h:
+Middlewares/ST/threadx/ports/cortex_m7/gnu/inc/tx_port.h:
+Core/Inc/tx_user.h:
+THREADX_API/api_start.h:

@@ -1,4 +1,4 @@
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s 			page 1
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccdgjqmW.s 			page 1
 
 
    1              		.cpu cortex-m7
@@ -26,14 +26,14 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s 			page 1
   23              		.thumb
   24              		.thumb_func
   26              	uart1_init:
-  27              	.LFB158:
+  27              	.LFB159:
    1:THREADX_APP/app_start.c **** #include "app_start.h"
    2:THREADX_APP/app_start.c **** #include "api_uart.h"
    3:THREADX_APP/app_start.c **** 
    4:THREADX_APP/app_start.c **** uart_handle_t uart1_handle = {
    5:THREADX_APP/app_start.c ****     0,
    6:THREADX_APP/app_start.c **** };
-   7:THREADX_APP/app_start.c **** UART_STM32_DEFINE(stm32_uart1, &huart1, 64, API_SRAM1_SECTION);
+   7:THREADX_APP/app_start.c **** UART_STM32_DEFINE(stm32_uart1, &huart1, 4096, API_SRAM1_SECTION_BSS);
    8:THREADX_APP/app_start.c **** 
    9:THREADX_APP/app_start.c **** void uart1_init()
   10:THREADX_APP/app_start.c **** {
@@ -58,7 +58,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s 			page 1
   44              		.loc 1 12 5 view .LVU2
   45 000e 2046     		mov	r0, r4
   46 0010 FFF7FEFF 		bl	uart_set_console
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s 			page 2
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccdgjqmW.s 			page 2
 
 
   47              	.LVL1:
@@ -72,304 +72,79 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s 			page 1
   54 001c 00000000 		.word	stm32_uart1
   55 0020 00000000 		.word	uart_stm32_dma_ops
   56              		.cfi_endproc
-  57              	.LFE158:
-  59              		.section	.rodata.after_start.str1.4,"aMS",%progbits,1
-  60              		.align	2
-  61              	.LC0:
-  62 0000 25730D0A 		.ascii	"%s\015\012\000"
-  62      00
-  63              		.section	.text.after_start,"ax",%progbits
-  64              		.align	1
-  65              		.global	after_start
-  66              		.syntax unified
-  67              		.thumb
-  68              		.thumb_func
-  70              	after_start:
-  71              	.LFB159:
-  14:THREADX_APP/app_start.c **** INIT_LV0_REIGSTER(uart1_init);
-  15:THREADX_APP/app_start.c **** 
-  16:THREADX_APP/app_start.c **** void after_start()
-  17:THREADX_APP/app_start.c **** {
-  72              		.loc 1 17 1 is_stmt 1 view -0
-  73              		.cfi_startproc
-  74              		@ args = 0, pretend = 0, frame = 256
-  75              		@ frame_needed = 0, uses_anonymous_args = 0
-  76 0000 10B5     		push	{r4, lr}
-  77              	.LCFI1:
-  78              		.cfi_def_cfa_offset 8
-  79              		.cfi_offset 4, -8
-  80              		.cfi_offset 14, -4
-  81 0002 C0B0     		sub	sp, sp, #256
-  82              	.LCFI2:
-  83              		.cfi_def_cfa_offset 264
-  18:THREADX_APP/app_start.c ****     uint8_t buf[256] = {
-  84              		.loc 1 18 5 view .LVU5
-  85              		.loc 1 18 13 is_stmt 0 view .LVU6
-  86 0004 4FF48072 		mov	r2, #256
-  87 0008 0021     		movs	r1, #0
-  88 000a 6846     		mov	r0, sp
-  89 000c FFF7FEFF 		bl	memset
-  90              	.LVL2:
-  19:THREADX_APP/app_start.c ****         0,
-  20:THREADX_APP/app_start.c ****     };
-  21:THREADX_APP/app_start.c ****     int ret = 0;
-  91              		.loc 1 21 5 is_stmt 1 view .LVU7
-  92              		.loc 1 21 5 is_stmt 0 view .LVU8
-  93 0010 07E0     		b	.L9
-  94              	.LVL3:
-  95              	.L8:
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s 			page 3
+  57              	.LFE159:
+  59              		.global	uart1_init_init_lv0
+  60              		.section	init_lv0,"a"
+  61              		.align	2
+  64              	uart1_init_init_lv0:
+  65 0000 00000000 		.word	uart1_init
+  66              		.global	stm32_uart1
+  67              		.section	.data.stm32_uart1,"aw"
+  68              		.align	2
+  71              	stm32_uart1:
+  72 0000 00000000 		.space	4
+  73 0004 00000000 		.word	huart1
+  74 0008 00000000 		.word	stm32_uart1_buf
+  75 000c 00100000 		.word	4096
+  76 0010 00000000 		.space	56
+  76      00000000 
+  76      00000000 
+  76      00000000 
+  76      00000000 
+  77              		.global	stm32_uart1_buf
+  78              		.section	.sram1_bss,"aw"
+  79              		.align	2
+  82              	stm32_uart1_buf:
+  83 0000 00000000 		.space	4096
+  83      00000000 
+  83      00000000 
+  83      00000000 
+  83      00000000 
+  84              		.global	uart1_handle
+  85              		.section	.bss.uart1_handle,"aw",%nobits
+  86              		.align	2
+  89              	uart1_handle:
+  90 0000 00000000 		.space	76
+  90      00000000 
+  90      00000000 
+  90      00000000 
+  90      00000000 
+  91              		.text
+  92              	.Letext0:
+  93              		.file 2 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
+  94              		.file 3 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
+  95              		.file 4 "Drivers/CMSIS/Device/ST/STM32H7xx/Include/stm32h743xx.h"
+  96              		.file 5 "Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_def.h"
+  97              		.file 6 "Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_dma.h"
+  98              		.file 7 "Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_uart.h"
+  99              		.file 8 "Middlewares/ST/threadx/ports/cortex_m7/gnu/inc/tx_port.h"
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccdgjqmW.s 			page 3
 
 
-  96              	.LBB2:
-  22:THREADX_APP/app_start.c **** 
-  23:THREADX_APP/app_start.c ****     while (1) {
-  24:THREADX_APP/app_start.c ****         ret = uart_receive(&uart1_handle, buf, sizeof(buf));
-  25:THREADX_APP/app_start.c ****         if (ret < 0) {
-  26:THREADX_APP/app_start.c ****             return;
-  27:THREADX_APP/app_start.c ****         }
-  28:THREADX_APP/app_start.c **** 
-  29:THREADX_APP/app_start.c ****         if (ret > 0) {
-  30:THREADX_APP/app_start.c ****             printk("%s\r\n", buf);
-  97              		.loc 1 30 13 is_stmt 1 discriminator 5 view .LVU9
-  98              	.LBE2:
-  31:THREADX_APP/app_start.c ****             memset(buf, 0, ret);
-  99              		.loc 1 31 13 view .LVU10
- 100 0012 2246     		mov	r2, r4
- 101 0014 0021     		movs	r1, #0
- 102 0016 6846     		mov	r0, sp
- 103 0018 FFF7FEFF 		bl	memset
- 104              	.LVL4:
- 105              	.L7:
-  32:THREADX_APP/app_start.c ****         }
-  33:THREADX_APP/app_start.c ****         tx_thread_sleep(1);
- 106              		.loc 1 33 9 view .LVU11
- 107 001c 0120     		movs	r0, #1
- 108 001e FFF7FEFF 		bl	_tx_thread_sleep
- 109              	.LVL5:
-  23:THREADX_APP/app_start.c ****         ret = uart_receive(&uart1_handle, buf, sizeof(buf));
- 110              		.loc 1 23 11 view .LVU12
- 111              	.L9:
-  23:THREADX_APP/app_start.c ****         ret = uart_receive(&uart1_handle, buf, sizeof(buf));
- 112              		.loc 1 23 5 view .LVU13
-  24:THREADX_APP/app_start.c ****         if (ret < 0) {
- 113              		.loc 1 24 9 view .LVU14
-  24:THREADX_APP/app_start.c ****         if (ret < 0) {
- 114              		.loc 1 24 15 is_stmt 0 view .LVU15
- 115 0022 4FF48072 		mov	r2, #256
- 116 0026 6946     		mov	r1, sp
- 117 0028 0E48     		ldr	r0, .L12
- 118 002a FFF7FEFF 		bl	uart_receive
- 119              	.LVL6:
-  25:THREADX_APP/app_start.c ****             return;
- 120              		.loc 1 25 9 is_stmt 1 view .LVU16
-  25:THREADX_APP/app_start.c ****             return;
- 121              		.loc 1 25 12 is_stmt 0 view .LVU17
- 122 002e 041E     		subs	r4, r0, #0
- 123 0030 15DB     		blt	.L10
-  29:THREADX_APP/app_start.c ****             printk("%s\r\n", buf);
- 124              		.loc 1 29 9 is_stmt 1 view .LVU18
-  29:THREADX_APP/app_start.c ****             printk("%s\r\n", buf);
- 125              		.loc 1 29 12 is_stmt 0 view .LVU19
- 126 0032 F3DD     		ble	.L7
-  30:THREADX_APP/app_start.c ****             memset(buf, 0, ret);
- 127              		.loc 1 30 13 is_stmt 1 view .LVU20
- 128              	.LBB3:
-  30:THREADX_APP/app_start.c ****             memset(buf, 0, ret);
- 129              		.loc 1 30 13 view .LVU21
- 130              	.LVL7:
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s 			page 4
-
-
-  30:THREADX_APP/app_start.c ****             memset(buf, 0, ret);
- 131              		.loc 1 30 13 view .LVU22
- 132 0034 0C4B     		ldr	r3, .L12+4
- 133 0036 1868     		ldr	r0, [r3]
- 134              	.LVL8:
-  30:THREADX_APP/app_start.c ****             memset(buf, 0, ret);
- 135              		.loc 1 30 13 is_stmt 0 view .LVU23
- 136 0038 0028     		cmp	r0, #0
- 137 003a EAD0     		beq	.L8
-  30:THREADX_APP/app_start.c ****             memset(buf, 0, ret);
- 138              		.loc 1 30 13 is_stmt 1 discriminator 1 view .LVU24
- 139 003c 4FF0FF31 		mov	r1, #-1
- 140 0040 1830     		adds	r0, r0, #24
- 141 0042 FFF7FEFF 		bl	_txe_mutex_get
- 142              	.LVL9:
- 143 0046 0028     		cmp	r0, #0
- 144 0048 E3D1     		bne	.L8
-  30:THREADX_APP/app_start.c ****             memset(buf, 0, ret);
- 145              		.loc 1 30 13 discriminator 3 view .LVU25
- 146 004a 6946     		mov	r1, sp
- 147 004c 0748     		ldr	r0, .L12+8
- 148 004e FFF7FEFF 		bl	printf
- 149              	.LVL10:
-  30:THREADX_APP/app_start.c ****             memset(buf, 0, ret);
- 150              		.loc 1 30 13 discriminator 1 view .LVU26
- 151 0052 054B     		ldr	r3, .L12+4
- 152 0054 1868     		ldr	r0, [r3]
- 153 0056 1830     		adds	r0, r0, #24
- 154 0058 FFF7FEFF 		bl	_txe_mutex_put
- 155              	.LVL11:
-  30:THREADX_APP/app_start.c ****             memset(buf, 0, ret);
- 156              		.loc 1 30 13 discriminator 2 view .LVU27
- 157 005c D9E7     		b	.L8
- 158              	.LVL12:
- 159              	.L10:
-  30:THREADX_APP/app_start.c ****             memset(buf, 0, ret);
- 160              		.loc 1 30 13 is_stmt 0 discriminator 2 view .LVU28
- 161              	.LBE3:
-  34:THREADX_APP/app_start.c ****     }
-  35:THREADX_APP/app_start.c **** }
- 162              		.loc 1 35 1 view .LVU29
- 163 005e 40B0     		add	sp, sp, #256
- 164              	.LCFI3:
- 165              		.cfi_def_cfa_offset 8
- 166              		@ sp needed
- 167 0060 10BD     		pop	{r4, pc}
- 168              	.L13:
- 169 0062 00BF     		.align	2
- 170              	.L12:
- 171 0064 00000000 		.word	uart1_handle
- 172 0068 00000000 		.word	console
- 173 006c 00000000 		.word	.LC0
- 174              		.cfi_endproc
- 175              	.LFE159:
- 177              		.section	.text.after_func_register,"ax",%progbits
- 178              		.align	1
- 179              		.global	after_func_register
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s 			page 5
-
-
- 180              		.syntax unified
- 181              		.thumb
- 182              		.thumb_func
- 184              	after_func_register:
- 185              	.LFB160:
-  36:THREADX_APP/app_start.c **** 
-  37:THREADX_APP/app_start.c **** void after_func_register()
-  38:THREADX_APP/app_start.c **** {
- 186              		.loc 1 38 1 is_stmt 1 view -0
- 187              		.cfi_startproc
- 188              		@ args = 0, pretend = 0, frame = 0
- 189              		@ frame_needed = 0, uses_anonymous_args = 0
- 190 0000 08B5     		push	{r3, lr}
- 191              	.LCFI4:
- 192              		.cfi_def_cfa_offset 8
- 193              		.cfi_offset 3, -8
- 194              		.cfi_offset 14, -4
-  39:THREADX_APP/app_start.c ****     start_register_after_work_thread(after_start);
- 195              		.loc 1 39 5 view .LVU31
- 196 0002 0248     		ldr	r0, .L16
- 197 0004 FFF7FEFF 		bl	start_register_after_work_thread
- 198              	.LVL13:
-  40:THREADX_APP/app_start.c **** }
- 199              		.loc 1 40 1 is_stmt 0 view .LVU32
- 200 0008 08BD     		pop	{r3, pc}
- 201              	.L17:
- 202 000a 00BF     		.align	2
- 203              	.L16:
- 204 000c 00000000 		.word	after_start
- 205              		.cfi_endproc
- 206              	.LFE160:
- 208              		.global	after_func_register_init_lv3
- 209              		.section	init_lv3,"a"
- 210              		.align	2
- 213              	after_func_register_init_lv3:
- 214 0000 00000000 		.word	after_func_register
- 215              		.global	uart1_init_init_lv0
- 216              		.section	init_lv0,"a"
- 217              		.align	2
- 220              	uart1_init_init_lv0:
- 221 0000 00000000 		.word	uart1_init
- 222              		.global	stm32_uart1
- 223              		.section	.data.stm32_uart1,"aw"
- 224              		.align	2
- 227              	stm32_uart1:
- 228 0000 00000000 		.space	4
- 229 0004 00000000 		.word	huart1
- 230 0008 00000000 		.word	stm32_uart1_buf
- 231 000c 40000000 		.word	64
- 232 0010 00000000 		.space	56
- 232      00000000 
- 232      00000000 
- 232      00000000 
- 232      00000000 
- 233              		.global	stm32_uart1_buf
- 234              		.section	.sram1,"aw"
- 235              		.align	2
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s 			page 6
-
-
- 238              	stm32_uart1_buf:
- 239 0000 00000000 		.space	64
- 239      00000000 
- 239      00000000 
- 239      00000000 
- 239      00000000 
- 240              		.global	uart1_handle
- 241              		.section	.bss.uart1_handle,"aw",%nobits
- 242              		.align	2
- 245              	uart1_handle:
- 246 0000 00000000 		.space	76
- 246      00000000 
- 246      00000000 
- 246      00000000 
- 246      00000000 
- 247              		.text
- 248              	.Letext0:
- 249              		.file 2 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
- 250              		.file 3 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
- 251              		.file 4 "Drivers/CMSIS/Device/ST/STM32H7xx/Include/stm32h743xx.h"
- 252              		.file 5 "Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_def.h"
- 253              		.file 6 "Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_dma.h"
- 254              		.file 7 "Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_uart.h"
- 255              		.file 8 "THREADX_API/api_ring.h"
- 256              		.file 9 "Middlewares/ST/threadx/ports/cortex_m7/gnu/inc/tx_port.h"
- 257              		.file 10 "Middlewares/ST/threadx/common/inc/tx_api.h"
- 258              		.file 11 "THREADX_API/api_linked_list.h"
- 259              		.file 12 "THREADX_API/api_uart.h"
- 260              		.file 13 "Core/Inc/usart.h"
- 261              		.file 14 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/..
- 262              		.file 15 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/..
- 263              		.file 16 "THREADX_API/api_start.h"
- 264              		.file 17 "<built-in>"
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s 			page 7
+ 100              		.file 9 "Middlewares/ST/threadx/common/inc/tx_api.h"
+ 101              		.file 10 "THREADX_API/api_ring.h"
+ 102              		.file 11 "THREADX_API/api_linked_list.h"
+ 103              		.file 12 "THREADX_API/api_uart.h"
+ 104              		.file 13 "Core/Inc/usart.h"
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccdgjqmW.s 			page 4
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 app_start.c
-C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s:20     .text.uart1_init:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s:26     .text.uart1_init:00000000 uart1_init
-C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s:53     .text.uart1_init:00000018 $d
-C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s:245    .bss.uart1_handle:00000000 uart1_handle
-C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s:227    .data.stm32_uart1:00000000 stm32_uart1
-C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s:60     .rodata.after_start.str1.4:00000000 $d
-C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s:64     .text.after_start:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s:70     .text.after_start:00000000 after_start
-C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s:171    .text.after_start:00000064 $d
-C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s:178    .text.after_func_register:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s:184    .text.after_func_register:00000000 after_func_register
-C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s:204    .text.after_func_register:0000000c $d
-C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s:213    init_lv3:00000000 after_func_register_init_lv3
-C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s:210    init_lv3:00000000 $d
-C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s:220    init_lv0:00000000 uart1_init_init_lv0
-C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s:217    init_lv0:00000000 $d
-C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s:224    .data.stm32_uart1:00000000 $d
-C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s:238    .sram1:00000000 stm32_uart1_buf
-C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s:235    .sram1:00000000 $d
-C:\Users\ADMINI~1\AppData\Local\Temp\ccSAd37g.s:242    .bss.uart1_handle:00000000 $d
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccdgjqmW.s:20     .text.uart1_init:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccdgjqmW.s:26     .text.uart1_init:00000000 uart1_init
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccdgjqmW.s:53     .text.uart1_init:00000018 $d
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccdgjqmW.s:89     .bss.uart1_handle:00000000 uart1_handle
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccdgjqmW.s:71     .data.stm32_uart1:00000000 stm32_uart1
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccdgjqmW.s:64     init_lv0:00000000 uart1_init_init_lv0
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccdgjqmW.s:61     init_lv0:00000000 $d
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccdgjqmW.s:68     .data.stm32_uart1:00000000 $d
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccdgjqmW.s:82     .sram1_bss:00000000 stm32_uart1_buf
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccdgjqmW.s:79     .sram1_bss:00000000 $d
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccdgjqmW.s:86     .bss.uart1_handle:00000000 $d
 
 UNDEFINED SYMBOLS
 uart_init
 uart_set_console
 uart_stm32_dma_ops
-memset
-_tx_thread_sleep
-uart_receive
-_txe_mutex_get
-printf
-_txe_mutex_put
-console
-start_register_after_work_thread
 huart1

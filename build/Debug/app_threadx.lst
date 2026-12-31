@@ -1,4 +1,4 @@
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s 			page 1
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccrOKyDQ.s 			page 1
 
 
    1              		.cpu cortex-m7
@@ -27,7 +27,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s 			page 1
   24              		.thumb_func
   26              	__start:
   27              	.LVL0:
-  28              	.LFB158:
+  28              	.LFB159:
    1:Core/Src/app_threadx.c **** /* USER CODE BEGIN Header */
    2:Core/Src/app_threadx.c **** /**
    3:Core/Src/app_threadx.c ****   ******************************************************************************
@@ -58,7 +58,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s 			page 1
   28:Core/Src/app_threadx.c **** /* Private includes ----------------------------------------------------------*/
   29:Core/Src/app_threadx.c **** /* USER CODE BEGIN Includes */
   30:Core/Src/app_threadx.c **** #include "api_start.h"
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s 			page 2
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccrOKyDQ.s 			page 2
 
 
   31:Core/Src/app_threadx.c **** #include "api_util.h"
@@ -86,7 +86,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s 			page 1
   53:Core/Src/app_threadx.c **** 
   54:Core/Src/app_threadx.c **** /* Private function prototypes -----------------------------------------------*/
   55:Core/Src/app_threadx.c **** /* USER CODE BEGIN PFP */
-  56:Core/Src/app_threadx.c **** __API_THREAD_DEFINE(__start, not_use, 8192, API_SRAM1_SECTION)
+  56:Core/Src/app_threadx.c **** __API_THREAD_DEFINE(__start, not_use, API_START_THREAD_STACK_SIZE, API_SECTION_NONE)
   57:Core/Src/app_threadx.c **** {
   29              		.loc 1 57 1 view -0
   30              		.cfi_startproc
@@ -106,7 +106,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s 			page 1
   42              		.loc 1 59 1 is_stmt 0 view .LVU3
   43 0006 08BD     		pop	{r3, pc}
   44              		.cfi_endproc
-  45              	.LFE158:
+  45              	.LFE159:
   47              		.section	.rodata.App_ThreadX_Init.str1.4,"aMS",%progbits,1
   48              		.align	2
   49              	.LC0:
@@ -118,12 +118,12 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s 			page 1
   54              		.syntax unified
   55              		.thumb
   56              		.thumb_func
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s 			page 3
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccrOKyDQ.s 			page 3
 
 
   58              	App_ThreadX_Init:
   59              	.LVL2:
-  60              	.LFB159:
+  60              	.LFB160:
   60:Core/Src/app_threadx.c **** /* USER CODE END PFP */
   61:Core/Src/app_threadx.c **** 
   62:Core/Src/app_threadx.c **** /**
@@ -164,7 +164,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s 			page 1
   82 0010 1423     		movs	r3, #20
   83 0012 0393     		str	r3, [sp, #12]
   84 0014 0293     		str	r3, [sp, #8]
-  85 0016 4FF40053 		mov	r3, #8192
+  85 0016 4FF48043 		mov	r3, #16384
   86 001a 0193     		str	r3, [sp, #4]
   87 001c 054B     		ldr	r3, .L5
   88 001e 0093     		str	r3, [sp]
@@ -178,7 +178,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s 			page 1
   96              	.LVL5:
   76:Core/Src/app_threadx.c ****   /* USER CODE END App_ThreadX_Init */
   77:Core/Src/app_threadx.c **** 
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s 			page 4
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccrOKyDQ.s 			page 4
 
 
   78:Core/Src/app_threadx.c ****   return ret;
@@ -199,7 +199,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s 			page 1
  110 003c 00000000 		.word	.LC0
  111 0040 00000000 		.word	__start_tcb
  112              		.cfi_endproc
- 113              	.LFE159:
+ 113              	.LFE160:
  115              		.section	.text.MX_ThreadX_Init,"ax",%progbits
  116              		.align	1
  117              		.global	MX_ThreadX_Init
@@ -207,7 +207,7 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s 			page 1
  119              		.thumb
  120              		.thumb_func
  122              	MX_ThreadX_Init:
- 123              	.LFB160:
+ 123              	.LFB161:
   80:Core/Src/app_threadx.c **** 
   81:Core/Src/app_threadx.c ****   /**
   82:Core/Src/app_threadx.c ****   * @brief  Function that implements the kernel's initialization.
@@ -238,18 +238,18 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s 			page 1
   95:Core/Src/app_threadx.c **** 
   96:Core/Src/app_threadx.c ****   /* USER CODE END  Kernel_Start_Error */
   97:Core/Src/app_threadx.c **** }
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s 			page 5
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccrOKyDQ.s 			page 5
 
 
  136              		.loc 1 97 1 is_stmt 0 view .LVU13
  137 0006 08BD     		pop	{r3, pc}
  138              		.cfi_endproc
- 139              	.LFE160:
+ 139              	.LFE161:
  141              		.global	__start_stack
- 142              		.section	.sram1,"aw"
+ 142              		.section	.bss.__start_stack,"aw",%nobits
  143              		.align	2
  146              	__start_stack:
- 147 0000 00000000 		.space	8192
+ 147 0000 00000000 		.space	16384
  147      00000000 
  147      00000000 
  147      00000000 
@@ -270,23 +270,23 @@ ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s 			page 1
  159              		.file 4 "Middlewares/ST/threadx/common/inc/tx_api.h"
  160              		.file 5 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
  161              		.file 6 "THREADX_API/api_start.h"
-ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s 			page 6
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\ccrOKyDQ.s 			page 6
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 app_threadx.c
-C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s:20     .text.__start:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s:26     .text.__start:00000000 __start
-C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s:48     .rodata.App_ThreadX_Init.str1.4:00000000 $d
-C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s:52     .text.App_ThreadX_Init:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s:58     .text.App_ThreadX_Init:00000000 App_ThreadX_Init
-C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s:108    .text.App_ThreadX_Init:00000034 $d
-C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s:146    .sram1:00000000 __start_stack
-C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s:153    .bss.__start_tcb:00000000 __start_tcb
-C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s:116    .text.MX_ThreadX_Init:00000000 $t
-C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s:122    .text.MX_ThreadX_Init:00000000 MX_ThreadX_Init
-C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s:143    .sram1:00000000 $d
-C:\Users\ADMINI~1\AppData\Local\Temp\ccxS0qa4.s:150    .bss.__start_tcb:00000000 $d
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccrOKyDQ.s:20     .text.__start:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccrOKyDQ.s:26     .text.__start:00000000 __start
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccrOKyDQ.s:48     .rodata.App_ThreadX_Init.str1.4:00000000 $d
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccrOKyDQ.s:52     .text.App_ThreadX_Init:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccrOKyDQ.s:58     .text.App_ThreadX_Init:00000000 App_ThreadX_Init
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccrOKyDQ.s:108    .text.App_ThreadX_Init:00000034 $d
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccrOKyDQ.s:146    .bss.__start_stack:00000000 __start_stack
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccrOKyDQ.s:153    .bss.__start_tcb:00000000 __start_tcb
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccrOKyDQ.s:116    .text.MX_ThreadX_Init:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccrOKyDQ.s:122    .text.MX_ThreadX_Init:00000000 MX_ThreadX_Init
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccrOKyDQ.s:143    .bss.__start_stack:00000000 $d
+C:\Users\LEEJUN~1\AppData\Local\Temp\ccrOKyDQ.s:150    .bss.__start_tcb:00000000 $d
 
 UNDEFINED SYMBOLS
 start_kernel

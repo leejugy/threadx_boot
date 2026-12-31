@@ -32,7 +32,8 @@ build/Debug/api_flash.o: THREADX_API/api_flash.c THREADX_API/api_flash.h \
  THREADX_API_COMMON/api_config.h THREADX_API_COMMON/api_util.h \
  Middlewares/ST/threadx/common/inc/tx_api.h \
  Middlewares/ST/threadx/ports/cortex_m7/gnu/inc/tx_port.h \
- Core/Inc/tx_user.h THREADX_API/api_start.h Core/Inc/main.h
+ Core/Inc/tx_user.h THREADX_API/api_start.h Core/Inc/main.h \
+ Drivers/CMSIS/Include/cmsis_gcc.h THREADX_API/api_start.h
 THREADX_API/api_flash.h:
 Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal.h:
 Core/Inc/stm32h7xx_hal_conf.h:
@@ -74,3 +75,5 @@ Middlewares/ST/threadx/ports/cortex_m7/gnu/inc/tx_port.h:
 Core/Inc/tx_user.h:
 THREADX_API/api_start.h:
 Core/Inc/main.h:
+Drivers/CMSIS/Include/cmsis_gcc.h:
+THREADX_API/api_start.h:

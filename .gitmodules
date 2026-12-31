@@ -1,0 +1,3 @@
+[submodule "THREADX_API"]
+	path = THREADX_API
+	url = https://github.com/leejugy/threadx_api

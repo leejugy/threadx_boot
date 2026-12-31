@@ -1,0 +1,438 @@
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\cccWijvA.s 			page 1
+
+
+   1              		.cpu cortex-m7
+   2              		.arch armv7e-m
+   3              		.fpu fpv5-d16
+   4              		.eabi_attribute 28, 1
+   5              		.eabi_attribute 20, 1
+   6              		.eabi_attribute 21, 1
+   7              		.eabi_attribute 23, 3
+   8              		.eabi_attribute 24, 1
+   9              		.eabi_attribute 25, 1
+  10              		.eabi_attribute 26, 1
+  11              		.eabi_attribute 30, 1
+  12              		.eabi_attribute 34, 1
+  13              		.eabi_attribute 18, 4
+  14              		.file	"api_memory.c"
+  15              		.text
+  16              	.Ltext0:
+  17              		.cfi_sections	.debug_frame
+  18              		.file 1 "THREADX_API/api_memory.c"
+  19              		.section	.text.memory_load_init,"ax",%progbits
+  20              		.align	1
+  21              		.syntax unified
+  22              		.thumb
+  23              		.thumb_func
+  25              	memory_load_init:
+  26              	.LFB159:
+   1:THREADX_API/api_memory.c **** #include "api_memory.h"
+   2:THREADX_API/api_memory.c **** #include "api_start.h"
+   3:THREADX_API/api_memory.c **** 
+   4:THREADX_API/api_memory.c **** extern uint32_t dtcm_data_load_addr;
+   5:THREADX_API/api_memory.c **** extern uint32_t dtcm_data_start;
+   6:THREADX_API/api_memory.c **** extern uint32_t dtcm_data_end;
+   7:THREADX_API/api_memory.c **** extern uint32_t sram1_data_load_addr;
+   8:THREADX_API/api_memory.c **** extern uint32_t sram1_data_start;
+   9:THREADX_API/api_memory.c **** extern uint32_t sram1_data_end;
+  10:THREADX_API/api_memory.c **** extern uint32_t sram2_data_load_addr;
+  11:THREADX_API/api_memory.c **** extern uint32_t sram2_data_start;
+  12:THREADX_API/api_memory.c **** extern uint32_t sram2_data_end;
+  13:THREADX_API/api_memory.c **** extern uint32_t sram3_data_load_addr;
+  14:THREADX_API/api_memory.c **** extern uint32_t sram3_data_start;
+  15:THREADX_API/api_memory.c **** extern uint32_t sram3_data_end;
+  16:THREADX_API/api_memory.c **** extern uint32_t itcm_data_load_addr;
+  17:THREADX_API/api_memory.c **** extern uint32_t itcm_data_start;
+  18:THREADX_API/api_memory.c **** extern uint32_t itcm_data_end;
+  19:THREADX_API/api_memory.c **** extern uint32_t dtcm_bss_load_addr;
+  20:THREADX_API/api_memory.c **** extern uint32_t dtcm_bss_start;
+  21:THREADX_API/api_memory.c **** extern uint32_t dtcm_bss_end;
+  22:THREADX_API/api_memory.c **** extern uint32_t sram1_bss_load_addr;
+  23:THREADX_API/api_memory.c **** extern uint32_t sram1_bss_start;
+  24:THREADX_API/api_memory.c **** extern uint32_t sram1_bss_end;
+  25:THREADX_API/api_memory.c **** extern uint32_t sram2_bss_load_addr;
+  26:THREADX_API/api_memory.c **** extern uint32_t sram2_bss_start;
+  27:THREADX_API/api_memory.c **** extern uint32_t sram2_bss_end;
+  28:THREADX_API/api_memory.c **** extern uint32_t sram3_bss_load_addr;
+  29:THREADX_API/api_memory.c **** extern uint32_t sram3_bss_start;
+  30:THREADX_API/api_memory.c **** extern uint32_t sram3_bss_end;
+  31:THREADX_API/api_memory.c **** extern uint32_t itcm_bss_load_addr;
+  32:THREADX_API/api_memory.c **** extern uint32_t itcm_bss_start;
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\cccWijvA.s 			page 2
+
+
+  33:THREADX_API/api_memory.c **** extern uint32_t itcm_bss_end;
+  34:THREADX_API/api_memory.c **** 
+  35:THREADX_API/api_memory.c **** static void memory_load_init()
+  36:THREADX_API/api_memory.c **** {
+  27              		.loc 1 36 1 view -0
+  28              		.cfi_startproc
+  29              		@ args = 0, pretend = 0, frame = 0
+  30              		@ frame_needed = 0, uses_anonymous_args = 0
+  31 0000 08B5     		push	{r3, lr}
+  32              	.LCFI0:
+  33              		.cfi_def_cfa_offset 8
+  34              		.cfi_offset 3, -8
+  35              		.cfi_offset 14, -4
+  37:THREADX_API/api_memory.c ****     uint32_t len = 0;
+  36              		.loc 1 37 5 view .LVU1
+  37              	.LVL0:
+  38:THREADX_API/api_memory.c ****     
+  39:THREADX_API/api_memory.c ****     len = (uint32_t)&dtcm_data_end - (uint32_t)&dtcm_data_start;
+  38              		.loc 1 39 5 view .LVU2
+  39              		.loc 1 39 38 is_stmt 0 view .LVU3
+  40 0002 0F48     		ldr	r0, .L3
+  41              	.LVL1:
+  40:THREADX_API/api_memory.c ****     memcpy(&dtcm_data_start, (void *)&dtcm_data_load_addr, len);
+  42              		.loc 1 40 5 is_stmt 1 view .LVU4
+  43 0004 0F4A     		ldr	r2, .L3+4
+  44 0006 121A     		subs	r2, r2, r0
+  45              	.LVL2:
+  46              		.loc 1 40 5 is_stmt 0 view .LVU5
+  47 0008 0F49     		ldr	r1, .L3+8
+  48 000a FFF7FEFF 		bl	memcpy
+  49              	.LVL3:
+  41:THREADX_API/api_memory.c ****     
+  42:THREADX_API/api_memory.c ****     len = (uint32_t)&sram1_data_end - (uint32_t)&sram1_data_start;
+  50              		.loc 1 42 5 is_stmt 1 view .LVU6
+  51              		.loc 1 42 39 is_stmt 0 view .LVU7
+  52 000e 0F48     		ldr	r0, .L3+12
+  53              	.LVL4:
+  43:THREADX_API/api_memory.c ****     memcpy(&sram1_data_start, (void *)&sram1_data_load_addr, len);
+  54              		.loc 1 43 5 is_stmt 1 view .LVU8
+  55 0010 0F4A     		ldr	r2, .L3+16
+  56 0012 121A     		subs	r2, r2, r0
+  57              	.LVL5:
+  58              		.loc 1 43 5 is_stmt 0 view .LVU9
+  59 0014 0F49     		ldr	r1, .L3+20
+  60 0016 FFF7FEFF 		bl	memcpy
+  61              	.LVL6:
+  44:THREADX_API/api_memory.c **** 
+  45:THREADX_API/api_memory.c ****     len = (uint32_t)&sram2_data_end - (uint32_t)&sram2_data_start;
+  62              		.loc 1 45 5 is_stmt 1 view .LVU10
+  63              		.loc 1 45 39 is_stmt 0 view .LVU11
+  64 001a 0F48     		ldr	r0, .L3+24
+  65              	.LVL7:
+  46:THREADX_API/api_memory.c ****     memcpy(&sram2_data_start, (void *)&sram2_data_load_addr, len);
+  66              		.loc 1 46 5 is_stmt 1 view .LVU12
+  67 001c 0F4A     		ldr	r2, .L3+28
+  68 001e 121A     		subs	r2, r2, r0
+  69              	.LVL8:
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\cccWijvA.s 			page 3
+
+
+  70              		.loc 1 46 5 is_stmt 0 view .LVU13
+  71 0020 0F49     		ldr	r1, .L3+32
+  72 0022 FFF7FEFF 		bl	memcpy
+  73              	.LVL9:
+  47:THREADX_API/api_memory.c **** 
+  48:THREADX_API/api_memory.c ****     len = (uint32_t)&sram3_data_end - (uint32_t)&sram3_data_start;
+  74              		.loc 1 48 5 is_stmt 1 view .LVU14
+  75              		.loc 1 48 39 is_stmt 0 view .LVU15
+  76 0026 0F48     		ldr	r0, .L3+36
+  77              	.LVL10:
+  49:THREADX_API/api_memory.c ****     memcpy(&sram3_data_start, (void *)&sram3_data_load_addr, len);
+  78              		.loc 1 49 5 is_stmt 1 view .LVU16
+  79 0028 0F4A     		ldr	r2, .L3+40
+  80 002a 121A     		subs	r2, r2, r0
+  81              	.LVL11:
+  82              		.loc 1 49 5 is_stmt 0 view .LVU17
+  83 002c 0F49     		ldr	r1, .L3+44
+  84 002e FFF7FEFF 		bl	memcpy
+  85              	.LVL12:
+  50:THREADX_API/api_memory.c **** 
+  51:THREADX_API/api_memory.c ****     len = (uint32_t)&itcm_data_end - (uint32_t)&itcm_data_start;
+  86              		.loc 1 51 5 is_stmt 1 view .LVU18
+  87              		.loc 1 51 38 is_stmt 0 view .LVU19
+  88 0032 0F48     		ldr	r0, .L3+48
+  89              	.LVL13:
+  52:THREADX_API/api_memory.c ****     memcpy(&itcm_data_start, (void *)&itcm_data_load_addr, len);
+  90              		.loc 1 52 5 is_stmt 1 view .LVU20
+  91 0034 0F4A     		ldr	r2, .L3+52
+  92 0036 121A     		subs	r2, r2, r0
+  93              	.LVL14:
+  94              		.loc 1 52 5 is_stmt 0 view .LVU21
+  95 0038 0F49     		ldr	r1, .L3+56
+  96 003a FFF7FEFF 		bl	memcpy
+  97              	.LVL15:
+  53:THREADX_API/api_memory.c **** }
+  98              		.loc 1 53 1 view .LVU22
+  99 003e 08BD     		pop	{r3, pc}
+ 100              	.L4:
+ 101              		.align	2
+ 102              	.L3:
+ 103 0040 00000000 		.word	dtcm_data_start
+ 104 0044 00000000 		.word	dtcm_data_end
+ 105 0048 00000000 		.word	dtcm_data_load_addr
+ 106 004c 00000000 		.word	sram1_data_start
+ 107 0050 00000000 		.word	sram1_data_end
+ 108 0054 00000000 		.word	sram1_data_load_addr
+ 109 0058 00000000 		.word	sram2_data_start
+ 110 005c 00000000 		.word	sram2_data_end
+ 111 0060 00000000 		.word	sram2_data_load_addr
+ 112 0064 00000000 		.word	sram3_data_start
+ 113 0068 00000000 		.word	sram3_data_end
+ 114 006c 00000000 		.word	sram3_data_load_addr
+ 115 0070 00000000 		.word	itcm_data_start
+ 116 0074 00000000 		.word	itcm_data_end
+ 117 0078 00000000 		.word	itcm_data_load_addr
+ 118              		.cfi_endproc
+ 119              	.LFE159:
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\cccWijvA.s 			page 4
+
+
+ 121              		.section	.text.memory_bss_init,"ax",%progbits
+ 122              		.align	1
+ 123              		.syntax unified
+ 124              		.thumb
+ 125              		.thumb_func
+ 127              	memory_bss_init:
+ 128              	.LFB160:
+  54:THREADX_API/api_memory.c **** INIT_LV0_REIGSTER(memory_load_init);
+  55:THREADX_API/api_memory.c **** 
+  56:THREADX_API/api_memory.c **** static void memory_bss_init()
+  57:THREADX_API/api_memory.c **** {
+ 129              		.loc 1 57 1 is_stmt 1 view -0
+ 130              		.cfi_startproc
+ 131              		@ args = 0, pretend = 0, frame = 8
+ 132              		@ frame_needed = 0, uses_anonymous_args = 0
+ 133 0000 00B5     		push	{lr}
+ 134              	.LCFI1:
+ 135              		.cfi_def_cfa_offset 4
+ 136              		.cfi_offset 14, -4
+ 137 0002 83B0     		sub	sp, sp, #12
+ 138              	.LCFI2:
+ 139              		.cfi_def_cfa_offset 16
+  58:THREADX_API/api_memory.c ****     volatile uint32_t len = 0;
+ 140              		.loc 1 58 5 view .LVU24
+ 141              		.loc 1 58 23 is_stmt 0 view .LVU25
+ 142 0004 0023     		movs	r3, #0
+ 143 0006 0193     		str	r3, [sp, #4]
+  59:THREADX_API/api_memory.c ****     
+  60:THREADX_API/api_memory.c ****     len = (uint32_t)&dtcm_bss_end - (uint32_t)&dtcm_bss_start;
+ 144              		.loc 1 60 5 is_stmt 1 view .LVU26
+ 145              		.loc 1 60 35 is_stmt 0 view .LVU27
+ 146 0008 1E4B     		ldr	r3, .L17
+ 147 000a 1F4A     		ldr	r2, .L17+4
+ 148 000c 9B1A     		subs	r3, r3, r2
+ 149              		.loc 1 60 9 view .LVU28
+ 150 000e 0193     		str	r3, [sp, #4]
+  61:THREADX_API/api_memory.c ****     if (len != 0) {
+ 151              		.loc 1 61 5 is_stmt 1 view .LVU29
+ 152              		.loc 1 61 13 is_stmt 0 view .LVU30
+ 153 0010 019B     		ldr	r3, [sp, #4]
+ 154              		.loc 1 61 8 view .LVU31
+ 155 0012 CBB9     		cbnz	r3, .L12
+ 156              	.L6:
+  62:THREADX_API/api_memory.c ****         memset(&dtcm_bss_start, 0, len);
+  63:THREADX_API/api_memory.c ****     }
+  64:THREADX_API/api_memory.c ****     
+  65:THREADX_API/api_memory.c ****     len = (uint32_t)&sram1_bss_end - (uint32_t)&sram1_bss_start;
+ 157              		.loc 1 65 5 is_stmt 1 view .LVU32
+ 158              		.loc 1 65 36 is_stmt 0 view .LVU33
+ 159 0014 1D4B     		ldr	r3, .L17+8
+ 160 0016 1E4A     		ldr	r2, .L17+12
+ 161 0018 9B1A     		subs	r3, r3, r2
+ 162              		.loc 1 65 9 view .LVU34
+ 163 001a 0193     		str	r3, [sp, #4]
+  66:THREADX_API/api_memory.c ****     if (len != 0) {
+ 164              		.loc 1 66 5 is_stmt 1 view .LVU35
+ 165              		.loc 1 66 13 is_stmt 0 view .LVU36
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\cccWijvA.s 			page 5
+
+
+ 166 001c 019B     		ldr	r3, [sp, #4]
+ 167              		.loc 1 66 8 view .LVU37
+ 168 001e CBB9     		cbnz	r3, .L13
+ 169              	.L7:
+  67:THREADX_API/api_memory.c ****         memset(&sram1_bss_start, 0, len);
+  68:THREADX_API/api_memory.c ****     }
+  69:THREADX_API/api_memory.c **** 
+  70:THREADX_API/api_memory.c ****     len = (uint32_t)&sram2_bss_end - (uint32_t)&sram2_bss_start;
+ 170              		.loc 1 70 5 is_stmt 1 view .LVU38
+ 171              		.loc 1 70 36 is_stmt 0 view .LVU39
+ 172 0020 1C4B     		ldr	r3, .L17+16
+ 173 0022 1D4A     		ldr	r2, .L17+20
+ 174 0024 9B1A     		subs	r3, r3, r2
+ 175              		.loc 1 70 9 view .LVU40
+ 176 0026 0193     		str	r3, [sp, #4]
+  71:THREADX_API/api_memory.c ****     if (len != 0) {
+ 177              		.loc 1 71 5 is_stmt 1 view .LVU41
+ 178              		.loc 1 71 13 is_stmt 0 view .LVU42
+ 179 0028 019B     		ldr	r3, [sp, #4]
+ 180              		.loc 1 71 8 view .LVU43
+ 181 002a CBB9     		cbnz	r3, .L14
+ 182              	.L8:
+  72:THREADX_API/api_memory.c ****         memset(&sram2_bss_start, 0, len);
+  73:THREADX_API/api_memory.c ****     }
+  74:THREADX_API/api_memory.c **** 
+  75:THREADX_API/api_memory.c ****     len = (uint32_t)&sram3_bss_end - (uint32_t)&sram3_bss_start;
+ 183              		.loc 1 75 5 is_stmt 1 view .LVU44
+ 184              		.loc 1 75 36 is_stmt 0 view .LVU45
+ 185 002c 1B4B     		ldr	r3, .L17+24
+ 186 002e 1C4A     		ldr	r2, .L17+28
+ 187 0030 9B1A     		subs	r3, r3, r2
+ 188              		.loc 1 75 9 view .LVU46
+ 189 0032 0193     		str	r3, [sp, #4]
+  76:THREADX_API/api_memory.c ****     if (len != 0) {
+ 190              		.loc 1 76 5 is_stmt 1 view .LVU47
+ 191              		.loc 1 76 13 is_stmt 0 view .LVU48
+ 192 0034 019B     		ldr	r3, [sp, #4]
+ 193              		.loc 1 76 8 view .LVU49
+ 194 0036 CBB9     		cbnz	r3, .L15
+ 195              	.L9:
+  77:THREADX_API/api_memory.c ****         memset(&sram3_bss_start, 0, len);
+  78:THREADX_API/api_memory.c ****     }
+  79:THREADX_API/api_memory.c **** 
+  80:THREADX_API/api_memory.c ****     len = (uint32_t)&itcm_bss_end - (uint32_t)&itcm_bss_start;
+ 196              		.loc 1 80 5 is_stmt 1 view .LVU50
+ 197              		.loc 1 80 35 is_stmt 0 view .LVU51
+ 198 0038 1A4B     		ldr	r3, .L17+32
+ 199 003a 1B4A     		ldr	r2, .L17+36
+ 200 003c 9B1A     		subs	r3, r3, r2
+ 201              		.loc 1 80 9 view .LVU52
+ 202 003e 0193     		str	r3, [sp, #4]
+  81:THREADX_API/api_memory.c ****     if (len != 0) {
+ 203              		.loc 1 81 5 is_stmt 1 view .LVU53
+ 204              		.loc 1 81 13 is_stmt 0 view .LVU54
+ 205 0040 019B     		ldr	r3, [sp, #4]
+ 206              		.loc 1 81 8 view .LVU55
+ 207 0042 CBB9     		cbnz	r3, .L16
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\cccWijvA.s 			page 6
+
+
+ 208              	.L5:
+  82:THREADX_API/api_memory.c ****         memset(&itcm_bss_start, 0, len);
+  83:THREADX_API/api_memory.c ****     }
+  84:THREADX_API/api_memory.c **** }
+ 209              		.loc 1 84 1 view .LVU56
+ 210 0044 03B0     		add	sp, sp, #12
+ 211              	.LCFI3:
+ 212              		.cfi_remember_state
+ 213              		.cfi_def_cfa_offset 4
+ 214              		@ sp needed
+ 215 0046 00BD     		pop	{pc}
+ 216              	.L12:
+ 217              	.LCFI4:
+ 218              		.cfi_restore_state
+  62:THREADX_API/api_memory.c ****     }
+ 219              		.loc 1 62 9 is_stmt 1 view .LVU57
+ 220 0048 019A     		ldr	r2, [sp, #4]
+ 221 004a 0021     		movs	r1, #0
+ 222 004c 0E48     		ldr	r0, .L17+4
+ 223 004e FFF7FEFF 		bl	memset
+ 224              	.LVL16:
+ 225 0052 DFE7     		b	.L6
+ 226              	.L13:
+  67:THREADX_API/api_memory.c ****     }
+ 227              		.loc 1 67 9 view .LVU58
+ 228 0054 019A     		ldr	r2, [sp, #4]
+ 229 0056 0021     		movs	r1, #0
+ 230 0058 0D48     		ldr	r0, .L17+12
+ 231 005a FFF7FEFF 		bl	memset
+ 232              	.LVL17:
+ 233 005e DFE7     		b	.L7
+ 234              	.L14:
+  72:THREADX_API/api_memory.c ****     }
+ 235              		.loc 1 72 9 view .LVU59
+ 236 0060 019A     		ldr	r2, [sp, #4]
+ 237 0062 0021     		movs	r1, #0
+ 238 0064 0C48     		ldr	r0, .L17+20
+ 239 0066 FFF7FEFF 		bl	memset
+ 240              	.LVL18:
+ 241 006a DFE7     		b	.L8
+ 242              	.L15:
+  77:THREADX_API/api_memory.c ****     }
+ 243              		.loc 1 77 9 view .LVU60
+ 244 006c 019A     		ldr	r2, [sp, #4]
+ 245 006e 0021     		movs	r1, #0
+ 246 0070 0B48     		ldr	r0, .L17+28
+ 247 0072 FFF7FEFF 		bl	memset
+ 248              	.LVL19:
+ 249 0076 DFE7     		b	.L9
+ 250              	.L16:
+  82:THREADX_API/api_memory.c ****     }
+ 251              		.loc 1 82 9 view .LVU61
+ 252 0078 019A     		ldr	r2, [sp, #4]
+ 253 007a 0021     		movs	r1, #0
+ 254 007c 0A48     		ldr	r0, .L17+36
+ 255 007e FFF7FEFF 		bl	memset
+ 256              	.LVL20:
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\cccWijvA.s 			page 7
+
+
+ 257              		.loc 1 84 1 is_stmt 0 view .LVU62
+ 258 0082 DFE7     		b	.L5
+ 259              	.L18:
+ 260              		.align	2
+ 261              	.L17:
+ 262 0084 00000000 		.word	dtcm_bss_end
+ 263 0088 00000000 		.word	dtcm_bss_start
+ 264 008c 00000000 		.word	sram1_bss_end
+ 265 0090 00000000 		.word	sram1_bss_start
+ 266 0094 00000000 		.word	sram2_bss_end
+ 267 0098 00000000 		.word	sram2_bss_start
+ 268 009c 00000000 		.word	sram3_bss_end
+ 269 00a0 00000000 		.word	sram3_bss_start
+ 270 00a4 00000000 		.word	itcm_bss_end
+ 271 00a8 00000000 		.word	itcm_bss_start
+ 272              		.cfi_endproc
+ 273              	.LFE160:
+ 275              		.global	memory_bss_init_init_lv0
+ 276              		.section	init_lv0,"a"
+ 277              		.align	2
+ 280              	memory_bss_init_init_lv0:
+ 281 0000 00000000 		.word	memory_bss_init
+ 282              		.global	memory_load_init_init_lv0
+ 283              		.align	2
+ 286              	memory_load_init_init_lv0:
+ 287 0004 00000000 		.word	memory_load_init
+ 288              		.text
+ 289              	.Letext0:
+ 290              		.file 2 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
+ 291              		.file 3 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
+ 292              		.file 4 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
+ 293              		.file 5 "<built-in>"
+ARM GAS  C:\Users\LEEJUN~1\AppData\Local\Temp\cccWijvA.s 			page 8
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 api_memory.c
+C:\Users\LEEJUN~1\AppData\Local\Temp\cccWijvA.s:20     .text.memory_load_init:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\cccWijvA.s:25     .text.memory_load_init:00000000 memory_load_init
+C:\Users\LEEJUN~1\AppData\Local\Temp\cccWijvA.s:103    .text.memory_load_init:00000040 $d
+C:\Users\LEEJUN~1\AppData\Local\Temp\cccWijvA.s:122    .text.memory_bss_init:00000000 $t
+C:\Users\LEEJUN~1\AppData\Local\Temp\cccWijvA.s:127    .text.memory_bss_init:00000000 memory_bss_init
+C:\Users\LEEJUN~1\AppData\Local\Temp\cccWijvA.s:262    .text.memory_bss_init:00000084 $d
+C:\Users\LEEJUN~1\AppData\Local\Temp\cccWijvA.s:280    init_lv0:00000000 memory_bss_init_init_lv0
+C:\Users\LEEJUN~1\AppData\Local\Temp\cccWijvA.s:277    init_lv0:00000000 $d
+C:\Users\LEEJUN~1\AppData\Local\Temp\cccWijvA.s:286    init_lv0:00000004 memory_load_init_init_lv0
+
+UNDEFINED SYMBOLS
+memcpy
+dtcm_data_start
+dtcm_data_end
+dtcm_data_load_addr
+sram1_data_start
+sram1_data_end
+sram1_data_load_addr
+sram2_data_start
+sram2_data_end
+sram2_data_load_addr
+sram3_data_start
+sram3_data_end
+sram3_data_load_addr
+itcm_data_start
+itcm_data_end
+itcm_data_load_addr
+memset
+dtcm_bss_end
+dtcm_bss_start
+sram1_bss_end
+sram1_bss_start
+sram2_bss_end
+sram2_bss_start
+sram3_bss_end
+sram3_bss_start
+itcm_bss_end
+itcm_bss_start

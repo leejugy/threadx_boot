@@ -53,7 +53,7 @@
 
 /* Private function prototypes -----------------------------------------------*/
 /* USER CODE BEGIN PFP */
-__API_THREAD_DEFINE(__start, not_use, 8192, API_SRAM1_SECTION)
+__API_THREAD_DEFINE(__start, not_use, API_START_THREAD_STACK_SIZE, API_SECTION_NONE)
 {
     start_kernel();
 }

@@ -30,12 +30,11 @@ build/Debug/app_start.o: THREADX_APP/app_start.c THREADX_APP/app_start.h \
  Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_tim_ex.h \
  Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_uart.h \
  Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_uart_ex.h \
- THREADX_API_COMMON/api_config.h THREADX_API/api_uart.h \
- THREADX_API/api_ring.h THREADX_API_COMMON/api_util.h \
+ THREADX_API_COMMON/api_config.h THREADX_API_COMMON/api_util.h \
  Middlewares/ST/threadx/common/inc/tx_api.h \
  Middlewares/ST/threadx/ports/cortex_m7/gnu/inc/tx_port.h \
- Core/Inc/tx_user.h THREADX_API/api_linked_list.h Core/Inc/usart.h \
- Core/Inc/main.h
+ Core/Inc/tx_user.h THREADX_API/api_uart.h THREADX_API/api_ring.h \
+ THREADX_API/api_linked_list.h Core/Inc/usart.h Core/Inc/main.h
 THREADX_APP/app_start.h:
 THREADX_API/api_start.h:
 Core/Inc/main.h:
@@ -73,12 +72,12 @@ Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_tim_ex.h:
 Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_uart.h:
 Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_uart_ex.h:
 THREADX_API_COMMON/api_config.h:
-THREADX_API/api_uart.h:
-THREADX_API/api_ring.h:
 THREADX_API_COMMON/api_util.h:
 Middlewares/ST/threadx/common/inc/tx_api.h:
 Middlewares/ST/threadx/ports/cortex_m7/gnu/inc/tx_port.h:
 Core/Inc/tx_user.h:
+THREADX_API/api_uart.h:
+THREADX_API/api_ring.h:
 THREADX_API/api_linked_list.h:
 Core/Inc/usart.h:
 Core/Inc/main.h:
