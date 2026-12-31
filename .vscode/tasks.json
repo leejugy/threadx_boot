@@ -1,0 +1,44 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "build",
+            "command": "make -j1",
+        },
+        {
+            "type": "process",
+            "label": "start stlink gdbserver",
+            "command": "cmd",
+            "args": [
+                "/d",
+                "/c",
+                "start",
+                "boot gdbserver",
+                "powershell",
+                "-Command",
+                "ST-LINK_gdbserver.exe --swd -v --frequency 200 -cp 'C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin' --shared --port-number 61234 -k"
+            ],
+            "dependsOn": [
+                "build"
+            ]
+        },
+        {
+            "type": "process",
+            "label": "start stlink gdbserver with no reset",
+            "command": "cmd",
+            "args": [
+                "/d",
+                "/c",
+                "start",
+                "boot gdbserver",
+                "powershell",
+                "-Command",
+                "ST-LINK_gdbserver.exe --swd -v --frequency 200 -cp 'C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin' --shared --port-number 61234 -g"
+            ],
+            "dependsOn": [
+                "build"
+            ],
+        },
+    ]
+}

@@ -1,0 +1,42 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "stm32 stlink launch",
+            "type": "cortex-debug",
+            "request": "launch",
+            "executable": "${workspaceFolder}/build/Debug/h743_boot.elf",
+            "cwd": "${workspaceFolder}",
+            "servertype": "external",
+            "gdbTarget": "localhost:61234",
+            "gdbPath": "arm-none-eabi-gdb.exe",
+            "preLaunchTask": "start stlink gdbserver",
+            "overrideLaunchCommands": [
+                "monitor reset",
+                "load",
+                "break main",
+                "monitor reset"
+            ],
+            "overrideResetCommands": [
+                "monitor reset"
+            ]
+        },
+        {
+            "name": "stm32 stlink attach",
+            "type": "cortex-debug",
+            "request": "attach",
+            "executable": "${workspaceFolder}/build/Debug/h743_boot.elf",
+            "cwd": "${workspaceFolder}",
+            "servertype": "external",
+            "gdbTarget": "localhost:61234",
+            "gdbPath": "arm-none-eabi-gdb.exe",
+            "preLaunchTask": "start stlink gdbserver with no reset",
+            "overrideAttachCommands": [
+                "break main",
+            ],
+            "overrideResetCommands": [
+                "monitor reset"
+            ]
+        }
+    ],
+}

@@ -1,0 +1,17 @@
+{
+    "configurations": [
+        {
+            "name": "C/C++ configure",
+            "includePath": [
+                "${workspaceFolder}/**"
+            ],
+            "compileCommands": [
+                "${workspaceFolder}/build/Debug/compile_commands.json"
+            ],
+            "cStandard": "gnu17",
+            "cppStandard": "gnu++14",
+            "intelliSenseMode": "gcc-arm"
+        }
+    ],
+    "version": 4
+}

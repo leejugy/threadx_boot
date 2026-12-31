@@ -1,0 +1,539 @@
+ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 1
+
+
+   1              		.cpu cortex-m7
+   2              		.arch armv7e-m
+   3              		.fpu fpv5-d16
+   4              		.eabi_attribute 28, 1
+   5              		.eabi_attribute 20, 1
+   6              		.eabi_attribute 21, 1
+   7              		.eabi_attribute 23, 3
+   8              		.eabi_attribute 24, 1
+   9              		.eabi_attribute 25, 1
+  10              		.eabi_attribute 26, 1
+  11              		.eabi_attribute 30, 1
+  12              		.eabi_attribute 34, 1
+  13              		.eabi_attribute 18, 4
+  14              		.file	"api_linked_list.c"
+  15              		.text
+  16              	.Ltext0:
+  17              		.cfi_sections	.debug_frame
+  18              		.file 1 "THREADX_API/api_linked_list.c"
+  19              		.section	.text.linked_list_unlink,"ax",%progbits
+  20              		.align	1
+  21              		.syntax unified
+  22              		.thumb
+  23              		.thumb_func
+  25              	linked_list_unlink:
+  26              	.LVL0:
+  27              	.LFB160:
+   1:THREADX_API/api_linked_list.c **** #include "api_linked_list.h"
+   2:THREADX_API/api_linked_list.c **** 
+   3:THREADX_API/api_linked_list.c **** void linked_list_add_to_tail(linked_list_t *list, linked_node_t *node, void *data, uint32_t data_si
+   4:THREADX_API/api_linked_list.c **** {
+   5:THREADX_API/api_linked_list.c ****     /* 노드에 데이터 정보를 복제 */
+   6:THREADX_API/api_linked_list.c ****     node->data = data;
+   7:THREADX_API/api_linked_list.c ****     node->data_size = data_size;
+   8:THREADX_API/api_linked_list.c ****     /* 첫 노드 삽입인지 체크 */
+   9:THREADX_API/api_linked_list.c ****     if (list->head == NULL && list->tail == NULL) {
+  10:THREADX_API/api_linked_list.c ****         /* 첫 번째 노드 삽입 */
+  11:THREADX_API/api_linked_list.c ****         list->head = node;
+  12:THREADX_API/api_linked_list.c ****         list->tail = node;
+  13:THREADX_API/api_linked_list.c ****         /* 노드 null 초기화 */
+  14:THREADX_API/api_linked_list.c ****         node->next = NULL;
+  15:THREADX_API/api_linked_list.c ****         node->prev = NULL;
+  16:THREADX_API/api_linked_list.c ****     } else {
+  17:THREADX_API/api_linked_list.c ****         /* [null] <- [노드] <-> [tail] */
+  18:THREADX_API/api_linked_list.c ****         node->next = list->tail;
+  19:THREADX_API/api_linked_list.c ****         node->prev = NULL;
+  20:THREADX_API/api_linked_list.c ****         list->tail->prev = node;
+  21:THREADX_API/api_linked_list.c ****         /* tail 최신화 */
+  22:THREADX_API/api_linked_list.c ****         list->tail = node;
+  23:THREADX_API/api_linked_list.c ****     }
+  24:THREADX_API/api_linked_list.c **** }
+  25:THREADX_API/api_linked_list.c **** 
+  26:THREADX_API/api_linked_list.c **** void linked_list_add_to_head(linked_list_t *list, linked_node_t *node, void *data, uint32_t data_si
+  27:THREADX_API/api_linked_list.c **** {
+  28:THREADX_API/api_linked_list.c ****     /* 노드에 데이터 정보를 복제 */
+  29:THREADX_API/api_linked_list.c ****     node->data = data;
+  30:THREADX_API/api_linked_list.c ****     node->data_size = data_size;
+  31:THREADX_API/api_linked_list.c ****     /* 첫 노드 삽입인지 체크 */
+ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 2
+
+
+  32:THREADX_API/api_linked_list.c ****     if (list->head == NULL && list->tail == NULL) {
+  33:THREADX_API/api_linked_list.c ****         /* 첫 번째 노드 삽입 */
+  34:THREADX_API/api_linked_list.c ****         list->head = node;
+  35:THREADX_API/api_linked_list.c ****         list->tail = node;
+  36:THREADX_API/api_linked_list.c ****         /* 노드 null 초기화 */
+  37:THREADX_API/api_linked_list.c ****         node->next = NULL;
+  38:THREADX_API/api_linked_list.c ****         node->prev = NULL;
+  39:THREADX_API/api_linked_list.c ****     } else {
+  40:THREADX_API/api_linked_list.c ****         /* [head] <-> [노드] -> [null] */
+  41:THREADX_API/api_linked_list.c ****         node->prev = list->head;
+  42:THREADX_API/api_linked_list.c ****         node->next = NULL;
+  43:THREADX_API/api_linked_list.c ****         list->head->next = node;
+  44:THREADX_API/api_linked_list.c ****         /* head 최신화 */
+  45:THREADX_API/api_linked_list.c ****         list->head = node;
+  46:THREADX_API/api_linked_list.c ****     }
+  47:THREADX_API/api_linked_list.c **** }
+  48:THREADX_API/api_linked_list.c **** 
+  49:THREADX_API/api_linked_list.c **** static void linked_list_unlink(linked_list_t *list, linked_node_t *node)
+  50:THREADX_API/api_linked_list.c **** {
+  28              		.loc 1 50 1 view -0
+  29              		.cfi_startproc
+  30              		@ args = 0, pretend = 0, frame = 0
+  31              		@ frame_needed = 0, uses_anonymous_args = 0
+  32              		@ link register save eliminated.
+  51:THREADX_API/api_linked_list.c ****     linked_node_t *next = node->next;
+  33              		.loc 1 51 5 view .LVU1
+  34              		.loc 1 51 20 is_stmt 0 view .LVU2
+  35 0000 4B68     		ldr	r3, [r1, #4]
+  36              	.LVL1:
+  52:THREADX_API/api_linked_list.c ****     linked_node_t *prev = node->prev;
+  37              		.loc 1 52 5 is_stmt 1 view .LVU3
+  38              		.loc 1 52 20 is_stmt 0 view .LVU4
+  39 0002 0A68     		ldr	r2, [r1]
+  40              	.LVL2:
+  53:THREADX_API/api_linked_list.c ****     /* 다음 노드가 없는 경우? */
+  54:THREADX_API/api_linked_list.c ****     if (next != NULL) {
+  41              		.loc 1 54 5 is_stmt 1 view .LVU5
+  42              		.loc 1 54 8 is_stmt 0 view .LVU6
+  43 0004 33B1     		cbz	r3, .L2
+  55:THREADX_API/api_linked_list.c ****         /* head 노드가 아님, 단순하게 next->prev와 현재 노드 연결 제거 */
+  56:THREADX_API/api_linked_list.c ****         next->prev = prev;
+  44              		.loc 1 56 9 is_stmt 1 view .LVU7
+  45              		.loc 1 56 20 is_stmt 0 view .LVU8
+  46 0006 1A60     		str	r2, [r3]
+  47              	.L3:
+  57:THREADX_API/api_linked_list.c ****     } else {
+  58:THREADX_API/api_linked_list.c ****         /* head 노드, head 노드를 직전 노드로 설정 */
+  59:THREADX_API/api_linked_list.c ****         list->head = prev;
+  60:THREADX_API/api_linked_list.c ****     }
+  61:THREADX_API/api_linked_list.c ****     /* 이전 노드가 없는 경우? */
+  62:THREADX_API/api_linked_list.c ****     if (prev != NULL) {
+  48              		.loc 1 62 5 is_stmt 1 view .LVU9
+  49              		.loc 1 62 8 is_stmt 0 view .LVU10
+  50 0008 32B1     		cbz	r2, .L4
+  63:THREADX_API/api_linked_list.c ****         /* tail 노드가 아님, 단순하게, prev->next와 현재 노드 연결 제거 */
+  64:THREADX_API/api_linked_list.c ****         prev->next = next;
+  51              		.loc 1 64 9 is_stmt 1 view .LVU11
+ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 3
+
+
+  52              		.loc 1 64 20 is_stmt 0 view .LVU12
+  53 000a 5360     		str	r3, [r2, #4]
+  54              	.L5:
+  65:THREADX_API/api_linked_list.c ****     } else {
+  66:THREADX_API/api_linked_list.c ****         /* tail 노드임, tail 노드를 다음 노드로 설정 */
+  67:THREADX_API/api_linked_list.c ****         list->tail = next;
+  68:THREADX_API/api_linked_list.c ****     }
+  69:THREADX_API/api_linked_list.c ****     /* 노드 연결 해제 */
+  70:THREADX_API/api_linked_list.c ****     node->next = NULL;
+  55              		.loc 1 70 5 is_stmt 1 view .LVU13
+  56              		.loc 1 70 16 is_stmt 0 view .LVU14
+  57 000c 0023     		movs	r3, #0
+  58              	.LVL3:
+  59              		.loc 1 70 16 view .LVU15
+  60 000e 4B60     		str	r3, [r1, #4]
+  71:THREADX_API/api_linked_list.c ****     node->prev = NULL;
+  61              		.loc 1 71 5 is_stmt 1 view .LVU16
+  62              		.loc 1 71 16 is_stmt 0 view .LVU17
+  63 0010 0B60     		str	r3, [r1]
+  72:THREADX_API/api_linked_list.c **** }
+  64              		.loc 1 72 1 view .LVU18
+  65 0012 7047     		bx	lr
+  66              	.LVL4:
+  67              	.L2:
+  59:THREADX_API/api_linked_list.c ****     }
+  68              		.loc 1 59 9 is_stmt 1 view .LVU19
+  59:THREADX_API/api_linked_list.c ****     }
+  69              		.loc 1 59 20 is_stmt 0 view .LVU20
+  70 0014 0260     		str	r2, [r0]
+  71 0016 F7E7     		b	.L3
+  72              	.L4:
+  67:THREADX_API/api_linked_list.c ****     }
+  73              		.loc 1 67 9 is_stmt 1 view .LVU21
+  67:THREADX_API/api_linked_list.c ****     }
+  74              		.loc 1 67 20 is_stmt 0 view .LVU22
+  75 0018 4360     		str	r3, [r0, #4]
+  76 001a F7E7     		b	.L5
+  77              		.cfi_endproc
+  78              	.LFE160:
+  80              		.section	.text.linked_list_add_to_tail,"ax",%progbits
+  81              		.align	1
+  82              		.global	linked_list_add_to_tail
+  83              		.syntax unified
+  84              		.thumb
+  85              		.thumb_func
+  87              	linked_list_add_to_tail:
+  88              	.LVL5:
+  89              	.LFB158:
+   4:THREADX_API/api_linked_list.c ****     /* 노드에 데이터 정보를 복제 */
+  90              		.loc 1 4 1 is_stmt 1 view -0
+  91              		.cfi_startproc
+  92              		@ args = 0, pretend = 0, frame = 0
+  93              		@ frame_needed = 0, uses_anonymous_args = 0
+  94              		@ link register save eliminated.
+   6:THREADX_API/api_linked_list.c ****     node->data_size = data_size;
+  95              		.loc 1 6 5 view .LVU24
+   6:THREADX_API/api_linked_list.c ****     node->data_size = data_size;
+ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 4
+
+
+  96              		.loc 1 6 16 is_stmt 0 view .LVU25
+  97 0000 8A60     		str	r2, [r1, #8]
+   7:THREADX_API/api_linked_list.c ****     /* 첫 노드 삽입인지 체크 */
+  98              		.loc 1 7 5 is_stmt 1 view .LVU26
+   7:THREADX_API/api_linked_list.c ****     /* 첫 노드 삽입인지 체크 */
+  99              		.loc 1 7 21 is_stmt 0 view .LVU27
+ 100 0002 CB60     		str	r3, [r1, #12]
+   9:THREADX_API/api_linked_list.c ****         /* 첫 번째 노드 삽입 */
+ 101              		.loc 1 9 5 is_stmt 1 view .LVU28
+   9:THREADX_API/api_linked_list.c ****         /* 첫 번째 노드 삽입 */
+ 102              		.loc 1 9 13 is_stmt 0 view .LVU29
+ 103 0004 0368     		ldr	r3, [r0]
+ 104              	.LVL6:
+   9:THREADX_API/api_linked_list.c ****         /* 첫 번째 노드 삽입 */
+ 105              		.loc 1 9 8 view .LVU30
+ 106 0006 3BB1     		cbz	r3, .L9
+ 107              	.L7:
+  18:THREADX_API/api_linked_list.c ****         node->prev = NULL;
+ 108              		.loc 1 18 9 is_stmt 1 view .LVU31
+  18:THREADX_API/api_linked_list.c ****         node->prev = NULL;
+ 109              		.loc 1 18 26 is_stmt 0 view .LVU32
+ 110 0008 4368     		ldr	r3, [r0, #4]
+  18:THREADX_API/api_linked_list.c ****         node->prev = NULL;
+ 111              		.loc 1 18 20 view .LVU33
+ 112 000a 4B60     		str	r3, [r1, #4]
+  19:THREADX_API/api_linked_list.c ****         list->tail->prev = node;
+ 113              		.loc 1 19 9 is_stmt 1 view .LVU34
+  19:THREADX_API/api_linked_list.c ****         list->tail->prev = node;
+ 114              		.loc 1 19 20 is_stmt 0 view .LVU35
+ 115 000c 0023     		movs	r3, #0
+ 116 000e 0B60     		str	r3, [r1]
+  20:THREADX_API/api_linked_list.c ****         /* tail 최신화 */
+ 117              		.loc 1 20 9 is_stmt 1 view .LVU36
+  20:THREADX_API/api_linked_list.c ****         /* tail 최신화 */
+ 118              		.loc 1 20 13 is_stmt 0 view .LVU37
+ 119 0010 4368     		ldr	r3, [r0, #4]
+  20:THREADX_API/api_linked_list.c ****         /* tail 최신화 */
+ 120              		.loc 1 20 26 view .LVU38
+ 121 0012 1960     		str	r1, [r3]
+ 122              	.LVL7:
+  22:THREADX_API/api_linked_list.c ****     }
+ 123              		.loc 1 22 9 is_stmt 1 view .LVU39
+  22:THREADX_API/api_linked_list.c ****     }
+ 124              		.loc 1 22 20 is_stmt 0 view .LVU40
+ 125 0014 4160     		str	r1, [r0, #4]
+  24:THREADX_API/api_linked_list.c **** 
+ 126              		.loc 1 24 1 view .LVU41
+ 127 0016 7047     		bx	lr
+ 128              	.LVL8:
+ 129              	.L9:
+   9:THREADX_API/api_linked_list.c ****         /* 첫 번째 노드 삽입 */
+ 130              		.loc 1 9 35 discriminator 1 view .LVU42
+ 131 0018 4368     		ldr	r3, [r0, #4]
+   9:THREADX_API/api_linked_list.c ****         /* 첫 번째 노드 삽입 */
+ 132              		.loc 1 9 28 discriminator 1 view .LVU43
+ 133 001a 002B     		cmp	r3, #0
+ 134 001c F4D1     		bne	.L7
+ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 5
+
+
+  11:THREADX_API/api_linked_list.c ****         list->tail = node;
+ 135              		.loc 1 11 9 is_stmt 1 view .LVU44
+  11:THREADX_API/api_linked_list.c ****         list->tail = node;
+ 136              		.loc 1 11 20 is_stmt 0 view .LVU45
+ 137 001e 0160     		str	r1, [r0]
+ 138              	.LVL9:
+  12:THREADX_API/api_linked_list.c ****         /* 노드 null 초기화 */
+ 139              		.loc 1 12 9 is_stmt 1 view .LVU46
+  12:THREADX_API/api_linked_list.c ****         /* 노드 null 초기화 */
+ 140              		.loc 1 12 20 is_stmt 0 view .LVU47
+ 141 0020 4160     		str	r1, [r0, #4]
+  14:THREADX_API/api_linked_list.c ****         node->prev = NULL;
+ 142              		.loc 1 14 9 is_stmt 1 view .LVU48
+  14:THREADX_API/api_linked_list.c ****         node->prev = NULL;
+ 143              		.loc 1 14 20 is_stmt 0 view .LVU49
+ 144 0022 4B60     		str	r3, [r1, #4]
+  15:THREADX_API/api_linked_list.c ****     } else {
+ 145              		.loc 1 15 9 is_stmt 1 view .LVU50
+  15:THREADX_API/api_linked_list.c ****     } else {
+ 146              		.loc 1 15 20 is_stmt 0 view .LVU51
+ 147 0024 0B60     		str	r3, [r1]
+ 148 0026 7047     		bx	lr
+ 149              		.cfi_endproc
+ 150              	.LFE158:
+ 152              		.section	.text.linked_list_add_to_head,"ax",%progbits
+ 153              		.align	1
+ 154              		.global	linked_list_add_to_head
+ 155              		.syntax unified
+ 156              		.thumb
+ 157              		.thumb_func
+ 159              	linked_list_add_to_head:
+ 160              	.LVL10:
+ 161              	.LFB159:
+  27:THREADX_API/api_linked_list.c ****     /* 노드에 데이터 정보를 복제 */
+ 162              		.loc 1 27 1 is_stmt 1 view -0
+ 163              		.cfi_startproc
+ 164              		@ args = 0, pretend = 0, frame = 0
+ 165              		@ frame_needed = 0, uses_anonymous_args = 0
+ 166              		@ link register save eliminated.
+  29:THREADX_API/api_linked_list.c ****     node->data_size = data_size;
+ 167              		.loc 1 29 5 view .LVU53
+  29:THREADX_API/api_linked_list.c ****     node->data_size = data_size;
+ 168              		.loc 1 29 16 is_stmt 0 view .LVU54
+ 169 0000 8A60     		str	r2, [r1, #8]
+  30:THREADX_API/api_linked_list.c ****     /* 첫 노드 삽입인지 체크 */
+ 170              		.loc 1 30 5 is_stmt 1 view .LVU55
+  30:THREADX_API/api_linked_list.c ****     /* 첫 노드 삽입인지 체크 */
+ 171              		.loc 1 30 21 is_stmt 0 view .LVU56
+ 172 0002 CB60     		str	r3, [r1, #12]
+  32:THREADX_API/api_linked_list.c ****         /* 첫 번째 노드 삽입 */
+ 173              		.loc 1 32 5 is_stmt 1 view .LVU57
+  32:THREADX_API/api_linked_list.c ****         /* 첫 번째 노드 삽입 */
+ 174              		.loc 1 32 13 is_stmt 0 view .LVU58
+ 175 0004 0368     		ldr	r3, [r0]
+ 176              	.LVL11:
+  32:THREADX_API/api_linked_list.c ****         /* 첫 번째 노드 삽입 */
+ 177              		.loc 1 32 8 view .LVU59
+ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 6
+
+
+ 178 0006 33B1     		cbz	r3, .L13
+ 179              	.LVL12:
+ 180              	.L11:
+  41:THREADX_API/api_linked_list.c ****         node->next = NULL;
+ 181              		.loc 1 41 9 is_stmt 1 view .LVU60
+  41:THREADX_API/api_linked_list.c ****         node->next = NULL;
+ 182              		.loc 1 41 20 is_stmt 0 view .LVU61
+ 183 0008 0B60     		str	r3, [r1]
+  42:THREADX_API/api_linked_list.c ****         list->head->next = node;
+ 184              		.loc 1 42 9 is_stmt 1 view .LVU62
+  42:THREADX_API/api_linked_list.c ****         list->head->next = node;
+ 185              		.loc 1 42 20 is_stmt 0 view .LVU63
+ 186 000a 0023     		movs	r3, #0
+ 187 000c 4B60     		str	r3, [r1, #4]
+  43:THREADX_API/api_linked_list.c ****         /* head 최신화 */
+ 188              		.loc 1 43 9 is_stmt 1 view .LVU64
+  43:THREADX_API/api_linked_list.c ****         /* head 최신화 */
+ 189              		.loc 1 43 13 is_stmt 0 view .LVU65
+ 190 000e 0368     		ldr	r3, [r0]
+  43:THREADX_API/api_linked_list.c ****         /* head 최신화 */
+ 191              		.loc 1 43 26 view .LVU66
+ 192 0010 5960     		str	r1, [r3, #4]
+ 193              	.LVL13:
+  45:THREADX_API/api_linked_list.c ****     }
+ 194              		.loc 1 45 9 is_stmt 1 view .LVU67
+  45:THREADX_API/api_linked_list.c ****     }
+ 195              		.loc 1 45 20 is_stmt 0 view .LVU68
+ 196 0012 0160     		str	r1, [r0]
+  47:THREADX_API/api_linked_list.c **** 
+ 197              		.loc 1 47 1 view .LVU69
+ 198 0014 7047     		bx	lr
+ 199              	.LVL14:
+ 200              	.L13:
+  32:THREADX_API/api_linked_list.c ****         /* 첫 번째 노드 삽입 */
+ 201              		.loc 1 32 35 discriminator 1 view .LVU70
+ 202 0016 4268     		ldr	r2, [r0, #4]
+ 203              	.LVL15:
+  32:THREADX_API/api_linked_list.c ****         /* 첫 번째 노드 삽입 */
+ 204              		.loc 1 32 28 discriminator 1 view .LVU71
+ 205 0018 002A     		cmp	r2, #0
+ 206 001a F5D1     		bne	.L11
+  34:THREADX_API/api_linked_list.c ****         list->tail = node;
+ 207              		.loc 1 34 9 is_stmt 1 view .LVU72
+  34:THREADX_API/api_linked_list.c ****         list->tail = node;
+ 208              		.loc 1 34 20 is_stmt 0 view .LVU73
+ 209 001c 0160     		str	r1, [r0]
+ 210              	.LVL16:
+  35:THREADX_API/api_linked_list.c ****         /* 노드 null 초기화 */
+ 211              		.loc 1 35 9 is_stmt 1 view .LVU74
+  35:THREADX_API/api_linked_list.c ****         /* 노드 null 초기화 */
+ 212              		.loc 1 35 20 is_stmt 0 view .LVU75
+ 213 001e 4160     		str	r1, [r0, #4]
+  37:THREADX_API/api_linked_list.c ****         node->prev = NULL;
+ 214              		.loc 1 37 9 is_stmt 1 view .LVU76
+  37:THREADX_API/api_linked_list.c ****         node->prev = NULL;
+ 215              		.loc 1 37 20 is_stmt 0 view .LVU77
+ 216 0020 4B60     		str	r3, [r1, #4]
+ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 7
+
+
+  38:THREADX_API/api_linked_list.c ****     } else {
+ 217              		.loc 1 38 9 is_stmt 1 view .LVU78
+  38:THREADX_API/api_linked_list.c ****     } else {
+ 218              		.loc 1 38 20 is_stmt 0 view .LVU79
+ 219 0022 0B60     		str	r3, [r1]
+ 220 0024 7047     		bx	lr
+ 221              		.cfi_endproc
+ 222              	.LFE159:
+ 224              		.section	.text.linked_list_remove_from_tail,"ax",%progbits
+ 225              		.align	1
+ 226              		.global	linked_list_remove_from_tail
+ 227              		.syntax unified
+ 228              		.thumb
+ 229              		.thumb_func
+ 231              	linked_list_remove_from_tail:
+ 232              	.LVL17:
+ 233              	.LFB161:
+  73:THREADX_API/api_linked_list.c **** 
+  74:THREADX_API/api_linked_list.c **** void linked_list_remove_from_tail(linked_list_t *list, linked_node_t *node)
+  75:THREADX_API/api_linked_list.c **** {
+ 234              		.loc 1 75 1 is_stmt 1 view -0
+ 235              		.cfi_startproc
+ 236              		@ args = 0, pretend = 0, frame = 0
+ 237              		@ frame_needed = 0, uses_anonymous_args = 0
+ 238              		.loc 1 75 1 is_stmt 0 view .LVU81
+ 239 0000 08B5     		push	{r3, lr}
+ 240              	.LCFI0:
+ 241              		.cfi_def_cfa_offset 8
+ 242              		.cfi_offset 3, -8
+ 243              		.cfi_offset 14, -4
+  76:THREADX_API/api_linked_list.c ****     linked_node_t *search = list->tail;
+ 244              		.loc 1 76 5 is_stmt 1 view .LVU82
+ 245              		.loc 1 76 20 is_stmt 0 view .LVU83
+ 246 0002 4368     		ldr	r3, [r0, #4]
+ 247              	.LVL18:
+  77:THREADX_API/api_linked_list.c ****     /* 데이터 없는지 체크 */
+  78:THREADX_API/api_linked_list.c ****     if (search == NULL) {
+ 248              		.loc 1 78 5 is_stmt 1 view .LVU84
+ 249              		.loc 1 78 8 is_stmt 0 view .LVU85
+ 250 0004 33B1     		cbz	r3, .L14
+ 251              	.LVL19:
+ 252              	.L16:
+  79:THREADX_API/api_linked_list.c ****         return;
+  80:THREADX_API/api_linked_list.c ****     }
+  81:THREADX_API/api_linked_list.c ****     /* 전체 노드 탐색 */
+  82:THREADX_API/api_linked_list.c ****     for (; search != NULL; search = search->next) {
+ 253              		.loc 1 82 19 is_stmt 1 discriminator 1 view .LVU86
+ 254 0006 2BB1     		cbz	r3, .L14
+  83:THREADX_API/api_linked_list.c ****         /* 노드를 찾았는지 */
+  84:THREADX_API/api_linked_list.c ****         if (search == node) {
+ 255              		.loc 1 84 9 view .LVU87
+ 256              		.loc 1 84 12 is_stmt 0 view .LVU88
+ 257 0008 8B42     		cmp	r3, r1
+ 258 000a 01D0     		beq	.L20
+  82:THREADX_API/api_linked_list.c ****         /* 노드를 찾았는지 */
+ 259              		.loc 1 82 35 is_stmt 1 view .LVU89
+ 260 000c 5B68     		ldr	r3, [r3, #4]
+ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 8
+
+
+ 261              	.LVL20:
+  82:THREADX_API/api_linked_list.c ****         /* 노드를 찾았는지 */
+ 262              		.loc 1 82 35 is_stmt 0 view .LVU90
+ 263 000e FAE7     		b	.L16
+ 264              	.LVL21:
+ 265              	.L20:
+  85:THREADX_API/api_linked_list.c ****             /* 노드 연결 해제 */
+  86:THREADX_API/api_linked_list.c ****             linked_list_unlink(list, node);
+ 266              		.loc 1 86 13 is_stmt 1 view .LVU91
+ 267 0010 FFF7FEFF 		bl	linked_list_unlink
+ 268              	.LVL22:
+  87:THREADX_API/api_linked_list.c ****             return; 
+ 269              		.loc 1 87 13 view .LVU92
+ 270              	.L14:
+  88:THREADX_API/api_linked_list.c ****         }
+  89:THREADX_API/api_linked_list.c ****     }
+  90:THREADX_API/api_linked_list.c **** }
+ 271              		.loc 1 90 1 is_stmt 0 view .LVU93
+ 272 0014 08BD     		pop	{r3, pc}
+ 273              		.cfi_endproc
+ 274              	.LFE161:
+ 276              		.section	.text.linked_list_remove_from_head,"ax",%progbits
+ 277              		.align	1
+ 278              		.global	linked_list_remove_from_head
+ 279              		.syntax unified
+ 280              		.thumb
+ 281              		.thumb_func
+ 283              	linked_list_remove_from_head:
+ 284              	.LVL23:
+ 285              	.LFB162:
+  91:THREADX_API/api_linked_list.c **** 
+  92:THREADX_API/api_linked_list.c **** void linked_list_remove_from_head(linked_list_t *list, linked_node_t *node)
+  93:THREADX_API/api_linked_list.c **** {
+ 286              		.loc 1 93 1 is_stmt 1 view -0
+ 287              		.cfi_startproc
+ 288              		@ args = 0, pretend = 0, frame = 0
+ 289              		@ frame_needed = 0, uses_anonymous_args = 0
+ 290              		.loc 1 93 1 is_stmt 0 view .LVU95
+ 291 0000 08B5     		push	{r3, lr}
+ 292              	.LCFI1:
+ 293              		.cfi_def_cfa_offset 8
+ 294              		.cfi_offset 3, -8
+ 295              		.cfi_offset 14, -4
+  94:THREADX_API/api_linked_list.c ****     linked_node_t *search = list->head;
+ 296              		.loc 1 94 5 is_stmt 1 view .LVU96
+ 297              		.loc 1 94 20 is_stmt 0 view .LVU97
+ 298 0002 0368     		ldr	r3, [r0]
+ 299              	.LVL24:
+  95:THREADX_API/api_linked_list.c ****     /* 데이터 없는지 체크 */
+  96:THREADX_API/api_linked_list.c ****     if (search == NULL) {
+ 300              		.loc 1 96 5 is_stmt 1 view .LVU98
+ 301              		.loc 1 96 8 is_stmt 0 view .LVU99
+ 302 0004 33B1     		cbz	r3, .L21
+ 303              	.LVL25:
+ 304              	.L23:
+  97:THREADX_API/api_linked_list.c ****         return;
+  98:THREADX_API/api_linked_list.c ****     }
+ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 9
+
+
+  99:THREADX_API/api_linked_list.c ****     /* 전체 노드 탐색 */
+ 100:THREADX_API/api_linked_list.c ****     for (; search != NULL; search = search->prev) {
+ 305              		.loc 1 100 19 is_stmt 1 discriminator 1 view .LVU100
+ 306 0006 2BB1     		cbz	r3, .L21
+ 101:THREADX_API/api_linked_list.c ****         /* 노드를 찾았는지 */
+ 102:THREADX_API/api_linked_list.c ****         if (search == node) {
+ 307              		.loc 1 102 9 view .LVU101
+ 308              		.loc 1 102 12 is_stmt 0 view .LVU102
+ 309 0008 8B42     		cmp	r3, r1
+ 310 000a 01D0     		beq	.L27
+ 100:THREADX_API/api_linked_list.c ****         /* 노드를 찾았는지 */
+ 311              		.loc 1 100 35 is_stmt 1 view .LVU103
+ 312 000c 1B68     		ldr	r3, [r3]
+ 313              	.LVL26:
+ 100:THREADX_API/api_linked_list.c ****         /* 노드를 찾았는지 */
+ 314              		.loc 1 100 35 is_stmt 0 view .LVU104
+ 315 000e FAE7     		b	.L23
+ 316              	.LVL27:
+ 317              	.L27:
+ 103:THREADX_API/api_linked_list.c ****             /* 노드 연결 해제 */
+ 104:THREADX_API/api_linked_list.c ****             linked_list_unlink(list, node);
+ 318              		.loc 1 104 13 is_stmt 1 view .LVU105
+ 319 0010 FFF7FEFF 		bl	linked_list_unlink
+ 320              	.LVL28:
+ 105:THREADX_API/api_linked_list.c ****             return; 
+ 321              		.loc 1 105 13 view .LVU106
+ 322              	.L21:
+ 106:THREADX_API/api_linked_list.c ****         }
+ 107:THREADX_API/api_linked_list.c ****     }
+ 108:THREADX_API/api_linked_list.c **** }...
+ 323              		.loc 1 108 1 is_stmt 0 view .LVU107
+ 324 0014 08BD     		pop	{r3, pc}
+ 325              		.cfi_endproc
+ 326              	.LFE162:
+ 328              		.text
+ 329              	.Letext0:
+ 330              		.file 2 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
+ 331              		.file 3 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
+ 332              		.file 4 "THREADX_API/api_linked_list.h"
+ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s 			page 10
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 api_linked_list.c
+C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s:20     .text.linked_list_unlink:00000000 $t
+C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s:25     .text.linked_list_unlink:00000000 linked_list_unlink
+C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s:81     .text.linked_list_add_to_tail:00000000 $t
+C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s:87     .text.linked_list_add_to_tail:00000000 linked_list_add_to_tail
+C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s:153    .text.linked_list_add_to_head:00000000 $t
+C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s:159    .text.linked_list_add_to_head:00000000 linked_list_add_to_head
+C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s:225    .text.linked_list_remove_from_tail:00000000 $t
+C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s:231    .text.linked_list_remove_from_tail:00000000 linked_list_remove_from_tail
+C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s:277    .text.linked_list_remove_from_head:00000000 $t
+C:\Users\ADMINI~1\AppData\Local\Temp\ccn0XgNj.s:283    .text.linked_list_remove_from_head:00000000 linked_list_remove_from_head
+
+NO UNDEFINED SYMBOLS

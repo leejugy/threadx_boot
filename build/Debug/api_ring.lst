@@ -1,0 +1,455 @@
+ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\cc2wGn4A.s 			page 1
+
+
+   1              		.cpu cortex-m7
+   2              		.arch armv7e-m
+   3              		.fpu fpv5-d16
+   4              		.eabi_attribute 28, 1
+   5              		.eabi_attribute 20, 1
+   6              		.eabi_attribute 21, 1
+   7              		.eabi_attribute 23, 3
+   8              		.eabi_attribute 24, 1
+   9              		.eabi_attribute 25, 1
+  10              		.eabi_attribute 26, 1
+  11              		.eabi_attribute 30, 1
+  12              		.eabi_attribute 34, 1
+  13              		.eabi_attribute 18, 4
+  14              		.file	"api_ring.c"
+  15              		.text
+  16              	.Ltext0:
+  17              		.cfi_sections	.debug_frame
+  18              		.file 1 "THREADX_API/api_ring.c"
+  19              		.section	.text.ring_init,"ax",%progbits
+  20              		.align	1
+  21              		.global	ring_init
+  22              		.syntax unified
+  23              		.thumb
+  24              		.thumb_func
+  26              	ring_init:
+  27              	.LVL0:
+  28              	.LFB158:
+   1:THREADX_API/api_ring.c **** #include "api_ring.h"
+   2:THREADX_API/api_ring.c **** #include "api_util.h"
+   3:THREADX_API/api_ring.c **** 
+   4:THREADX_API/api_ring.c **** int ring_init(ring_buf_t *r, uint8_t *buf, uint32_t buf_size)
+   5:THREADX_API/api_ring.c **** {
+  29              		.loc 1 5 1 view -0
+  30              		.cfi_startproc
+  31              		@ args = 0, pretend = 0, frame = 0
+  32              		@ frame_needed = 0, uses_anonymous_args = 0
+  33              		.loc 1 5 1 is_stmt 0 view .LVU1
+  34 0000 10B5     		push	{r4, lr}
+  35              	.LCFI0:
+  36              		.cfi_def_cfa_offset 8
+  37              		.cfi_offset 4, -8
+  38              		.cfi_offset 14, -4
+  39 0002 0446     		mov	r4, r0
+  40 0004 0846     		mov	r0, r1
+  41              	.LVL1:
+   6:THREADX_API/api_ring.c ****     r->buf = buf;
+  42              		.loc 1 6 5 is_stmt 1 view .LVU2
+  43              		.loc 1 6 12 is_stmt 0 view .LVU3
+  44 0006 2160     		str	r1, [r4]
+   7:THREADX_API/api_ring.c ****     r->buf_size = buf_size;
+  45              		.loc 1 7 5 is_stmt 1 view .LVU4
+  46              		.loc 1 7 17 is_stmt 0 view .LVU5
+  47 0008 6260     		str	r2, [r4, #4]
+   8:THREADX_API/api_ring.c ****     r->pop_idx = 0;
+  48              		.loc 1 8 5 is_stmt 1 view .LVU6
+  49              		.loc 1 8 16 is_stmt 0 view .LVU7
+  50 000a 0021     		movs	r1, #0
+ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\cc2wGn4A.s 			page 2
+
+
+  51              	.LVL2:
+  52              		.loc 1 8 16 view .LVU8
+  53 000c A160     		str	r1, [r4, #8]
+   9:THREADX_API/api_ring.c ****     r->push_idx = 0;
+  54              		.loc 1 9 5 is_stmt 1 view .LVU9
+  55              		.loc 1 9 17 is_stmt 0 view .LVU10
+  56 000e E160     		str	r1, [r4, #12]
+  10:THREADX_API/api_ring.c ****     /* 버퍼 명시적 초기화 */
+  11:THREADX_API/api_ring.c ****     memset(r->buf, 0, r->buf_size);
+  57              		.loc 1 11 5 is_stmt 1 view .LVU11
+  58 0010 FFF7FEFF 		bl	memset
+  59              	.LVL3:
+  12:THREADX_API/api_ring.c ****     /* 2바이트 정렬 체크 */
+  13:THREADX_API/api_ring.c ****     if ((r->buf_size != 0) && (((r->buf_size - 1) & (r->buf_size)) == 0)) {
+  60              		.loc 1 13 5 view .LVU12
+  61              		.loc 1 13 11 is_stmt 0 view .LVU13
+  62 0014 6368     		ldr	r3, [r4, #4]
+  63              		.loc 1 13 8 view .LVU14
+  64 0016 33B1     		cbz	r3, .L3
+  65              		.loc 1 13 46 discriminator 1 view .LVU15
+  66 0018 5A1E     		subs	r2, r3, #1
+  67              		.loc 1 13 28 discriminator 1 view .LVU16
+  68 001a 1342     		tst	r3, r2
+  69 001c 01D1     		bne	.L6
+  14:THREADX_API/api_ring.c ****         /* 성공 */
+  15:THREADX_API/api_ring.c ****         return 1;
+  70              		.loc 1 15 16 view .LVU17
+  71 001e 0120     		movs	r0, #1
+  72              	.L1:
+  16:THREADX_API/api_ring.c ****     } else {
+  17:THREADX_API/api_ring.c ****         /* 이상한 정렬 방식 */
+  18:THREADX_API/api_ring.c ****         return EINVAL;
+  19:THREADX_API/api_ring.c ****     }
+  20:THREADX_API/api_ring.c **** }
+  73              		.loc 1 20 1 view .LVU18
+  74 0020 10BD     		pop	{r4, pc}
+  75              	.LVL4:
+  76              	.L6:
+  18:THREADX_API/api_ring.c ****     }
+  77              		.loc 1 18 16 view .LVU19
+  78 0022 1620     		movs	r0, #22
+  79 0024 FCE7     		b	.L1
+  80              	.L3:
+  81 0026 1620     		movs	r0, #22
+  82 0028 FAE7     		b	.L1
+  83              		.cfi_endproc
+  84              	.LFE158:
+  86              		.section	.text.ring_get_filled_size,"ax",%progbits
+  87              		.align	1
+  88              		.global	ring_get_filled_size
+  89              		.syntax unified
+  90              		.thumb
+  91              		.thumb_func
+  93              	ring_get_filled_size:
+  94              	.LVL5:
+  95              	.LFB159:
+  21:THREADX_API/api_ring.c **** 
+ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\cc2wGn4A.s 			page 3
+
+
+  22:THREADX_API/api_ring.c **** uint32_t ring_get_filled_size(ring_buf_t *r)
+  23:THREADX_API/api_ring.c **** {
+  96              		.loc 1 23 1 is_stmt 1 view -0
+  97              		.cfi_startproc
+  98              		@ args = 0, pretend = 0, frame = 0
+  99              		@ frame_needed = 0, uses_anonymous_args = 0
+ 100              		@ link register save eliminated.
+  24:THREADX_API/api_ring.c ****     /* 2지수승 마스크 계산법 활용 */
+  25:THREADX_API/api_ring.c ****     return (r->push_idx - r->pop_idx) & (r->buf_size - 1);
+ 101              		.loc 1 25 5 view .LVU21
+ 102              		.loc 1 25 14 is_stmt 0 view .LVU22
+ 103 0000 C368     		ldr	r3, [r0, #12]
+ 104              		.loc 1 25 28 view .LVU23
+ 105 0002 8268     		ldr	r2, [r0, #8]
+ 106              		.loc 1 25 25 view .LVU24
+ 107 0004 9A1A     		subs	r2, r3, r2
+ 108              		.loc 1 25 43 view .LVU25
+ 109 0006 4368     		ldr	r3, [r0, #4]
+ 110              		.loc 1 25 54 view .LVU26
+ 111 0008 013B     		subs	r3, r3, #1
+  26:THREADX_API/api_ring.c **** }
+ 112              		.loc 1 26 1 view .LVU27
+ 113 000a 02EA0300 		and	r0, r2, r3
+ 114              	.LVL6:
+ 115              		.loc 1 26 1 view .LVU28
+ 116 000e 7047     		bx	lr
+ 117              		.cfi_endproc
+ 118              	.LFE159:
+ 120              		.section	.text.ring_get_buf,"ax",%progbits
+ 121              		.align	1
+ 122              		.global	ring_get_buf
+ 123              		.syntax unified
+ 124              		.thumb
+ 125              		.thumb_func
+ 127              	ring_get_buf:
+ 128              	.LVL7:
+ 129              	.LFB160:
+  27:THREADX_API/api_ring.c **** 
+  28:THREADX_API/api_ring.c **** uint32_t ring_get_buf(ring_buf_t *r, uint8_t *buf, uint32_t buf_size)
+  29:THREADX_API/api_ring.c **** {
+ 130              		.loc 1 29 1 is_stmt 1 view -0
+ 131              		.cfi_startproc
+ 132              		@ args = 0, pretend = 0, frame = 0
+ 133              		@ frame_needed = 0, uses_anonymous_args = 0
+ 134              		.loc 1 29 1 is_stmt 0 view .LVU30
+ 135 0000 70B5     		push	{r4, r5, r6, lr}
+ 136              	.LCFI1:
+ 137              		.cfi_def_cfa_offset 16
+ 138              		.cfi_offset 4, -16
+ 139              		.cfi_offset 5, -12
+ 140              		.cfi_offset 6, -8
+ 141              		.cfi_offset 14, -4
+ 142 0002 0546     		mov	r5, r0
+ 143 0004 0C46     		mov	r4, r1
+ 144 0006 1646     		mov	r6, r2
+  30:THREADX_API/api_ring.c ****     uint32_t require_size = ring_get_filled_size(r);
+ 145              		.loc 1 30 5 is_stmt 1 view .LVU31
+ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\cc2wGn4A.s 			page 4
+
+
+ 146              		.loc 1 30 29 is_stmt 0 view .LVU32
+ 147 0008 FFF7FEFF 		bl	ring_get_filled_size
+ 148              	.LVL8:
+  31:THREADX_API/api_ring.c ****     require_size = (require_size > buf_size) ? buf_size : require_size;
+ 149              		.loc 1 31 5 is_stmt 1 view .LVU33
+ 150              		.loc 1 31 18 is_stmt 0 view .LVU34
+ 151 000c B042     		cmp	r0, r6
+ 152 000e 28BF     		it	cs
+ 153 0010 3046     		movcs	r0, r6
+ 154              	.LVL9:
+  32:THREADX_API/api_ring.c ****     uint32_t copy_size = require_size;
+ 155              		.loc 1 32 5 is_stmt 1 view .LVU35
+  33:THREADX_API/api_ring.c **** 
+  34:THREADX_API/api_ring.c ****     if (require_size == 0) {
+ 156              		.loc 1 34 5 view .LVU36
+ 157              		.loc 1 34 8 is_stmt 0 view .LVU37
+ 158 0012 88B1     		cbz	r0, .L8
+  31:THREADX_API/api_ring.c ****     uint32_t copy_size = require_size;
+ 159              		.loc 1 31 18 view .LVU38
+ 160 0014 0646     		mov	r6, r0
+ 161              	.LVL10:
+  31:THREADX_API/api_ring.c ****     uint32_t copy_size = require_size;
+ 162              		.loc 1 31 18 view .LVU39
+ 163 0016 0DE0     		b	.L10
+ 164              	.LVL11:
+ 165              	.L11:
+  35:THREADX_API/api_ring.c ****         return 0;
+  36:THREADX_API/api_ring.c ****     } 
+  37:THREADX_API/api_ring.c ****     /* 링 버퍼에 담겨있는 사이즈 만큼 복사 */
+  38:THREADX_API/api_ring.c ****     for (; require_size != 0; require_size--) {
+  39:THREADX_API/api_ring.c ****         /* 버퍼 다음 주소에 링버퍼의 팝 인덱스 만큼 복사 */
+  40:THREADX_API/api_ring.c ****         *(buf++) = r->buf[r->pop_idx];
+ 166              		.loc 1 40 9 is_stmt 1 view .LVU40
+ 167              		.loc 1 40 28 is_stmt 0 view .LVU41
+ 168 0018 AB68     		ldr	r3, [r5, #8]
+ 169              		.loc 1 40 14 view .LVU42
+ 170 001a 2146     		mov	r1, r4
+ 171              	.LVL12:
+ 172              		.loc 1 40 26 view .LVU43
+ 173 001c 2A68     		ldr	r2, [r5]
+ 174 001e D35C     		ldrb	r3, [r2, r3]	@ zero_extendqisi2
+ 175              		.loc 1 40 18 view .LVU44
+ 176 0020 01F8013B 		strb	r3, [r1], #1
+ 177              	.LVL13:
+  41:THREADX_API/api_ring.c ****         /* 팝 인덱스 2지수 마스크 계산법 사용 */
+  42:THREADX_API/api_ring.c ****         r->pop_idx = (r->pop_idx + 1) & (r->buf_size - 1);
+ 178              		.loc 1 42 9 is_stmt 1 view .LVU45
+ 179              		.loc 1 42 24 is_stmt 0 view .LVU46
+ 180 0024 AB68     		ldr	r3, [r5, #8]
+ 181              		.loc 1 42 34 view .LVU47
+ 182 0026 0133     		adds	r3, r3, #1
+ 183              		.loc 1 42 43 view .LVU48
+ 184 0028 6C68     		ldr	r4, [r5, #4]
+ 185              		.loc 1 42 54 view .LVU49
+ 186 002a 013C     		subs	r4, r4, #1
+ 187              		.loc 1 42 39 view .LVU50
+ 188 002c 2340     		ands	r3, r3, r4
+ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\cc2wGn4A.s 			page 5
+
+
+ 189              		.loc 1 42 20 view .LVU51
+ 190 002e AB60     		str	r3, [r5, #8]
+  38:THREADX_API/api_ring.c ****         /* 버퍼 다음 주소에 링버퍼의 팝 인덱스 만큼 복사 */
+ 191              		.loc 1 38 43 is_stmt 1 discriminator 2 view .LVU52
+ 192 0030 013E     		subs	r6, r6, #1
+ 193              	.LVL14:
+  40:THREADX_API/api_ring.c ****         /* 팝 인덱스 2지수 마스크 계산법 사용 */
+ 194              		.loc 1 40 14 is_stmt 0 view .LVU53
+ 195 0032 0C46     		mov	r4, r1
+ 196              	.LVL15:
+ 197              	.L10:
+  38:THREADX_API/api_ring.c ****         /* 버퍼 다음 주소에 링버퍼의 팝 인덱스 만큼 복사 */
+ 198              		.loc 1 38 25 is_stmt 1 discriminator 1 view .LVU54
+ 199 0034 002E     		cmp	r6, #0
+ 200 0036 EFD1     		bne	.L11
+ 201              	.LVL16:
+ 202              	.L8:
+  43:THREADX_API/api_ring.c ****     }
+  44:THREADX_API/api_ring.c ****     /* 복사한 크기 반환 */
+  45:THREADX_API/api_ring.c ****     return copy_size;
+  46:THREADX_API/api_ring.c **** }
+ 203              		.loc 1 46 1 is_stmt 0 view .LVU55
+ 204 0038 70BD     		pop	{r4, r5, r6, pc}
+ 205              		.loc 1 46 1 view .LVU56
+ 206              		.cfi_endproc
+ 207              	.LFE160:
+ 209              		.section	.text.ring_set_buf,"ax",%progbits
+ 210              		.align	1
+ 211              		.global	ring_set_buf
+ 212              		.syntax unified
+ 213              		.thumb
+ 214              		.thumb_func
+ 216              	ring_set_buf:
+ 217              	.LVL17:
+ 218              	.LFB161:
+  47:THREADX_API/api_ring.c **** 
+  48:THREADX_API/api_ring.c **** uint32_t ring_set_buf(ring_buf_t *r, uint8_t *buf, uint32_t buf_size)
+  49:THREADX_API/api_ring.c **** {
+ 219              		.loc 1 49 1 is_stmt 1 view -0
+ 220              		.cfi_startproc
+ 221              		@ args = 0, pretend = 0, frame = 0
+ 222              		@ frame_needed = 0, uses_anonymous_args = 0
+ 223              		.loc 1 49 1 is_stmt 0 view .LVU58
+ 224 0000 8446     		mov	ip, r0
+  50:THREADX_API/api_ring.c ****     uint32_t copy_size = buf_size;
+ 225              		.loc 1 50 5 is_stmt 1 view .LVU59
+ 226              	.LVL18:
+  51:THREADX_API/api_ring.c ****     /* 복사할 버퍼크기 0 체크 */
+  52:THREADX_API/api_ring.c ****     if (buf_size == 0) {
+ 227              		.loc 1 52 5 view .LVU60
+ 228              		.loc 1 52 8 is_stmt 0 view .LVU61
+ 229 0002 1046     		mov	r0, r2
+ 230              	.LVL19:
+ 231              		.loc 1 52 8 view .LVU62
+ 232 0004 BAB1     		cbz	r2, .L18
+  49:THREADX_API/api_ring.c ****     uint32_t copy_size = buf_size;
+ 233              		.loc 1 49 1 view .LVU63
+ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\cc2wGn4A.s 			page 6
+
+
+ 234 0006 10B5     		push	{r4, lr}
+ 235              	.LCFI2:
+ 236              		.cfi_def_cfa_offset 8
+ 237              		.cfi_offset 4, -8
+ 238              		.cfi_offset 14, -4
+ 239 0008 1446     		mov	r4, r2
+ 240 000a 11E0     		b	.L15
+ 241              	.LVL20:
+ 242              	.L16:
+  53:THREADX_API/api_ring.c ****         /* 0임 그대로 반환 */
+  54:THREADX_API/api_ring.c ****         return 0;
+  55:THREADX_API/api_ring.c ****     } 
+  56:THREADX_API/api_ring.c ****     /* 버퍼 크기만큼 복사 수행 */
+  57:THREADX_API/api_ring.c ****     for (; buf_size != 0; buf_size--) {
+  58:THREADX_API/api_ring.c ****         r->buf[r->push_idx] = *(buf++);
+ 243              		.loc 1 58 9 is_stmt 1 view .LVU64
+ 244              		.loc 1 58 10 is_stmt 0 view .LVU65
+ 245 000c DCF80020 		ldr	r2, [ip]
+ 246              		.loc 1 58 17 view .LVU66
+ 247 0010 DCF80C30 		ldr	r3, [ip, #12]
+ 248              		.loc 1 58 31 view .LVU67
+ 249 0014 11F801EB 		ldrb	lr, [r1], #1	@ zero_extendqisi2
+ 250              	.LVL21:
+ 251              		.loc 1 58 29 view .LVU68
+ 252 0018 02F803E0 		strb	lr, [r2, r3]
+  59:THREADX_API/api_ring.c ****         /* 푸쉬 인덱스 2지수 마스크 계산법 사용 */
+  60:THREADX_API/api_ring.c ****         r->push_idx = (r->push_idx + 1) & (r->buf_size - 1);
+ 253              		.loc 1 60 9 is_stmt 1 view .LVU69
+ 254              		.loc 1 60 25 is_stmt 0 view .LVU70
+ 255 001c DCF80C30 		ldr	r3, [ip, #12]
+ 256              		.loc 1 60 36 view .LVU71
+ 257 0020 0133     		adds	r3, r3, #1
+ 258              		.loc 1 60 45 view .LVU72
+ 259 0022 DCF80420 		ldr	r2, [ip, #4]
+ 260              		.loc 1 60 56 view .LVU73
+ 261 0026 013A     		subs	r2, r2, #1
+ 262              		.loc 1 60 41 view .LVU74
+ 263 0028 1340     		ands	r3, r3, r2
+ 264              		.loc 1 60 21 view .LVU75
+ 265 002a CCF80C30 		str	r3, [ip, #12]
+  57:THREADX_API/api_ring.c ****         r->buf[r->push_idx] = *(buf++);
+ 266              		.loc 1 57 35 is_stmt 1 discriminator 2 view .LVU76
+ 267 002e 013C     		subs	r4, r4, #1
+ 268              	.LVL22:
+ 269              	.L15:
+  57:THREADX_API/api_ring.c ****         r->buf[r->push_idx] = *(buf++);
+ 270              		.loc 1 57 21 discriminator 1 view .LVU77
+ 271 0030 002C     		cmp	r4, #0
+ 272 0032 EBD1     		bne	.L16
+  61:THREADX_API/api_ring.c ****     }
+  62:THREADX_API/api_ring.c ****     /* 복사한 크기 반환 */
+  63:THREADX_API/api_ring.c ****     return copy_size;
+  64:THREADX_API/api_ring.c **** }
+ 273              		.loc 1 64 1 is_stmt 0 view .LVU78
+ 274 0034 10BD     		pop	{r4, pc}
+ 275              	.LVL23:
+ 276              	.L18:
+ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\cc2wGn4A.s 			page 7
+
+
+ 277              	.LCFI3:
+ 278              		.cfi_def_cfa_offset 0
+ 279              		.cfi_restore 4
+ 280              		.cfi_restore 14
+ 281              		.loc 1 64 1 view .LVU79
+ 282 0036 7047     		bx	lr
+ 283              		.cfi_endproc
+ 284              	.LFE161:
+ 286              		.section	.text.ring_set_pop_idx,"ax",%progbits
+ 287              		.align	1
+ 288              		.global	ring_set_pop_idx
+ 289              		.syntax unified
+ 290              		.thumb
+ 291              		.thumb_func
+ 293              	ring_set_pop_idx:
+ 294              	.LVL24:
+ 295              	.LFB162:
+  65:THREADX_API/api_ring.c **** 
+  66:THREADX_API/api_ring.c **** void ring_set_pop_idx(ring_buf_t *r, uint32_t pop_idx)
+  67:THREADX_API/api_ring.c **** {
+ 296              		.loc 1 67 1 is_stmt 1 view -0
+ 297              		.cfi_startproc
+ 298              		@ args = 0, pretend = 0, frame = 0
+ 299              		@ frame_needed = 0, uses_anonymous_args = 0
+ 300              		@ link register save eliminated.
+  68:THREADX_API/api_ring.c ****     /* 팝 인덱스 설정 */
+  69:THREADX_API/api_ring.c ****     r->pop_idx = pop_idx;
+ 301              		.loc 1 69 5 view .LVU81
+ 302              		.loc 1 69 16 is_stmt 0 view .LVU82
+ 303 0000 8160     		str	r1, [r0, #8]
+  70:THREADX_API/api_ring.c **** }
+ 304              		.loc 1 70 1 view .LVU83
+ 305 0002 7047     		bx	lr
+ 306              		.cfi_endproc
+ 307              	.LFE162:
+ 309              		.section	.text.ring_set_push_idx,"ax",%progbits
+ 310              		.align	1
+ 311              		.global	ring_set_push_idx
+ 312              		.syntax unified
+ 313              		.thumb
+ 314              		.thumb_func
+ 316              	ring_set_push_idx:
+ 317              	.LVL25:
+ 318              	.LFB163:
+  71:THREADX_API/api_ring.c **** 
+  72:THREADX_API/api_ring.c **** void ring_set_push_idx(ring_buf_t *r, uint32_t push_idx)
+  73:THREADX_API/api_ring.c **** {
+ 319              		.loc 1 73 1 is_stmt 1 view -0
+ 320              		.cfi_startproc
+ 321              		@ args = 0, pretend = 0, frame = 0
+ 322              		@ frame_needed = 0, uses_anonymous_args = 0
+ 323              		@ link register save eliminated.
+  74:THREADX_API/api_ring.c ****     /* 푸쉬 인덱스 설정 */
+  75:THREADX_API/api_ring.c ****     r->push_idx = push_idx;
+ 324              		.loc 1 75 5 view .LVU85
+ 325              		.loc 1 75 17 is_stmt 0 view .LVU86
+ 326 0000 C160     		str	r1, [r0, #12]
+ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\cc2wGn4A.s 			page 8
+
+
+  76:THREADX_API/api_ring.c **** }...
+ 327              		.loc 1 76 1 view .LVU87
+ 328 0002 7047     		bx	lr
+ 329              		.cfi_endproc
+ 330              	.LFE163:
+ 332              		.text
+ 333              	.Letext0:
+ 334              		.file 2 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
+ 335              		.file 3 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
+ 336              		.file 4 "THREADX_API/api_ring.h"
+ 337              		.file 5 "C:\\ST\\STM32CubeCLT_1.22.0\\GNU-tools-for-STM32\\bin/../lib/gcc/arm-none-eabi/14.3.1/../
+ 338              		.file 6 "<built-in>"
+ARM GAS  C:\Users\ADMINI~1\AppData\Local\Temp\cc2wGn4A.s 			page 9
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 api_ring.c
+C:\Users\ADMINI~1\AppData\Local\Temp\cc2wGn4A.s:20     .text.ring_init:00000000 $t
+C:\Users\ADMINI~1\AppData\Local\Temp\cc2wGn4A.s:26     .text.ring_init:00000000 ring_init
+C:\Users\ADMINI~1\AppData\Local\Temp\cc2wGn4A.s:87     .text.ring_get_filled_size:00000000 $t
+C:\Users\ADMINI~1\AppData\Local\Temp\cc2wGn4A.s:93     .text.ring_get_filled_size:00000000 ring_get_filled_size
+C:\Users\ADMINI~1\AppData\Local\Temp\cc2wGn4A.s:121    .text.ring_get_buf:00000000 $t
+C:\Users\ADMINI~1\AppData\Local\Temp\cc2wGn4A.s:127    .text.ring_get_buf:00000000 ring_get_buf
+C:\Users\ADMINI~1\AppData\Local\Temp\cc2wGn4A.s:210    .text.ring_set_buf:00000000 $t
+C:\Users\ADMINI~1\AppData\Local\Temp\cc2wGn4A.s:216    .text.ring_set_buf:00000000 ring_set_buf
+C:\Users\ADMINI~1\AppData\Local\Temp\cc2wGn4A.s:287    .text.ring_set_pop_idx:00000000 $t
+C:\Users\ADMINI~1\AppData\Local\Temp\cc2wGn4A.s:293    .text.ring_set_pop_idx:00000000 ring_set_pop_idx
+C:\Users\ADMINI~1\AppData\Local\Temp\cc2wGn4A.s:310    .text.ring_set_push_idx:00000000 $t
+C:\Users\ADMINI~1\AppData\Local\Temp\cc2wGn4A.s:316    .text.ring_set_push_idx:00000000 ring_set_push_idx
+
+UNDEFINED SYMBOLS
+memset
